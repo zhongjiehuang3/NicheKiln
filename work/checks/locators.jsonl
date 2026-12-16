@@ -1,0 +1,370 @@
+{"key":"en2.1","line":"27","fragment":"deleted ALL inventory values","indexed_date":null,"lines":["27"]}
+{"key":"en2.2","line":"26","fragment":"erased all non-primary product images","indexed_date":null,"lines":["26"]}
+{"key":"en2.5","line":"14","fragment":"keeping other things unchanged","indexed_date":null,"lines":["14"]}
+{"key":"en2.7","line":"17","fragment":"more than 10,000 SKU","indexed_date":null,"lines":["17"]}
+{"key":"en2.8","line":"20","fragment":"all the rest of the product configurations","indexed_date":null,"lines":["20"]}
+{"key":"en2.10","line":"20","fragment":"variants are getting removed","indexed_date":null,"lines":["20"]}
+{"key":"en1.0","line":"21","fragment":"open each order","indexed_date":"2026-06-30","lines":["21"]}
+{"key":"en1.2","line":"19","fragment":"spreadsheet for each order","indexed_date":"2023-09-12","lines":["19"]}
+{"key":"en1.3","line":"20","fragment":"copy and paste everything over","indexed_date":null,"lines":["20"]}
+{"key":"en1.4","line":"19","fragment":"I made 2 if the same thing","indexed_date":null,"lines":["19"]}
+{"key":"en1.5","line":"19","fragment":"which ones I have or haven't made","indexed_date":null,"lines":["19"]}
+{"key":"en1.7","line":"18","fragment":"mix up a few orders","indexed_date":null,"lines":["18"]}
+{"key":"en1.10","line":"18","fragment":"master list","indexed_date":null,"lines":["18"]}
+{"key":"cn1.8","line":"24","fragment":"缩放 6 张发票","indexed_date":null,"lines":["24"]}
+{"key":"cn1.1","line":"18","fragment":"一个个打印比较花费时间","indexed_date":null,"lines":["18"]}
+{"key":"cn1.11","line":"18","fragment":"手动录入到用于报销","indexed_date":null,"lines":["18"]}
+{"key":"cn1.0","line":"15","fragment":"绝不花一分钱","indexed_date":null,"lines":["15"]}
+{"key":"ng1.0","line":"16","fragment":"单一 Excel 文件管理容易导致混乱","indexed_date":null,"lines":["16"]}
+{"key":"ng1.1","line":"25","fragment":"两百个左右的 SKU","indexed_date":null,"lines":["25"]}
+{"key":"ng1.3","line":"12","fragment":"采购申请，入库出库","indexed_date":null,"lines":["12"]}
+{"key":"cn6.9","line":"5","fragment":"推荐一个收费的云财务系统","indexed_date":null,"lines":["5","12"]}
+{"key":"ng4.0","line":"21","fragment":"半自动删除重复的照片","indexed_date":null,"lines":["21"]}
+{"key":"ng4.3","line":"12","fragment":"精选照片太费神","indexed_date":null,"lines":["12"]}
+{"key":"ng5.0","line":"15","fragment":"到期前几天自动发送提醒","indexed_date":null,"lines":["15"]}
+{"key":"ng5.2","line":"14","fragment":"订阅一项服务的价格是波动的","indexed_date":null,"lines":["14"]}
+{"key":"ng6.3","line":"140","fragment":"头部文本缩了一行","indexed_date":null,"lines":["140"]}
+{"key":"ng6.4","line":"137","fragment":"手动删除其中一个重复的记录","indexed_date":null,"lines":["137"]}
+{"key":"ng7.0","line":"134","fragment":"直接出视频框外","indexed_date":null,"lines":["134"]}
+{"key":"ng7.6","line":"143","fragment":"原字幕很多换行","indexed_date":null,"lines":["143"]}
+{"key":"ng8.2","line":"152","fragment":"发票扫描成图片保存为pdf","indexed_date":null,"lines":["152"]}
+{"key":"ng8.7","line":"130","fragment":"只识别了表格中的内容","indexed_date":null,"lines":["130","144"]}
+{"key":"shop1.4","line":"112","fragment":"分享功能明细太复杂","indexed_date":null,"lines":["112","119"]}
+{"key":"shop1.7","line":"63","fragment":"每年都充值","indexed_date":null,"lines":["63","70"]}
+{"key":"shop1.0","line":"100","fragment":"我客户都是欠帐的","indexed_date":null,"lines":["100","107"]}
+{"key":"fp1.1","line":"69","fragment":"发票抬头和税号开错的","indexed_date":null,"lines":["69","76"]}
+{"key":"fp1.7","line":"69","fragment":"费用有点伤不起","indexed_date":null,"lines":["69","80"]}
+{"key":"fp1.3","line":"86","fragment":"导出excel功能真的帮了大忙","indexed_date":null,"lines":["86","94"]}
+{"key":"bk1.4","line":"139","fragment":"手动在 Beancount 中补全商品明细","indexed_date":null,"lines":["139"]}
+{"key":"bk1.7","line":"109","fragment":"备注里面没有支付方式","indexed_date":null,"lines":["109","123"]}
+{"key":"bk2.1","line":"16","fragment":"搜索功能也是付费的","indexed_date":null,"lines":["16"]}
+{"key":"bk2.6","line":"16","fragment":"收费的也可以","indexed_date":null,"lines":["16"]}
+{"key":"sub1.5","line":"134","fragment":"所有字幕文本会挤到视频开头","indexed_date":null,"lines":["134"]}
+{"key":"sub1.6","line":"159","fragment":"原字幕和译文字幕对不上","indexed_date":null,"lines":["159"]}
+{"key":"renew1.1","line":"23","fragment":"Either free or paid is fine","indexed_date":null,"lines":["23"]}
+{"key":"renew1.4","line":"21","fragment":"definitely willing to pay","indexed_date":null,"lines":["21"]}
+{"key":"renew1.5","line":"21","fragment":"locate hidden subscription payments","indexed_date":null,"lines":["21"]}
+{"key":"ph2.5","line":"52","fragment":"will wind up being duplicated","indexed_date":null,"lines":["52"]}
+{"key":"lr1.0","line":"22","fragment":"select the entire list at once","indexed_date":null,"lines":["22"]}
+{"key":"lr1.1","line":"22","fragment":"list of files as a text delimited list","indexed_date":null,"lines":["22"]}
+{"key":"lr1.3","line":"29","fragment":"check them off one by one","indexed_date":null,"lines":["29"]}
+{"key":"lr1.4","line":"111","fragment":"list of appr. 25 filenames","indexed_date":null,"lines":["111","126"]}
+{"key":"lr1.5","line":"31","fragment":"space in the file name","indexed_date":null,"lines":["31"]}
+{"key":"lr2.0","line":"22","fragment":"manually go image for image","indexed_date":null,"lines":["22"]}
+{"key":"lr2.5","line":"23","fragment":"Currently I'm locating them one by one","indexed_date":null,"lines":["23"]}
+{"key":"dtf1.1","line":"25","fragment":"free gangsheet builder","indexed_date":"2026-04-09","lines":["25"]}
+{"key":"dtf1.3","line":"19","fragment":"5% fees for Gang sheet builders","indexed_date":"2026-05-01","lines":["19"]}
+{"key":"dtf1.5","line":"19","fragment":"files that weren't print-ready","indexed_date":"2026-11-18","lines":["19"]}
+{"key":"dtf2.1","line":"20","fragment":"repeated multiple times to fill","indexed_date":null,"lines":["20"]}
+{"key":"dtf2.3","line":"18","fragment":"all of them gave us a png","indexed_date":null,"lines":["18"]}
+{"key":"job3.0","line":"21","fragment":"quite expensive and not ideal for starters","indexed_date":"2026-09-27","lines":["21"]}
+{"key":"job3.1","line":"19","fragment":"Pricing per employee has been creeping up","indexed_date":null,"lines":["19"]}
+{"key":"job3.3","line":"19","fragment":"It seems expensive for what it is","indexed_date":null,"lines":["19"]}
+{"key":"job3.4","line":"19","fragment":"reporting and photo management","indexed_date":null,"lines":["19"]}
+{"key":"job3.5","line":"25","fragment":"folder for each address","indexed_date":null,"lines":["25"]}
+{"key":"job3.6","line":"24","fragment":"Photos need to be sent to Canva","indexed_date":null,"lines":["24"]}
+{"key":"rent2.1","line":"23","fragment":"pay someone £120","indexed_date":"2023-07-02","lines":["23"]}
+{"key":"clean2.0","line":"19","fragment":"manage your cleaners schedule","indexed_date":null,"lines":["19"]}
+{"key":"clean2.2","line":"21","fragment":"doesn't auto update","indexed_date":null,"lines":["21"]}
+{"key":"clean2.5","line":"19","fragment":"prevent missed cleans","indexed_date":null,"lines":["19"]}
+{"key":"clean2.6","line":"21","fragment":"forget to check or add it","indexed_date":null,"lines":["21"]}
+{"key":"clean2.7","line":"19","fragment":"view the financial part","indexed_date":null,"lines":["19"]}
+{"key":"craft1.0","line":"19","fragment":"too expensive and clunky on mobile","indexed_date":"2026-05-25","lines":["19"]}
+{"key":"craft1.1","line":"23","fragment":"time and materials +10%","indexed_date":null,"lines":["23"]}
+{"key":"craft1.3","line":"23","fragment":"trying to keep track of supplies","indexed_date":null,"lines":["23"]}
+{"key":"craft1.4","line":"24","fragment":"Right now I'm using an excel doc","indexed_date":null,"lines":["24"]}
+{"key":"craft1.7","line":"19","fragment":"can't justify that cost","indexed_date":null,"lines":["19"]}
+{"key":"xl1.0","line":"14","fragment":"expiry of 5 years","indexed_date":null,"lines":["14"]}
+{"key":"xl1.1","line":"12","fragment":"Each column has different expiry dates","indexed_date":null,"lines":["12"]}
+{"key":"xl1.2","line":"18","fragment":"some 2 year or 3 or evergreen","indexed_date":null,"lines":["18"]}
+{"key":"xl1.3","line":"20","fragment":"due within 90 days","indexed_date":null,"lines":["20"]}
+{"key":"xl1.4","line":"14","fragment":"60 days until expiry","indexed_date":null,"lines":["14","132"]}
+{"key":"xl1.6","line":"25","fragment":"automatically changes to the expiry date","indexed_date":null,"lines":["25"]}
+{"key":"xl2.0","line":"38","fragment":"set alerts / notifications","indexed_date":null,"lines":["38"]}
+{"key":"xl2.1","line":"30","fragment":"form is turning out to be too large","indexed_date":null,"lines":["30"]}
+{"key":"xl2.2","line":"29","fragment":"180 day alert only be sent monthly","indexed_date":null,"lines":["29"]}
+{"key":"mt1.2","line":"25","fragment":"using a simple spreadsheet","indexed_date":null,"lines":["25"]}
+{"key":"mt1.3","line":"20","fragment":"include landlord and eBay income","indexed_date":null,"lines":["20"]}
+{"key":"mt1.5","line":"19","fragment":"£20 for the spreadsheet","indexed_date":null,"lines":["19"]}
+{"key":"mt1.6","line":"16","fragment":"very few monthly transactions","indexed_date":null,"lines":["16"]}
+{"key":"mt1.8","line":"15","fragment":"twin revenue stream","indexed_date":null,"lines":["15"]}
+{"key":"recon2.0","line":"14","fragment":"opening and closing balances","indexed_date":null,"lines":["14","44"]}
+{"key":"recon2.1","line":"20","fragment":"manually tie together","indexed_date":null,"lines":["20"]}
+{"key":"recon2.2","line":"19","fragment":"single printable PDF","indexed_date":null,"lines":["19"]}
+{"key":"recon2.3","line":"16","fragment":"itemized receipt","indexed_date":null,"lines":["16","23"]}
+{"key":"recon2.6","line":"18","fragment":"which orders are within each pay-out","indexed_date":null,"lines":["18"]}
+{"key":"recon2.7","line":"26","fragment":"all the Shopify Payments fees","indexed_date":null,"lines":["26"]}
+{"key":"recon2.8","line":"19","fragment":"credit card fees were for a month","indexed_date":null,"lines":["19","84"]}
+{"key":"recon3.5","line":"25","fragment":"MANUALLY total the gross charges","indexed_date":null,"lines":["25"]}
+{"key":"lab1.4","line":"23","fragment":"white space where there should be barcodes","indexed_date":null,"lines":["23"]}
+{"key":"lab1.6","line":"27","fragment":"print only in English","indexed_date":null,"lines":["27"]}
+{"key":"lab1.8","line":"24","fragment":"display the compare at price","indexed_date":null,"lines":["24"]}
+{"key":"lab1.9","line":"16","fragment":"1x custom label","indexed_date":null,"lines":["16"]}
+{"key":"lab2.0","line":"125","fragment":"print SKU on Avery 5167 labels","indexed_date":null,"lines":["125","125"]}
+{"key":"sr3.0","line":"21","fragment":"full three hours","indexed_date":null,"lines":["21"]}
+{"key":"sr3.1","line":"23","fragment":"localize the screenshots for multiple languages","indexed_date":"2025-08-04","lines":["23"]}
+{"key":"sr3.3","line":"21","fragment":"meta data, screenshots","indexed_date":null,"lines":["21"]}
+{"key":"sr3.7","line":"21","fragment":"localising the screenshots for 39 languages","indexed_date":null,"lines":["21"]}
+{"key":"sr2.1","line":"3","fragment":"single-pixel errors","indexed_date":null,"lines":["3"]}
+{"key":"route1.1","line":"21","fragment":"paste 10-50 addresses","indexed_date":"2022-07-03","lines":["21"]}
+{"key":"route1.4","line":"19","fragment":"outrageous price tag","indexed_date":"2024-07-15","lines":["19"]}
+{"key":"route1.7","line":"19","fragment":"doesnt seem to work anymore","indexed_date":null,"lines":["19"]}
+{"key":"route1.8","line":"23","fragment":"setup a run for him daily","indexed_date":null,"lines":["23"]}
+{"key":"route2.0","line":"199","fragment":"pay for the premium version","indexed_date":null,"lines":["199"]}
+{"key":"pdf1.0","line":"32","fragment":"only way they present monthly statements","indexed_date":null,"lines":["32"]}
+{"key":"pdf1.1","line":"31","fragment":"uploading as txt file","indexed_date":null,"lines":["31"]}
+{"key":"pdf1.2","line":"31","fragment":"only saved as HTM","indexed_date":null,"lines":["31"]}
+{"key":"pdf1.3","line":"31","fragment":"converted a Yorkshire bank PDF","indexed_date":null,"lines":["31"]}
+{"key":"pdf1.5","line":"31","fragment":"my balance does not much","indexed_date":null,"lines":["31"]}
+{"key":"pdf1.6","line":"32","fragment":"columns in your CSV are correctly mapped","indexed_date":null,"lines":["32"]}
+{"key":"mer1.6","line":"210","fragment":"comes at a monthly cost","indexed_date":null,"lines":["210"]}
+{"key":"mer1.4","line":"232","fragment":"missing something on 5k products","indexed_date":null,"lines":["232"]}
+{"key":"mer2.2","line":"245","fragment":"For the price, absolutely worth it","indexed_date":null,"lines":["245"]}
+{"key":"mer2.7","line":"203","fragment":"delighted to pay for the \"pro plan\"","indexed_date":null,"lines":["203"]}
+{"key":"mer3.0","line":"147","fragment":"nothing would sync in the free trial","indexed_date":null,"lines":["147"]}
+{"key":"mer4.0","line":"303","fragment":"We moved to an app that is only $2","indexed_date":null,"lines":["303"]}
+{"key":"mer4.5","line":"227","fragment":"this one is worth the money","indexed_date":null,"lines":["227"]}
+{"key":"job6.1","line":"160","fragment":"while I pay $220 a month","indexed_date":null,"lines":["160","166"]}
+{"key":"job6.2","line":"149","fragment":"over 60 projects locked away","indexed_date":null,"lines":["149","159"]}
+{"key":"cert2.3","line":"483","fragment":"expensive for a small company","indexed_date":null,"lines":["483"]}
+{"key":"craft2.1","line":"161","fragment":"Pro level ($240/yr)","indexed_date":null,"lines":["161"]}
+{"key":"craft2.4","line":"84","fragment":"initially setting it up","indexed_date":null,"lines":["84"]}
+{"key":"label3.1","line":"189","fragment":"neither will the jewelry/price tags","indexed_date":null,"lines":["189"]}
+{"key":"uk1.1","line":"9","fragment":"It now takes me hours","indexed_date":null,"lines":["9"]}
+{"key":"uk1.6","line":"17","fragment":"No integrated label printing","indexed_date":null,"lines":["17"]}
+{"key":"eu1.0","line":"20","fragment":"not show pricing","indexed_date":null,"lines":["20"]}
+{"key":"eu1.4","line":"8","fragment":"only prints the field names","indexed_date":null,"lines":["8"]}
+{"key":"eu1.6","line":"38","fragment":"print a lot of labels daily","indexed_date":null,"lines":["38"]}
+{"key":"zhfree.3","line":"16","fragment":"暂定 500","indexed_date":null,"lines":["16"]}
+{"key":"zhstore.1","line":"85","fragment":"希望把软件价格明码标价出来","indexed_date":null,"lines":["85","92"]}
+{"key":"zhstore.2","line":"95","fragment":"花了88元买了","indexed_date":null,"lines":["95","102"]}
+{"key":"zhprint.3","line":"109","fragment":"打第三方纸永远是错位的","indexed_date":null,"lines":["109","116"]}
+{"key":"zhprint.1","line":"86","fragment":"免费使用各式各样的打印模板","indexed_date":null,"lines":["86","93"]}
+{"key":"hmuk.0","line":"9","fragment":"paid hefty amount for inventory","indexed_date":null,"lines":["9"]}
+{"key":"hmuk.1","line":"7","fragment":"I paid for check-out service","indexed_date":null,"lines":["7"]}
+{"key":"hmuk.2","line":"7","fragment":"Need an inventory done tomorrow","indexed_date":null,"lines":["7"]}
+{"key":"hmuk.3","line":"9","fragment":"quoting £185","indexed_date":null,"lines":["9"]}
+{"key":"hmuk.5","line":"9","fragment":"process for £95","indexed_date":null,"lines":["9"]}
+{"key":"law1.0","line":"9","fragment":"template available","indexed_date":null,"lines":["9"]}
+{"key":"law1.2","line":"7","fragment":"very small pictures","indexed_date":null,"lines":["7","26"]}
+{"key":"law1.4","line":"7","fragment":"create my own inventory","indexed_date":null,"lines":["7"]}
+{"key":"law1.6","line":"11","fragment":"filled in the word document","indexed_date":null,"lines":["11"]}
+{"key":"gpx.0","line":"25","fragment":"what else am I missing","indexed_date":null,"lines":["25"]}
+{"key":"gpx.1","line":"19","fragment":"How should I quote them","indexed_date":null,"lines":["19"]}
+{"key":"gpx.6","line":"21","fragment":"usual price to charge for labour","indexed_date":null,"lines":["21"]}
+{"key":"gpx1.4","line":"46","fragment":"no longer does the price math","indexed_date":null,"lines":["46"]}
+{"key":"hp1.0","line":"3","fragment":"unable to bill these voice consultations","indexed_date":null,"lines":["3"]}
+{"key":"hp2.0","line":"11","fragment":"trying out the Rounding feature","indexed_date":null,"lines":["11"]}
+{"key":"hp2.1","line":"9","fragment":"report in 15 minute increments","indexed_date":null,"lines":["9"]}
+{"key":"hp2.2","line":"15","fragment":"138 billable hours logged","indexed_date":null,"lines":["15"]}
+{"key":"hp2.3","line":"9","fragment":"nearest 0.1-hour increment","indexed_date":null,"lines":["9"]}
+{"key":"hp2.7","line":"10","fragment":"minimum charge of 30 minutes","indexed_date":null,"lines":["10"]}
+{"key":"hp2.9","line":"7","fragment":"Rounding is a paid feature","indexed_date":null,"lines":["7"]}
+{"key":"ci4.1","line":"67","fragment":"为了货号交了会费","indexed_date":null,"lines":["67","74"]}
+{"key":"gp1.2","line":"95","fragment":"不想让员工看到自己的成本价","indexed_date":null,"lines":["95","102"]}
+{"key":"gp2.4","line":"84","fragment":"直接拉所有没结清的单子","indexed_date":null,"lines":["84","95"]}
+{"key":"xx11.2","line":"125","fragment":"购买了专业版但是下次打开又说我没有购买","indexed_date":null,"lines":["125","136"]}
+{"key":"xx6.1","line":"529","fragment":"priority score for each photo","indexed_date":null,"lines":["529"]}
+{"key":"etyq.0","line":"21","fragment":"customer personalization text","indexed_date":"2020-06-04","lines":["21"]}
+{"key":"etyq.1","line":"17","fragment":"two-week delay","indexed_date":null,"lines":["17"]}
+{"key":"gt1.4","line":"23","fragment":"nothing to fix","indexed_date":null,"lines":["23"]}
+{"key":"gt1.5","line":"27","fragment":"paid after 100 images","indexed_date":null,"lines":["27"]}
+{"key":"gt1.6","line":"21","fragment":"Didn't buy it in the end","indexed_date":null,"lines":["21"]}
+{"key":"gt1.7","line":"25","fragment":"Timezone on photos is wrong","indexed_date":null,"lines":["25","31"]}
+{"key":"gt1.8","line":"23","fragment":"exhaused my 32 GB RAM","indexed_date":null,"lines":["23"]}
+{"key":"gt2.0","line":"133","fragment":"fails to get the date","indexed_date":null,"lines":["133"]}
+{"key":"gt3.1","line":"17","fragment":"苹果还是能成功合并","indexed_date":null,"lines":["17"]}
+{"key":"gt3.4","line":"16","fragment":"命令学不会看不懂","indexed_date":null,"lines":["16"]}
+{"key":"gt3.5","line":"27","fragment":"只能一张一张复原","indexed_date":null,"lines":["27"]}
+{"key":"gt3.6","line":"24","fragment":"写回照片本身","indexed_date":null,"lines":["24"]}
+{"key":"gt3.7","line":"13","fragment":"近万张照片视频编辑太累了","indexed_date":null,"lines":["13"]}
+{"key":"gt3.9","line":"21","fragment":"live photo 正常识别","indexed_date":null,"lines":["21"]}
+{"key":"gt8.1","line":"78","fragment":"For $24 it was so worth it","indexed_date":null,"lines":["78"]}
+{"key":"gt8.0","line":"69","fragment":"I paid for this","indexed_date":null,"lines":["69"]}
+{"key":"gt9.0","line":"21","fragment":"$15 in-app cost","indexed_date":"2021-03-16","lines":["21"]}
+{"key":"cruk.3","line":"11","fragment":"time is my biggest factor","indexed_date":null,"lines":["11"]}
+{"key":"cruk.9","line":"10","fragment":"I developed a spreadsheet","indexed_date":null,"lines":["10"]}
+{"key":"cruk2.2","line":"8","fragment":"cut my kiln firings down","indexed_date":null,"lines":["8"]}
+{"key":"cruk2.10","line":"7","fragment":"length of beading wire","indexed_date":null,"lines":["7"]}
+{"key":"cruk2.11","line":"10","fragment":"reducing the amount of sterling silver","indexed_date":null,"lines":["10"]}
+{"key":"cruk4.2","line":"34","fragment":"oversell something","indexed_date":null,"lines":["34"]}
+{"key":"cruk4.3","line":"82","fragment":"purchases from the same vendor","indexed_date":null,"lines":["82"]}
+{"key":"cruk4.8","line":"21","fragment":"id pay a small one time fee","indexed_date":null,"lines":["21"]}
+{"key":"cruk4.9","line":"21","fragment":"doing the free trial","indexed_date":null,"lines":["21"]}
+{"key":"cruk4.11","line":"22","fragment":"when raw material cost varies","indexed_date":null,"lines":["22"]}
+{"key":"hire2.2","line":"102","fragment":"price shifts since the previous update","indexed_date":null,"lines":["102"]}
+{"key":"hire2.4","line":"102","fragment":"refresh prices every quarter","indexed_date":null,"lines":["102","153"]}
+{"key":"hire2.9","line":"104","fragment":"every 90 days","indexed_date":null,"lines":["104"]}
+{"key":"hire3.3","line":"102","fragment":"Complete change-tracking","indexed_date":null,"lines":["102","102"]}
+{"key":"hire3.5","line":"102","fragment":"Flag anything that doesn't find a match","indexed_date":null,"lines":["102"]}
+{"key":"hire3.9","line":"103","fragment":"correct and consistent across variants","indexed_date":null,"lines":["103"]}
+{"key":"hire3.1","line":"103","fragment":"720 price points in total","indexed_date":null,"lines":["103","103"]}
+{"key":"bidcert.0","line":"101","fragment":"Automatic date renewal and frequency","indexed_date":null,"lines":["101","101"]}
+{"key":"bidcert.2","line":"104","fragment":"without breaking formulas","indexed_date":null,"lines":["104","104"]}
+{"key":"bidcert.4","line":"103","fragment":"staff training tracker","indexed_date":null,"lines":["103","103"]}
+{"key":"bidcert.8","line":"104","fragment":"a user-defined warning period","indexed_date":null,"lines":["104","104"]}
+{"key":"bcera.4","line":"104","fragment":"flag overdue items","indexed_date":null,"lines":["104","156"]}
+{"key":"bidlab.0","line":"104","fragment":"using data from an Excel spreadsheet","indexed_date":null,"lines":["104"]}
+{"key":"bidlab.1","line":"104","fragment":"information corresponding to that SKU","indexed_date":null,"lines":["104","156"]}
+{"key":"bidlab.2","line":"104","fragment":"One completed ZPL label template","indexed_date":null,"lines":["104","104"]}
+{"key":"bidcra.3","line":"105","fragment":"if any material cost changes","indexed_date":null,"lines":["105"]}
+{"key":"bidcra.4","line":"103","fragment":"Not sure it needs to be this complicated","indexed_date":null,"lines":["103"]}
+{"key":"bidpick.0","line":"104","fragment":"a picking list for all orders","indexed_date":null,"lines":["104"]}
+{"key":"bidpick.4","line":"104","fragment":"no manual tweaking","indexed_date":null,"lines":["104"]}
+{"key":"bidjob.0","line":"104","fragment":"photos for before and after maintenance","indexed_date":null,"lines":["104","104"]}
+{"key":"bidrent.1","line":"103","fragment":"UK residential and commercial properties","indexed_date":null,"lines":["103"]}
+{"key":"zsale5.3","line":"14","fragment":"每个客户的格式不同","indexed_date":null,"lines":["14"]}
+{"key":"zsale3.0","line":"116","fragment":"可自动打印送货单","indexed_date":null,"lines":["116"]}
+{"key":"paya1.0","line":"101","fragment":"are not yet matched","indexed_date":null,"lines":["101"]}
+{"key":"skuf25.0","line":"20","fragment":"using this method for years","indexed_date":null,"lines":["20"]}
+{"key":"skuf25.1","line":"22","fragment":"one at a time","indexed_date":null,"lines":["22"]}
+{"key":"skuf25.3","line":"33","fragment":"Quantity column disappeared","indexed_date":null,"lines":["33"]}
+{"key":"skuf25.4","line":"30","fragment":"large number of products with no costs","indexed_date":null,"lines":["30"]}
+{"key":"skuf27.0","line":"15","fragment":"Supplier SKU to be auto generated","indexed_date":null,"lines":["15"]}
+{"key":"skuf27.3","line":"23","fragment":"sift through price lists","indexed_date":null,"lines":["23"]}
+{"key":"skuf27.6","line":"25","fragment":"using the UPC to match","indexed_date":null,"lines":["25"]}
+{"key":"skuf27.10","line":"29","fragment":"Then update the sheet and then Shopify","indexed_date":null,"lines":["29"]}
+{"key":"cv1.4","line":"14","fragment":"A subscription is $18/month","indexed_date":null,"lines":["14"]}
+{"key":"cv2.2","line":"16","fragment":"For US$95","indexed_date":null,"lines":["16"]}
+{"key":"xx5.0","line":"37","fragment":"Pro Lifetime: $24.99","indexed_date":null,"lines":["37"]}
+{"key":"xx4.2","line":"42","fragment":"API integration, Localization","indexed_date":null,"lines":["42"]}
+{"key":"lblp.0","line":"145","fragment":"250 labels a month","indexed_date":null,"lines":["145"]}
+{"key":"lblq.0","line":"171","fragment":"Free 200 labels per month","indexed_date":null,"lines":["171"]}
+{"key":"lblr.0","line":"169","fragment":"9.19 AUD / month","indexed_date":null,"lines":["169"]}
+{"key":"lbls.5","line":"73","fragment":"has a fixed layout","indexed_date":null,"lines":["73"]}
+{"key":"lblt.6","line":"8","fragment":"no usage meter and no watermark","indexed_date":null,"lines":["8","47"]}
+{"key":"lblt.2","line":"16","fragment":"Calibration offset X (mm)","indexed_date":null,"lines":["16"]}
+{"key":"lblv.2","line":"11","fragment":"Creating is free and easy","indexed_date":null,"lines":["11"]}
+{"key":"rik1.0","line":"11","fragment":"£29.99","indexed_date":null,"lines":["11","26"]}
+{"key":"rik1.6","line":"46","fragment":"£30.00 / month + VAT","indexed_date":null,"lines":["46"]}
+{"key":"rik2.5","line":"30","fragment":"7 Day Report Storage","indexed_date":null,"lines":["30"]}
+{"key":"rik3.0","line":"126","fragment":"£85 Inc. VAT","indexed_date":null,"lines":["126"]}
+{"key":"rik4.2","line":"92","fragment":"501,095 landlords","indexed_date":null,"lines":["92"]}
+{"key":"rik5.0","line":"19","fragment":"contain dated photos","indexed_date":null,"lines":["19"]}
+{"key":"jobp.1","line":"39","fragment":"Includes 1 User","indexed_date":null,"lines":["39"]}
+{"key":"jobq.3","line":"160","fragment":"one-time purchase of $5.99","indexed_date":null,"lines":["160"]}
+{"key":"jobq.5","line":"9","fragment":"Pro is $9.99 once","indexed_date":null,"lines":["9"]}
+{"key":"jobs.1","line":"170","fragment":"Pro Monthly £12.99","indexed_date":null,"lines":["170"]}
+{"key":"jobu.0","line":"379","fragment":"846,000 or 15%","indexed_date":null,"lines":["379"]}
+{"key":"cp1.11","line":"7","fragment":"Same product, same team, same data","indexed_date":null,"lines":["7"]}
+{"key":"stock1.0","line":"16","fragment":"$490/yr, billed annually","indexed_date":null,"lines":["16"]}
+{"key":"cp2.0","line":"27","fragment":"500 Product Variants","indexed_date":null,"lines":["27"]}
+{"key":"cp3.0","line":"13","fragment":"Download free XLSX templates","indexed_date":null,"lines":["13"]}
+{"key":"etys.0","line":"1222","fragment":"5,836","indexed_date":null,"lines":["1222","1246"]}
+{"key":"cp5.0","line":"38","fragment":"SKU numbers of items","indexed_date":null,"lines":["38"]}
+{"key":"cp6.0","line":"143","fragment":"$9.99 / month","indexed_date":null,"lines":["143"]}
+{"key":"cp7.6","line":"33","fragment":"3 fully customizable workflow stages","indexed_date":null,"lines":["33"]}
+{"key":"etyr.0","line":"143","fragment":"100 prints / month","indexed_date":null,"lines":["143"]}
+{"key":"sc1.0","line":"91","fragment":"Any order note attribute values","indexed_date":null,"lines":["91"]}
+{"key":"sc2.0","line":"57","fragment":"existing variants are deleted","indexed_date":null,"lines":["57"]}
+{"key":"sc3.0","line":"7","fragment":"total fees for each payout","indexed_date":null,"lines":["7"]}
+{"key":"sc3.2","line":"9","fragment":"starting balance, gross activity, fees","indexed_date":null,"lines":["9"]}
+{"key":"selc.0","line":"58","fragment":"can return filenames that are partial matches","indexed_date":null,"lines":["58"]}
+{"key":"seld.0","line":"255","fragment":"145,000 jobs in 2025","indexed_date":null,"lines":["255","255"]}
+{"key":"sely.2","line":"7","fragment":"matching RAW or full-size originals","indexed_date":null,"lines":["7"]}
+{"key":"sely.5","line":"11","fragment":"Free for personal and commercial use","indexed_date":null,"lines":["11"]}
+{"key":"exp2.0","line":"108","fragment":"8 people and 12 credential types","indexed_date":null,"lines":["108","314"]}
+{"key":"exp3.0","line":"67","fragment":"15 Tracked Items","indexed_date":null,"lines":["67","278"]}
+{"key":"expp.0","line":"303","fragment":"$528/year when billed annually","indexed_date":null,"lines":["303"]}
+{"key":"exp4.0","line":"89","fragment":"conditional formatting is not applied","indexed_date":null,"lines":["89"]}
+{"key":"gt5.0","line":"161","fragment":"1 device — $39","indexed_date":null,"lines":["161"]}
+{"key":"gt6.2","line":"45","fragment":"Motion Photos or Live Photos","indexed_date":null,"lines":["45"]}
+{"key":"gt7.5","line":"232","fragment":"Most of your photos should have correct original EXIFs","indexed_date":null,"lines":["232"]}
+{"key":"smer.0","line":"268","fragment":"millions of merchants from more than 175 countries","indexed_date":null,"lines":["268"]}
+{"key":"sme1.2","line":"4","fragment":"8419.8万户","indexed_date":null,"lines":["4"]}
+{"key":"sme2.0","line":"101","fragment":"人均可支配收入34230元","indexed_date":null,"lines":["101"]}
+{"key":"ps1.0","line":"42","fragment":"1.5% + £0.20","indexed_date":null,"lines":["42","176"]}
+{"key":"px2.0","line":"35","fragment":"no code required","indexed_date":null,"lines":["35","76"]}
+{"key":"ps3.1","line":"73","fragment":"0.6%-1%","indexed_date":null,"lines":["73"]}
+{"key":"cnp1.9","line":"114","fragment":"网络支付用户规模达10.17亿人","indexed_date":null,"lines":["114"]}
+{"key":"ukpay.0","line":"14","fragment":"64 per cent of all payments","indexed_date":null,"lines":["14"]}
+{"key":"uspay.0","line":"268","fragment":"two-thirds of all payments","indexed_date":null,"lines":["268"]}
+{"key":"capay.0","line":"70","fragment":"68 per cent of total payment volume","indexed_date":null,"lines":["70","79"]}
+{"key":"eupay.0","line":"110","fragment":"representing 48%","indexed_date":null,"lines":["110","110"]}
+{"key":"auspay.0","line":"46","fragment":"one in every two consumer payments","indexed_date":null,"lines":["46"]}
+{"key":"fx1.2","line":"62","fragment":"Currency units per £1","indexed_date":null,"lines":["62"]}
+{"key":"leguk.0","line":"50","fragment":"limited to what is necessary","indexed_date":null,"lines":["50","71"]}
+{"key":"legeu.0","line":"151","fragment":"a company established outside the EU","indexed_date":null,"lines":["151"]}
+{"key":"legeuv.0","line":"140","fragment":"minimal or no human intervention","indexed_date":null,"lines":["140"]}
+{"key":"legukc.0","line":"109","fragment":"get the customer to agree to an instant download","indexed_date":null,"lines":["109"]}
+{"key":"legus.0","line":"25","fragment":"Keep only what you need","indexed_date":null,"lines":["25","48"]}
+{"key":"legca.0","line":"57","fragment":"limited to that which is needed","indexed_date":null,"lines":["57"]}
+{"key":"legau.0","line":"160","fragment":"annual turnover of $3 million or less","indexed_date":null,"lines":["160"]}
+{"key":"legcn.0","line":"58","fragment":"最小范围","indexed_date":null,"lines":["58"]}
+{"key":"legcn2.0","line":"32","fragment":"履行备案手续","indexed_date":null,"lines":["32","40"]}
+{"key":"aduk.0","line":"112","fragment":"sole traders and some partnerships","indexed_date":null,"lines":["112","156"]}
+{"key":"adeu.0","line":"671","fragment":"14 days to withdraw","indexed_date":null,"lines":["671","713"]}
+{"key":"adca.2","line":"33","fragment":"unsubscribe option","indexed_date":null,"lines":["33"]}
+{"key":"adau.0","line":"19","fragment":"Make it easy to unsubscribe","indexed_date":null,"lines":["19","81"]}
+{"key":"adus.0","line":"8","fragment":"no exception for business-to-business email","indexed_date":null,"lines":["8"]}
+{"key":"adshop.0","line":"26","fragment":"Posting generic, templated, or AI-generated messages","indexed_date":null,"lines":["26"]}
+{"key":"adukf.0","line":"42","fragment":"Don't post spam","indexed_date":null,"lines":["42"]}
+{"key":"adetsy.0","line":"157","fragment":"unsolicited advertising or promotions","indexed_date":null,"lines":["157","186"]}
+{"key":"chuk3.2","line":"391","fragment":"earned less than £10,000","indexed_date":null,"lines":["391","391"]}
+{"key":"chuk1.0","line":"6","fragment":"organising Family Markets","indexed_date":null,"lines":["6"]}
+{"key":"chuk2.4","line":"62","fragment":"do not allow unsolicited promotions","indexed_date":null,"lines":["62"]}
+{"key":"pza3.5","line":"29","fragment":"every product that uses it updates","indexed_date":null,"lines":["29"]}
+{"key":"pza3.3","line":"12","fragment":"We import your data free","indexed_date":null,"lines":["12"]}
+{"key":"pza2.1","line":"16","fragment":"$19","indexed_date":null,"lines":["16","18"]}
+{"key":"pza1.1","line":"35","fragment":"every product made with it updates too","indexed_date":null,"lines":["35"]}
+{"key":"pza1.0","line":"31","fragment":"Change a material cost","indexed_date":null,"lines":["31"]}
+{"key":"skua1.0","line":"193","fragment":"60-Day Bulk Edit History","indexed_date":null,"lines":["193"]}
+{"key":"skua2.0","line":"193","fragment":"10 Products","indexed_date":null,"lines":["193"]}
+{"key":"skua3.0","line":"39","fragment":"comparison is free","indexed_date":null,"lines":["39"]}
+{"key":"skua3.1","line":"8","fragment":"$12.00 USD or more","indexed_date":null,"lines":["8","42"]}
+{"key":"skua3.2","line":"22","fragment":"100 items/variant rows","indexed_date":null,"lines":["22"]}
+{"key":"ffco.1","line":"183","fragment":"Free members get 6 bids","indexed_date":null,"lines":["183"]}
+{"key":"fcon.2","line":"51","fragment":"offsite communication","indexed_date":null,"lines":["51"]}
+{"key":"bcerd.1","line":"44","fragment":"No email or registration required","indexed_date":null,"lines":["44"]}
+{"key":"bcerd.2","line":"60","fragment":"A free Excel file","indexed_date":null,"lines":["60"]}
+{"key":"zhpr.0","line":"286","fragment":"一年会员费用 ¥68.00","indexed_date":null,"lines":["286"]}
+{"key":"zhpr.1","line":"281","fragment":"1年客户积分 ¥288.00","indexed_date":null,"lines":["281"]}
+{"key":"zhpr.2","line":"307","fragment":"纯手机端1用户1年 ¥698.00","indexed_date":null,"lines":["307"]}
+{"key":"zhpr.3","line":"52","fragment":"大订单支持分批发货","indexed_date":null,"lines":["52"]}
+{"key":"zhpr.4","line":"382","fragment":"发票查验额度-300张 ¥85.00","indexed_date":null,"lines":["382"]}
+{"key":"zsale2.0","line":"19","fragment":"一客一价","indexed_date":null,"lines":["19","55"]}
+{"key":"zsale1.2","line":"50","fragment":"栏目和计价公式","indexed_date":null,"lines":["50"]}
+{"key":"zsale2.4","line":"82","fragment":"每月可开 200 张单据","indexed_date":null,"lines":["82"]}
+{"key":"zbid1.0","line":"55","fragment":"¥499.00","indexed_date":null,"lines":["55"]}
+{"key":"zbid1.1","line":"17","fragment":"¥500.00","indexed_date":null,"lines":["17"]}
+{"key":"alt1.0","line":"86","fragment":"your qualifying income is over","indexed_date":null,"lines":["86","145"]}
+{"key":"alt3.0","line":"404","fragment":"Total filament cost","indexed_date":null,"lines":["404"]}
+{"key":"alt4.1","line":"32","fragment":"6-minute intervals","indexed_date":null,"lines":["32"]}
+{"key":"alt5.0","line":"52","fragment":"Calendar access, to view","indexed_date":null,"lines":["52"]}
+{"key":"alt6.0","line":"137","fragment":"5% per order capped","indexed_date":null,"lines":["137"]}
+{"key":"alt7.2","line":"201","fragment":"解析 支付宝、微信支付","indexed_date":null,"lines":["201"]}
+{"key":"alt8.0","line":"185","fragment":"发票合并到一张 A4 纸","indexed_date":null,"lines":["185"]}
+{"key":"alt10.0","line":"176","fragment":"matching two points","indexed_date":null,"lines":["176"]}
+{"key":"alt11.0","line":"48","fragment":"multiple languages on all simulators","indexed_date":null,"lines":["48"]}
+{"key":"alt12.0","line":"18","fragment":"Up to 20 stops","indexed_date":null,"lines":["18"]}
+{"key":"alt13.0","line":"313","fragment":"Unlock Subscription Limit £0.99","indexed_date":null,"lines":["313"]}
+{"key":"alt14.0","line":"20","fragment":"PDF or image","indexed_date":null,"lines":["20","75"]}
+{"key":"alt15.0","line":"150","fragment":"Up to 200 orders a month","indexed_date":null,"lines":["150"]}
+{"key":"mtfree.0","line":"125","fragment":"bridging software can connect","indexed_date":null,"lines":["125"]}
+{"key":"metfree.3","line":"197","fragment":"not all images have a JSON companion","indexed_date":null,"lines":["197"]}
+{"key":"ukcertz.0","line":"41","fragment":"£29/month","indexed_date":null,"lines":["41","100"]}
+{"key":"uscertz.3","line":"215","fragment":"£24.99 once","indexed_date":null,"lines":["215"]}
+{"key":"wbzz.0","line":"14","fragment":"GNI per capita, PPP","indexed_date":null,"lines":["14","49"]}
+{"key":"gchpr.1","line":"147","fragment":"2109.8 亿笔","indexed_date":null,"lines":["147"]}
+{"key":"gusa12.0","line":"60","fragment":"17.9 percent","indexed_date":null,"lines":["60"]}
+{"key":"gca21.0","line":"172","fragment":"1,079,188","indexed_date":null,"lines":["172","186"]}
+{"key":"auecom.0","line":"176","fragment":"232,912","indexed_date":null,"lines":["176"]}
+{"key":"eurb12.1","line":"87","fragment":"21.38% of small enterprises","indexed_date":null,"lines":["87"]}
+{"key":"payales.1","line":"124","fragment":"Up to 100 Orders Per Month","indexed_date":null,"lines":["124"]}
+{"key":"paya2.1","line":"113","fragment":"Up to 50 orders per export","indexed_date":null,"lines":["113"]}
+{"key":"sku_f1.2","line":"22","fragment":"200 supplier rows","indexed_date":null,"lines":["22"]}
+{"key":"sku_f3.0","line":"21","fragment":"reusable supplier column mappings","indexed_date":null,"lines":["21"]}
+{"key":"sku_dn.1","line":"48","fragment":"how clean the file is","indexed_date":null,"lines":["48"]}
+{"key":"sku_f2.0","line":"39","fragment":"Bring over your products","indexed_date":null,"lines":["39"]}
+{"key":"certch.0","line":"114","fragment":"a CPD-accredited training provider","indexed_date":null,"lines":["114"]}
+{"key":"zrule.0","line":"247","fragment":"第七条 禁止线下交易","indexed_date":null,"lines":["247"]}
+{"key":"zrule2.0","line":"348","fragment":"0.6%-20%","indexed_date":null,"lines":["348"]}
+{"key":"zfees.0","line":"4","fragment":"0%-20%","indexed_date":null,"lines":["4"]}
+{"key":"migd1.0","line":"273","fragment":"more than 1.5 billion people","indexed_date":null,"lines":["273"]}
+{"key":"migd2.0","line":"259","fragment":"operating system can assign a new timestamp","indexed_date":null,"lines":["259"]}
+{"key":"wakt1.0","line":"100","fragment":"save it as a template","indexed_date":null,"lines":["100","137"]}
+{"key":"jobuk2.0","line":"51","fragment":"$756/year","indexed_date":null,"lines":["51"]}
+{"key":"sgpay11.0","line":"192","fragment":"link the UEN","indexed_date":null,"lines":["192"]}
+{"key":"sgpay12.1","line":"25","fragment":"Implementation Roadmap","indexed_date":null,"lines":["25","28"]}
+{"key":"sgleg16.1","line":"55","fragment":"Over 94.6% of SMEs","indexed_date":null,"lines":["55"]}
+{"key":"sgleg15.2","line":"439","fragment":"Personal Data Protection Act of 2012","indexed_date":null,"lines":["439"]}

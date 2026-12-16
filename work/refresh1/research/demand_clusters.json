@@ -1,0 +1,1096 @@
+[
+  {
+    "cluster_id": "SKU",
+    "cluster_name": "供货调价复核",
+    "shared_job": "供货表与店铺导出表比对，交付变价清单与需人工确认的行",
+    "user_segment": "有重复供应商和稳定货号的 Shopify 多规格店主及代运营",
+    "partial_fit": "主要缺口是是否单买复核，不含上架",
+    "total_signals": 22,
+    "core_signals": 22,
+    "strict_signals": 15,
+    "primary_signal_ids": [
+      "D001",
+      "D002",
+      "D003",
+      "D004",
+      "D005",
+      "D006",
+      "D120",
+      "D121",
+      "D195",
+      "D196",
+      "D197",
+      "D198",
+      "D199",
+      "D200",
+      "D201",
+      "D219",
+      "D220",
+      "D222",
+      "D223",
+      "D224",
+      "D225",
+      "D226"
+    ],
+    "secondary_sources": [
+      "E001",
+      "E002",
+      "E033",
+      "E047",
+      "E074",
+      "E085",
+      "E086",
+      "E087",
+      "E088",
+      "E089",
+      "E090",
+      "E091",
+      "E129",
+      "E130",
+      "E131",
+      "E132",
+      "E146",
+      "E147",
+      "E148",
+      "E149",
+      "E150"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 7,
+      "I": 2,
+      "N": 0,
+      "?": 13
+    },
+    "markets": {
+      "EN": 20,
+      "AU": 1,
+      "US": 1
+    },
+    "channels": {
+      "Shopify Community": 13,
+      "Shopify App Store": 2,
+      "Freelancer": 7
+    }
+  },
+  {
+    "cluster_id": "CERT",
+    "cluster_name": "培训到期表修整",
+    "shared_job": "把混合有效期、免修及续训规则移回原有表格",
+    "user_segment": "10–49人企业行政或培训协调人",
+    "partial_fit": "有定制中选，尚无小团队单买规则整理的证据",
+    "total_signals": 15,
+    "core_signals": 14,
+    "strict_signals": 6,
+    "primary_signal_ids": [
+      "D077",
+      "D078",
+      "D079",
+      "D080",
+      "D081",
+      "D082",
+      "D083",
+      "D084",
+      "D085",
+      "D129",
+      "D202",
+      "D203",
+      "D204",
+      "D205",
+      "D206"
+    ],
+    "secondary_sources": [
+      "E022",
+      "E040",
+      "E041",
+      "E042",
+      "E043",
+      "E092",
+      "E093",
+      "E119",
+      "E120",
+      "E133",
+      "E151",
+      "E152"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 5,
+      "I": 4,
+      "N": 0,
+      "?": 6
+    },
+    "markets": {
+      "EN": 15
+    },
+    "channels": {
+      "Microsoft Learn": 6,
+      "Smartsheet": 3,
+      "Capterra": 1,
+      "Freelancer": 5
+    }
+  },
+  {
+    "cluster_id": "STORE",
+    "cluster_name": "按客出对账表",
+    "shared_job": "批量按客户样式拆分送货记录，复核笔数和金额",
+    "user_segment": "中国大陆批发档口、跟单员、代账协作方",
+    "partial_fit": "收费样本大多购买整套管理软件，格式单项有距离",
+    "total_signals": 15,
+    "core_signals": 13,
+    "strict_signals": 13,
+    "primary_signal_ids": [
+      "D018",
+      "D019",
+      "D020",
+      "D021",
+      "D032",
+      "D033",
+      "D034",
+      "D138",
+      "D139",
+      "D140",
+      "D163",
+      "D164",
+      "D165",
+      "D216",
+      "D217"
+    ],
+    "secondary_sources": [
+      "E048",
+      "E094",
+      "E095",
+      "E096",
+      "E097",
+      "E099",
+      "E100",
+      "E101",
+      "E102",
+      "E103",
+      "E134",
+      "E135",
+      "E136",
+      "E153",
+      "E154",
+      "E155"
+    ],
+    "payment_mix": {
+      "P": 3,
+      "W": 2,
+      "T": 0,
+      "I": 2,
+      "N": 2,
+      "?": 6
+    },
+    "markets": {
+      "CN": 13,
+      "ZH": 2
+    },
+    "channels": {
+      "V2EX": 6,
+      "Apple App Store": 8,
+      "猪八戒": 1
+    }
+  },
+  {
+    "cluster_id": "LABEL",
+    "cluster_name": "到货配签",
+    "shared_job": "按实收量展开标签，先试一页再批打",
+    "user_segment": "固定纸型且已具有效条码的小店收货员",
+    "partial_fit": "付费与硬件定制重合，难控制远程排障成本",
+    "total_signals": 19,
+    "core_signals": 19,
+    "strict_signals": 16,
+    "primary_signal_ids": [
+      "D099",
+      "D100",
+      "D101",
+      "D102",
+      "D103",
+      "D122",
+      "D123",
+      "D132",
+      "D133",
+      "D134",
+      "D135",
+      "D136",
+      "D137",
+      "D141",
+      "D142",
+      "D207",
+      "D208",
+      "D209",
+      "D221"
+    ],
+    "secondary_sources": [
+      "E003",
+      "E005",
+      "E006",
+      "E007",
+      "E008",
+      "E009",
+      "E010",
+      "E011",
+      "E047",
+      "E074"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 1,
+      "T": 3,
+      "I": 6,
+      "N": 0,
+      "?": 9
+    },
+    "markets": {
+      "EN": 11,
+      "CA": 2,
+      "UK": 1,
+      "US": 2,
+      "IT": 1,
+      "CN": 2
+    },
+    "channels": {
+      "Shopify Community": 10,
+      "Shopify App Store": 4,
+      "Apple App Store": 2,
+      "Freelancer": 3
+    }
+  },
+  {
+    "cluster_id": "CRAFT",
+    "cluster_name": "手作旧表复价",
+    "shared_job": "整理原有材料表，找出材料涨价后应复查的成品",
+    "user_segment": "有稳定物料清单的手作市集与网店卖家",
+    "partial_fit": "现有免费产品已覆盖主要计算，人工转表价值未知",
+    "total_signals": 19,
+    "core_signals": 16,
+    "strict_signals": 6,
+    "primary_signal_ids": [
+      "D072",
+      "D073",
+      "D074",
+      "D075",
+      "D076",
+      "D130",
+      "D131",
+      "D185",
+      "D186",
+      "D187",
+      "D188",
+      "D189",
+      "D190",
+      "D191",
+      "D192",
+      "D193",
+      "D194",
+      "D210",
+      "D211"
+    ],
+    "secondary_sources": [
+      "E023",
+      "E024",
+      "E025",
+      "E026",
+      "E027",
+      "E028",
+      "E076",
+      "E077",
+      "E078",
+      "E079",
+      "E080",
+      "E081",
+      "E082",
+      "E083",
+      "E084"
+    ],
+    "payment_mix": {
+      "P": 1,
+      "W": 1,
+      "T": 2,
+      "I": 4,
+      "N": 1,
+      "?": 10
+    },
+    "markets": {
+      "EN": 14,
+      "UK": 5
+    },
+    "channels": {
+      "Reddit": 10,
+      "Capterra": 2,
+      "Folksy": 5,
+      "Freelancer": 2
+    }
+  },
+  {
+    "cluster_id": "PICK",
+    "cluster_name": "定制单分批拣货",
+    "shared_job": "把待制变体按工序汇总，并保留订单回查号",
+    "user_segment": "每周集中备货的个性化小店",
+    "partial_fit": "真实付费更接近低价应用，定制信息未必导得出",
+    "total_signals": 13,
+    "core_signals": 11,
+    "strict_signals": 2,
+    "primary_signal_ids": [
+      "D007",
+      "D008",
+      "D009",
+      "D010",
+      "D011",
+      "D012",
+      "D013",
+      "D125",
+      "D126",
+      "D168",
+      "D169",
+      "D212",
+      "D213"
+    ],
+    "secondary_sources": [
+      "E027",
+      "E028",
+      "E029",
+      "E030",
+      "E031",
+      "E032",
+      "E047",
+      "E074",
+      "E076"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 2,
+      "I": 4,
+      "N": 0,
+      "?": 7
+    },
+    "markets": {
+      "EN": 11,
+      "US": 1,
+      "AU": 1
+    },
+    "channels": {
+      "Reddit": 9,
+      "Shopify App Store": 2,
+      "Freelancer": 2
+    }
+  },
+  {
+    "cluster_id": "RENT",
+    "cluster_name": "退租逐室核对",
+    "shared_job": "将旧清单转为可逐室带走核对的空表",
+    "user_segment": "自管少数物业、已有入住清单的房东",
+    "partial_fit": "已付费常买独立第三方到场服务，无法用自助文件替代",
+    "total_signals": 11,
+    "core_signals": 10,
+    "strict_signals": 9,
+    "primary_signal_ids": [
+      "D066",
+      "D143",
+      "D144",
+      "D145",
+      "D146",
+      "D147",
+      "D148",
+      "D149",
+      "D150",
+      "D151",
+      "D215"
+    ],
+    "secondary_sources": [
+      "E012",
+      "E013",
+      "E014",
+      "E015",
+      "E016",
+      "E017",
+      "E075"
+    ],
+    "payment_mix": {
+      "P": 2,
+      "W": 0,
+      "T": 1,
+      "I": 6,
+      "N": 0,
+      "?": 2
+    },
+    "markets": {
+      "UK": 11
+    },
+    "channels": {
+      "Reddit": 1,
+      "OpenRent": 9,
+      "Freelancer": 1
+    }
+  },
+  {
+    "cluster_id": "MIG",
+    "cluster_name": "相册迁移验收",
+    "shared_job": "在本机只读列出疑似缺失、日期冲突和无法配对的项目",
+    "user_segment": "Google Photos 迁出后有两套副本的家庭档案用户",
+    "partial_fit": "有历史工具自付，但验证清单与完整修复价值不同",
+    "total_signals": 15,
+    "core_signals": 15,
+    "strict_signals": 7,
+    "primary_signal_ids": [
+      "D170",
+      "D171",
+      "D172",
+      "D173",
+      "D174",
+      "D175",
+      "D176",
+      "D177",
+      "D178",
+      "D179",
+      "D180",
+      "D181",
+      "D182",
+      "D183",
+      "D184"
+    ],
+    "secondary_sources": [
+      "E044",
+      "E045",
+      "E046",
+      "E118",
+      "E137",
+      "E138"
+    ],
+    "payment_mix": {
+      "P": 3,
+      "W": 0,
+      "T": 0,
+      "I": 3,
+      "N": 3,
+      "?": 6
+    },
+    "markets": {
+      "EN": 9,
+      "ZH": 5,
+      "CN": 1
+    },
+    "channels": {
+      "Reddit": 8,
+      "GitHub": 1,
+      "V2EX": 6
+    }
+  },
+  {
+    "cluster_id": "JOB",
+    "cluster_name": "施工照片交付页",
+    "shared_job": "按工单成对整理前后图，一次导出带品牌的客户报告",
+    "user_segment": "小型安装和维护队长",
+    "partial_fit": "支出主要发生在团队协作，低价离线工具密集",
+    "total_signals": 10,
+    "core_signals": 9,
+    "strict_signals": 2,
+    "primary_signal_ids": [
+      "D060",
+      "D061",
+      "D062",
+      "D063",
+      "D064",
+      "D065",
+      "D127",
+      "D128",
+      "D167",
+      "D214"
+    ],
+    "secondary_sources": [
+      "E018",
+      "E019",
+      "E020",
+      "E021",
+      "E022",
+      "E140"
+    ],
+    "payment_mix": {
+      "P": 1,
+      "W": 0,
+      "T": 1,
+      "I": 6,
+      "N": 2,
+      "?": 0
+    },
+    "markets": {
+      "EN": 8,
+      "CA": 1,
+      "US": 1
+    },
+    "channels": {
+      "Reddit": 6,
+      "Apple App Store": 2,
+      "G2": 1,
+      "Freelancer": 1
+    }
+  },
+  {
+    "cluster_id": "PAY",
+    "cluster_name": "结算差异标注",
+    "shared_job": "把一批结算明细与订单汇总按币种和时间分组对照",
+    "user_segment": "自己核对 Shopify Payments 的店主或记账助理",
+    "partial_fit": "内置报告与专用应用已覆盖常见场景，数据风险高",
+    "total_signals": 10,
+    "core_signals": 9,
+    "strict_signals": 9,
+    "primary_signal_ids": [
+      "D091",
+      "D092",
+      "D093",
+      "D094",
+      "D095",
+      "D096",
+      "D097",
+      "D098",
+      "D124",
+      "D218"
+    ],
+    "secondary_sources": [
+      "E034",
+      "E035",
+      "E047",
+      "E074",
+      "E116",
+      "E127",
+      "E128"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 1,
+      "I": 1,
+      "N": 0,
+      "?": 8
+    },
+    "markets": {
+      "EN": 8,
+      "AU": 1,
+      "US": 1
+    },
+    "channels": {
+      "Shopify Community": 8,
+      "Shopify App Store": 1,
+      "Freelancer": 1
+    }
+  },
+  {
+    "cluster_id": "SELECT",
+    "cluster_name": "客选清单回查",
+    "shared_job": "将客户选片编号与文件名匹配，单列重名与未命中",
+    "user_segment": "婚礼和活动摄影师",
+    "partial_fit": "重复痛点清楚，缺购买信号",
+    "total_signals": 7,
+    "core_signals": 7,
+    "strict_signals": 5,
+    "primary_signal_ids": [
+      "D048",
+      "D049",
+      "D050",
+      "D051",
+      "D052",
+      "D053",
+      "D054"
+    ],
+    "secondary_sources": [
+      "E036",
+      "E037",
+      "E038",
+      "E039"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 0,
+      "N": 0,
+      "?": 7
+    },
+    "markets": {
+      "EN": 7
+    },
+    "channels": {
+      "Adobe Community": 4,
+      "Lightroom Queen": 1,
+      "Reddit": 2
+    }
+  },
+  {
+    "cluster_id": "TIME",
+    "cluster_name": "工时计费例外",
+    "shared_job": "导出前按委托约定重算最低时长与取整",
+    "user_segment": "顾问工作室与自由职业者",
+    "partial_fit": "功能需求集中在已有软件社区",
+    "total_signals": 7,
+    "core_signals": 7,
+    "strict_signals": 7,
+    "primary_signal_ids": [
+      "D156",
+      "D157",
+      "D158",
+      "D159",
+      "D160",
+      "D161",
+      "D162"
+    ],
+    "secondary_sources": [
+      "E106"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 3,
+      "N": 0,
+      "?": 4
+    },
+    "markets": {
+      "EN": 7
+    },
+    "channels": {
+      "Hacker News": 1,
+      "Toggl Community": 6
+    }
+  },
+  {
+    "cluster_id": "ROUTE",
+    "cluster_name": "固定站点日选",
+    "shared_job": "只排序当日要跑的固定站点，交已有导航",
+    "user_segment": "兼职派送员及小车队",
+    "partial_fit": "完整导航的支出不等于轻量排序预算",
+    "total_signals": 5,
+    "core_signals": 5,
+    "strict_signals": 1,
+    "primary_signal_ids": [
+      "D109",
+      "D110",
+      "D111",
+      "D112",
+      "D113"
+    ],
+    "secondary_sources": [
+      "E113"
+    ],
+    "payment_mix": {
+      "P": 1,
+      "W": 1,
+      "T": 0,
+      "I": 1,
+      "N": 2,
+      "?": 0
+    },
+    "markets": {
+      "EN": 4,
+      "CA": 1
+    },
+    "channels": {
+      "Reddit": 4,
+      "Google Play": 1
+    }
+  },
+  {
+    "cluster_id": "RENEW",
+    "cluster_name": "变价续订日历",
+    "shared_job": "标记活动价结束、下次扣款和取消动作",
+    "user_segment": "多订阅用户",
+    "partial_fit": "有愿付表态，低价和系统功能压价",
+    "total_signals": 5,
+    "core_signals": 5,
+    "strict_signals": 2,
+    "primary_signal_ids": [
+      "D024",
+      "D025",
+      "D044",
+      "D045",
+      "D046"
+    ],
+    "secondary_sources": [
+      "E114"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 2,
+      "T": 0,
+      "I": 1,
+      "N": 0,
+      "?": 2
+    },
+    "markets": {
+      "ZH": 1,
+      "CN": 1,
+      "EN": 3
+    },
+    "channels": {
+      "V2EX": 2,
+      "Reddit": 3
+    }
+  },
+  {
+    "cluster_id": "FP",
+    "cluster_name": "发票排版核对",
+    "shared_job": "本地按纸型分组并检查漏页",
+    "user_segment": "中国大陆差旅报销人员",
+    "partial_fit": "拒付及自建多，完整合规查验不在范围内",
+    "total_signals": 9,
+    "core_signals": 6,
+    "strict_signals": 6,
+    "primary_signal_ids": [
+      "D014",
+      "D015",
+      "D016",
+      "D017",
+      "D030",
+      "D031",
+      "D035",
+      "D036",
+      "D037"
+    ],
+    "secondary_sources": [
+      "E048",
+      "E098",
+      "E110"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 0,
+      "N": 3,
+      "?": 6
+    },
+    "markets": {
+      "ZH": 4,
+      "CN": 5
+    },
+    "channels": {
+      "V2EX": 4,
+      "GitHub": 2,
+      "Apple App Store": 3
+    }
+  },
+  {
+    "cluster_id": "BILL",
+    "cluster_name": "个人账单去重",
+    "shared_job": "把跨支付平台的疑似重复交易列给本人确认",
+    "user_segment": "自托管记账用户",
+    "partial_fit": "账单格式多且隐私风险高",
+    "total_signals": 6,
+    "core_signals": 5,
+    "strict_signals": 5,
+    "primary_signal_ids": [
+      "D026",
+      "D027",
+      "D038",
+      "D039",
+      "D040",
+      "D041"
+    ],
+    "secondary_sources": [
+      "E048",
+      "E109"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 1,
+      "T": 0,
+      "I": 0,
+      "N": 1,
+      "?": 4
+    },
+    "markets": {
+      "CN": 5,
+      "ZH": 1
+    },
+    "channels": {
+      "GitHub": 4,
+      "V2EX": 2
+    }
+  },
+  {
+    "cluster_id": "PRINT3",
+    "cluster_name": "打印报价分摊",
+    "shared_job": "分摊设计和工时成本，生成客户可读明细",
+    "user_segment": "小型3D打印接单者",
+    "partial_fit": "主观报价判断难自动化",
+    "total_signals": 4,
+    "core_signals": 4,
+    "strict_signals": 0,
+    "primary_signal_ids": [
+      "D152",
+      "D153",
+      "D154",
+      "D155"
+    ],
+    "secondary_sources": [
+      "E105"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 1,
+      "N": 0,
+      "?": 3
+    },
+    "markets": {
+      "EN": 4
+    },
+    "channels": {
+      "Reddit": 3,
+      "Prusa Forum": 1
+    }
+  },
+  {
+    "cluster_id": "DTF",
+    "cluster_name": "定尺拼版预检",
+    "shared_job": "在交给打印店前核对尺寸、边距及版面",
+    "user_segment": "服装转印小店",
+    "partial_fit": "成本敏感且图像授权和生产错误风险高",
+    "total_signals": 5,
+    "core_signals": 3,
+    "strict_signals": 2,
+    "primary_signal_ids": [
+      "D055",
+      "D056",
+      "D057",
+      "D058",
+      "D059"
+    ],
+    "secondary_sources": [
+      "E108"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 2,
+      "N": 3,
+      "?": 0
+    },
+    "markets": {
+      "EN": 4,
+      "NL": 1
+    },
+    "channels": {
+      "Reddit": 3,
+      "Shopify Community": 2
+    }
+  },
+  {
+    "cluster_id": "SHOT",
+    "cluster_name": "商店截图校验",
+    "shared_job": "批查多语言截图尺寸及遗漏",
+    "user_segment": "独立应用开发者",
+    "partial_fit": "免费工具强且商店规则多变",
+    "total_signals": 5,
+    "core_signals": 3,
+    "strict_signals": 0,
+    "primary_signal_ids": [
+      "D104",
+      "D105",
+      "D106",
+      "D107",
+      "D108"
+    ],
+    "secondary_sources": [
+      "E004",
+      "E112"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 1,
+      "N": 2,
+      "?": 2
+    },
+    "markets": {
+      "EN": 5
+    },
+    "channels": {
+      "Reddit": 4,
+      "Hacker News": 1
+    }
+  },
+  {
+    "cluster_id": "CLEAN",
+    "cluster_name": "换客清扫确认",
+    "shared_job": "按日历发起换客清洁确认并提示未接单",
+    "user_segment": "小型短租经营者",
+    "partial_fit": "房源同步和任务遗漏需要随时支持",
+    "total_signals": 5,
+    "core_signals": 4,
+    "strict_signals": 0,
+    "primary_signal_ids": [
+      "D067",
+      "D068",
+      "D069",
+      "D070",
+      "D071"
+    ],
+    "secondary_sources": [
+      "E107"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 1,
+      "N": 1,
+      "?": 3
+    },
+    "markets": {
+      "EN": 5
+    },
+    "channels": {
+      "Reddit": 5
+    }
+  },
+  {
+    "cluster_id": "SUB",
+    "cluster_name": "双语字幕时轴检查",
+    "shared_job": "标出多行错位、过长和遮挡",
+    "user_segment": "拥有素材权利的创作者",
+    "partial_fit": "购买相邻能力不代表愿为时轴付费",
+    "total_signals": 5,
+    "core_signals": 4,
+    "strict_signals": 4,
+    "primary_signal_ids": [
+      "D028",
+      "D029",
+      "D042",
+      "D043",
+      "D166"
+    ],
+    "secondary_sources": [
+      "E111"
+    ],
+    "payment_mix": {
+      "P": 1,
+      "W": 0,
+      "T": 0,
+      "I": 0,
+      "N": 0,
+      "?": 4
+    },
+    "markets": {
+      "ZH": 4,
+      "CN": 1
+    },
+    "channels": {
+      "GitHub": 4,
+      "Apple App Store": 1
+    }
+  },
+  {
+    "cluster_id": "MTD",
+    "cluster_name": "报税前表格准备",
+    "shared_job": "核对表格是否具备桥接工具需要的列",
+    "user_segment": "英国有租赁或个体收入者",
+    "partial_fit": "政策和错误成本超过单人试验收益",
+    "total_signals": 5,
+    "core_signals": 5,
+    "strict_signals": 1,
+    "primary_signal_ids": [
+      "D086",
+      "D087",
+      "D088",
+      "D089",
+      "D090"
+    ],
+    "secondary_sources": [
+      "E104",
+      "E117"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 2,
+      "N": 3,
+      "?": 0
+    },
+    "markets": {
+      "UK": 5
+    },
+    "channels": {
+      "MoneySavingExpert": 5
+    }
+  },
+  {
+    "cluster_id": "BANK",
+    "cluster_name": "银行文件导入检查",
+    "shared_job": "标示对账单转换后列错位和余额异常",
+    "user_segment": "会计软件使用者",
+    "partial_fit": "金融原件敏感，格式长尾大",
+    "total_signals": 6,
+    "core_signals": 6,
+    "strict_signals": 6,
+    "primary_signal_ids": [
+      "D114",
+      "D115",
+      "D116",
+      "D117",
+      "D118",
+      "D119"
+    ],
+    "secondary_sources": [
+      "E115",
+      "E139"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 0,
+      "N": 0,
+      "?": 6
+    },
+    "markets": {
+      "UK": 4,
+      "EN": 2
+    },
+    "channels": {
+      "QuickFile": 6
+    }
+  },
+  {
+    "cluster_id": "PHOTO",
+    "cluster_name": "图库重复复查",
+    "shared_job": "让用户只读识别旅行连拍与重复库",
+    "user_segment": "家庭照片用户",
+    "partial_fit": "替代强，缺独立付费证据",
+    "total_signals": 3,
+    "core_signals": 3,
+    "strict_signals": 3,
+    "primary_signal_ids": [
+      "D022",
+      "D023",
+      "D047"
+    ],
+    "secondary_sources": [
+      "E039",
+      "E138"
+    ],
+    "payment_mix": {
+      "P": 0,
+      "W": 0,
+      "T": 0,
+      "I": 0,
+      "N": 0,
+      "?": 3
+    },
+    "markets": {
+      "ZH": 2,
+      "EN": 1
+    },
+    "channels": {
+      "V2EX": 2,
+      "Apple Community": 1
+    }
+  }
+]

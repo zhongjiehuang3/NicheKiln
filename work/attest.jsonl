@@ -1,0 +1,370 @@
+{"key":"en2.1","orig":"deleted ALL inventory values","dd":"October 19, 2023","line":"27","url_ok":true,"quote_ok":true}
+{"key":"en2.2","orig":"erased all non-primary product images","dd":"November 24, 2020","line":"26","url_ok":true,"quote_ok":true}
+{"key":"en2.5","orig":"keeping other things unchanged","dd":"January 29, 2024","line":"14","url_ok":true,"quote_ok":true}
+{"key":"en2.7","orig":"more than 10,000 SKU","dd":"July 27, 2022","line":"17","url_ok":true,"quote_ok":true}
+{"key":"en2.8","orig":"all the rest of the product configurations","dd":"August 12, 2021","line":"20","url_ok":true,"quote_ok":true}
+{"key":"en2.10","orig":"variants are getting removed","dd":"February 15, 2023","line":"20","url_ok":true,"quote_ok":true}
+{"key":"en1.0","orig":"open each order","dd":"June 30 2026","line":"21","url_ok":true,"quote_ok":true}
+{"key":"en1.2","orig":"spreadsheet for each order","dd":"September 12 2023","line":"19","url_ok":true,"quote_ok":true}
+{"key":"en1.3","orig":"copy and paste everything over","dd":"","line":"20","url_ok":true,"quote_ok":true}
+{"key":"en1.4","orig":"I made 2 if the same thing","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"en1.5","orig":"which ones I have or haven’t made","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"en1.7","orig":"mix up a few orders","dd":"","line":"18","url_ok":true,"quote_ok":true}
+{"key":"en1.10","orig":"master list","dd":"","line":"18","url_ok":true,"quote_ok":true}
+{"key":"cn1.8","orig":"缩放 6 张发票","dd":"Dec 4, 2023","line":"24","url_ok":true,"quote_ok":true}
+{"key":"cn1.1","orig":"一个个打印比较花费时间","dd":"Sep 7, 2023","line":"18","url_ok":true,"quote_ok":true}
+{"key":"cn1.11","orig":"手动录入到用于报销","dd":"Aug 14, 2020","line":"18","url_ok":true,"quote_ok":true}
+{"key":"cn1.0","orig":"绝不花一分钱","dd":"","line":"15","url_ok":true,"quote_ok":true}
+{"key":"ng1.0","orig":"单一 Excel 文件管理容易导致混乱","dd":"Mar 5, 2025","line":"16","url_ok":true,"quote_ok":true}
+{"key":"ng1.1","orig":"两百个左右的 SKU","dd":"2022-11-14","line":"25","url_ok":true,"quote_ok":true}
+{"key":"ng1.3","orig":"采购申请，入库出库","dd":"May 21, 2021","line":"12","url_ok":true,"quote_ok":true}
+{"key":"cn6.9","orig":"推荐一个收费的云财务系统","dd":"Nov 18, 2025","line":"5","url_ok":true,"quote_ok":true}
+{"key":"ng4.0","orig":"半自动删除重复的照片","dd":"Jun 4, 2019","line":"21","url_ok":true,"quote_ok":true}
+{"key":"ng4.3","orig":"精选照片太费神","dd":"2023-10-09","line":"12","url_ok":true,"quote_ok":true}
+{"key":"ng5.0","orig":"到期前几天自动发送提醒","dd":"2023-12-06","line":"15","url_ok":true,"quote_ok":true}
+{"key":"ng5.2","orig":"订阅一项服务的价格是波动的","dd":"2022/05/13","line":"14","url_ok":true,"quote_ok":true}
+{"key":"ng6.3","orig":"头部文本缩了一行","dd":"Jul 1, 2026","line":"140","url_ok":true,"quote_ok":true}
+{"key":"ng6.4","orig":"手动删除其中一个重复的记录","dd":"2025-03-30","line":"137","url_ok":true,"quote_ok":true}
+{"key":"ng7.0","orig":"直接出视频框外","dd":"Jun 11, 2026","line":"134","url_ok":true,"quote_ok":true}
+{"key":"ng7.6","orig":"原字幕很多换行","dd":"Mar 18, 2025","line":"143","url_ok":true,"quote_ok":true}
+{"key":"ng8.2","orig":"发票扫描成图片保存为pdf","dd":"Jul 28, 2025","line":"152","url_ok":true,"quote_ok":true}
+{"key":"ng8.7","orig":"只识别了表格中的内容","dd":"Oct 14, 2025","line":"130","url_ok":true,"quote_ok":true}
+{"key":"shop1.4","orig":"分享功能明细太复杂","dd":"2022/02/28","line":"112","url_ok":true,"quote_ok":true}
+{"key":"shop1.7","orig":"每年都充值","dd":"2025/07/11","line":"63","url_ok":true,"quote_ok":true}
+{"key":"shop1.0","orig":"我客户都是欠帐的","dd":"2025/02/25","line":"100","url_ok":true,"quote_ok":true}
+{"key":"fp1.1","orig":"发票抬头和税号开错的","dd":"2024/03/27","line":"69","url_ok":true,"quote_ok":true}
+{"key":"fp1.7","orig":"费用有点伤不起","dd":"2024/07/03","line":"69","url_ok":true,"quote_ok":true}
+{"key":"fp1.3","orig":"导出excel功能真的帮了大忙","dd":"2024/12/07","line":"86","url_ok":true,"quote_ok":true}
+{"key":"bk1.4","orig":"手动在 Beancount 中补全商品明细","dd":"Jun 10, 2026","line":"139","url_ok":true,"quote_ok":true}
+{"key":"bk1.7","orig":"备注里面没有支付方式","dd":"Aug 13, 2025","line":"109","url_ok":true,"quote_ok":true}
+{"key":"bk2.1","orig":"搜索功能也是付费的","dd":"Dec 16, 2025","line":"16","url_ok":true,"quote_ok":true}
+{"key":"bk2.6","orig":"收费的也可以","dd":"Sep 20, 2022","line":"16","url_ok":true,"quote_ok":true}
+{"key":"sub1.5","orig":"所有字幕文本会挤到视频开头","dd":"Feb 22, 2024","line":"134","url_ok":true,"quote_ok":true}
+{"key":"sub1.6","orig":"原字幕和译文字幕对不上","dd":"Jun 9, 2025","line":"159","url_ok":true,"quote_ok":true}
+{"key":"renew1.1","orig":"Either free or paid is fine","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"renew1.4","orig":"definitely willing to pay","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"renew1.5","orig":"locate hidden subscription payments","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"ph2.5","orig":"will wind up being duplicated","dd":"Sep 8, 2021","line":"52","url_ok":true,"quote_ok":true}
+{"key":"lr1.0","orig":"select the entire list at once","dd":"May 13, 2025","line":"22","url_ok":true,"quote_ok":true}
+{"key":"lr1.1","orig":"list of files as a text delimited list","dd":"Oct 16, 2026","line":"22","url_ok":true,"quote_ok":true}
+{"key":"lr1.3","orig":"check them off one by one","dd":"Apr 29, 2021","line":"29","url_ok":true,"quote_ok":true}
+{"key":"lr1.4","orig":"list of appr. 25 filenames","dd":"Mar 4, 2024","line":"111","url_ok":true,"quote_ok":true}
+{"key":"lr1.5","orig":"space in the file name","dd":"Mar 14, 2025","line":"31","url_ok":true,"quote_ok":true}
+{"key":"lr2.0","orig":"manually go image for image","dd":"","line":"22","url_ok":true,"quote_ok":true}
+{"key":"lr2.5","orig":"Currently I'm locating them one by one","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"dtf1.1","orig":"free gangsheet builder","dd":"April 9, 2026","line":"25","url_ok":true,"quote_ok":true}
+{"key":"dtf1.3","orig":"5% fees for Gang sheet builders","dd":"May 01 2026","line":"19","url_ok":true,"quote_ok":true}
+{"key":"dtf1.5","orig":"files that weren't print-ready","dd":"November 18 2026","line":"19","url_ok":true,"quote_ok":true}
+{"key":"dtf2.1","orig":"repeated multiple times to fill","dd":"April 11, 2025","line":"20","url_ok":true,"quote_ok":true}
+{"key":"dtf2.3","orig":"all of them gave us a png","dd":"June 6, 2023","line":"18","url_ok":true,"quote_ok":true}
+{"key":"job3.0","orig":"quite expensive and not ideal for starters","dd":"September 27 2026","line":"21","url_ok":true,"quote_ok":true}
+{"key":"job3.1","orig":"Pricing per employee has been creeping up","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"job3.3","orig":"It seems expensive for what it is","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"job3.4","orig":"reporting and photo management","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"job3.5","orig":"folder for each address","dd":"","line":"25","url_ok":true,"quote_ok":true}
+{"key":"job3.6","orig":"Photos need to be sent to Canva","dd":"","line":"24","url_ok":true,"quote_ok":true}
+{"key":"rent2.1","orig":"pay someone £120","dd":"July 02 2023","line":"23","url_ok":true,"quote_ok":true}
+{"key":"clean2.0","orig":"manage your cleaners schedule","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"clean2.2","orig":"doesn't auto update","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"clean2.5","orig":"prevent missed cleans","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"clean2.6","orig":"forget to check or add it","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"clean2.7","orig":"view the financial part","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"craft1.0","orig":"too expensive and clunky on mobile","dd":"May 25 2026","line":"19","url_ok":true,"quote_ok":true}
+{"key":"craft1.1","orig":"time and materials +10%","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"craft1.3","orig":"trying to keep track of supplies","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"craft1.4","orig":"Right now I’m using an excel doc","dd":"","line":"24","url_ok":true,"quote_ok":true}
+{"key":"craft1.7","orig":"can't justify that cost","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"xl1.0","orig":"expiry of 5 years","dd":"2024-06-12","line":"14","url_ok":true,"quote_ok":true}
+{"key":"xl1.1","orig":"Each column has different expiry dates","dd":"2023-01-30","line":"12","url_ok":true,"quote_ok":true}
+{"key":"xl1.2","orig":"some 2 year or 3 or evergreen","dd":"2025-03-20","line":"18","url_ok":true,"quote_ok":true}
+{"key":"xl1.3","orig":"due within 90 days","dd":"2024-01-02","line":"20","url_ok":true,"quote_ok":true}
+{"key":"xl1.4","orig":"60 days until expiry","dd":"2023-06-15","line":"14","url_ok":true,"quote_ok":true}
+{"key":"xl1.6","orig":"automatically changes to the expiry date","dd":"2020-11-06","line":"25","url_ok":true,"quote_ok":true}
+{"key":"xl2.0","orig":"set alerts / notifications","dd":"","line":"38","url_ok":true,"quote_ok":true}
+{"key":"xl2.1","orig":"form is turning out to be too large","dd":"","line":"30","url_ok":true,"quote_ok":true}
+{"key":"xl2.2","orig":"180 day alert only be sent monthly","dd":"","line":"29","url_ok":true,"quote_ok":true}
+{"key":"mt1.2","orig":"using a simple spreadsheet","dd":"","line":"25","url_ok":true,"quote_ok":true}
+{"key":"mt1.3","orig":"include landlord and eBay income","dd":"","line":"20","url_ok":true,"quote_ok":true}
+{"key":"mt1.5","orig":"£20 for the spreadsheet","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"mt1.6","orig":"very few monthly transactions","dd":"20 January 2025","line":"16","url_ok":true,"quote_ok":true}
+{"key":"mt1.8","orig":"twin revenue stream","dd":"","line":"15","url_ok":true,"quote_ok":true}
+{"key":"recon2.0","orig":"opening and closing balances","dd":"December 15, 2023","line":"14","url_ok":true,"quote_ok":true}
+{"key":"recon2.1","orig":"manually tie together","dd":"November 10, 2021","line":"20","url_ok":true,"quote_ok":true}
+{"key":"recon2.2","orig":"single printable PDF","dd":"October 1, 2026","line":"19","url_ok":true,"quote_ok":true}
+{"key":"recon2.3","orig":"itemized receipt","dd":"2024-12-14","line":"16","url_ok":true,"quote_ok":true}
+{"key":"recon2.6","orig":"which orders are within each pay-out","dd":"September 15, 2021","line":"18","url_ok":true,"quote_ok":true}
+{"key":"recon2.7","orig":"all the Shopify Payments fees","dd":"July 3, 2023","line":"26","url_ok":true,"quote_ok":true}
+{"key":"recon2.8","orig":"credit card fees were for a month","dd":"June 1, 2021","line":"19","url_ok":true,"quote_ok":true}
+{"key":"recon3.5","orig":"MANUALLY total the gross charges","dd":"November 8, 2024","line":"25","url_ok":true,"quote_ok":true}
+{"key":"lab1.4","orig":"white space where there should be barcodes","dd":"2022-06-27","line":"23","url_ok":true,"quote_ok":true}
+{"key":"lab1.6","orig":"print only in English","dd":"June 25, 2025","line":"27","url_ok":true,"quote_ok":true}
+{"key":"lab1.8","orig":"display the compare at price","dd":"November 29, 2022","line":"24","url_ok":true,"quote_ok":true}
+{"key":"lab1.9","orig":"1x custom label","dd":"April 9, 2024","line":"16","url_ok":true,"quote_ok":true}
+{"key":"lab2.0","orig":"print SKU on Avery 5167 labels","dd":"July 29, 2026","line":"125","url_ok":true,"quote_ok":true}
+{"key":"sr3.0","orig":"full three hours","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"sr3.1","orig":"localize the screenshots for multiple languages","dd":"August 04 2025","line":"23","url_ok":true,"quote_ok":true}
+{"key":"sr3.3","orig":"meta data, screenshots","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"sr3.7","orig":"localising the screenshots for 39 languages","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"sr2.1","orig":"single-pixel errors","dd":"Nov 19, 2025","line":"3","url_ok":true,"quote_ok":true}
+{"key":"route1.1","orig":"paste 10-50 addresses","dd":"July 03 2022","line":"21","url_ok":true,"quote_ok":true}
+{"key":"route1.4","orig":"outrageous price tag","dd":"July 15 2024","line":"19","url_ok":true,"quote_ok":true}
+{"key":"route1.7","orig":"doesnt seem to work anymore","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"route1.8","orig":"setup a run for him daily","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"route2.0","orig":"pay for the premium version","dd":"December 9, 2026","line":"199","url_ok":true,"quote_ok":true}
+{"key":"pdf1.0","orig":"only way they present monthly statements","dd":"4 June 2025","line":"32","url_ok":true,"quote_ok":true}
+{"key":"pdf1.1","orig":"uploading as txt file","dd":"2026-12-09","line":"31","url_ok":true,"quote_ok":true}
+{"key":"pdf1.2","orig":"only saved as HTM","dd":"17 August 2016","line":"31","url_ok":true,"quote_ok":true}
+{"key":"pdf1.3","orig":"converted a Yorkshire bank PDF","dd":"11 June 2019","line":"31","url_ok":true,"quote_ok":true}
+{"key":"pdf1.5","orig":"my balance does not much","dd":"21 August 2022","line":"31","url_ok":true,"quote_ok":true}
+{"key":"pdf1.6","orig":"columns in your CSV are correctly mapped","dd":"25 February 2020","line":"32","url_ok":true,"quote_ok":true}
+{"key":"mer1.6","orig":"comes at a monthly cost","dd":"December 5, 2023","line":"210","url_ok":true,"quote_ok":true}
+{"key":"mer1.4","orig":"missing something on 5k products","dd":"December 16, 2025","line":"232","url_ok":true,"quote_ok":true}
+{"key":"mer2.2","orig":"For the price, absolutely worth it","dd":"September 13, 2022","line":"245","url_ok":true,"quote_ok":true}
+{"key":"mer2.7","orig":"delighted to pay for the \"pro plan\"","dd":"January 31, 2025","line":"203","url_ok":true,"quote_ok":true}
+{"key":"mer3.0","orig":"nothing would sync in the free trial","dd":"March 6, 2021","line":"147","url_ok":true,"quote_ok":true}
+{"key":"mer4.0","orig":"We moved to an app that is only $2","dd":"July 31, 2025","line":"303","url_ok":true,"quote_ok":true}
+{"key":"mer4.5","orig":"this one is worth the money","dd":"October 6, 2022","line":"227","url_ok":true,"quote_ok":true}
+{"key":"job6.1","orig":"while I pay $220 a month","dd":"","line":"160","url_ok":true,"quote_ok":true}
+{"key":"job6.2","orig":"over 60 projects locked away","dd":"10/04/2024","line":"149","url_ok":true,"quote_ok":true}
+{"key":"cert2.3","orig":"expensive for a small company","dd":"June 26, 2024","line":"483","url_ok":true,"quote_ok":true}
+{"key":"craft2.1","orig":"Pro level ($240/yr)","dd":"May 18, 2026","line":"161","url_ok":true,"quote_ok":true}
+{"key":"craft2.4","orig":"initially setting it up","dd":"August 4, 2025","line":"84","url_ok":true,"quote_ok":true}
+{"key":"label3.1","orig":"neither will the jewelry/price tags","dd":"January 31, 2026","line":"189","url_ok":true,"quote_ok":true}
+{"key":"uk1.1","orig":"It now takes me hours","dd":"July 21, 2023","line":"9","url_ok":true,"quote_ok":true}
+{"key":"uk1.6","orig":"No integrated label printing","dd":"May 2, 2026","line":"17","url_ok":true,"quote_ok":true}
+{"key":"eu1.0","orig":"not show pricing","dd":"September 25, 2024","line":"20","url_ok":true,"quote_ok":true}
+{"key":"eu1.4","orig":"only prints the field names","dd":"April 22, 2021","line":"8","url_ok":true,"quote_ok":true}
+{"key":"eu1.6","orig":"print a lot of labels daily","dd":"March 6, 2023","line":"38","url_ok":true,"quote_ok":true}
+{"key":"zhfree.3","orig":"暂定 500","dd":"Mar 24, 2020","line":"16","url_ok":true,"quote_ok":true}
+{"key":"zhstore.1","orig":"希望把软件价格明码标价出来","dd":"2025/02/11","line":"85","url_ok":true,"quote_ok":true}
+{"key":"zhstore.2","orig":"花了88元买了","dd":"2013/12/06","line":"95","url_ok":true,"quote_ok":true}
+{"key":"zhprint.3","orig":"打第三方纸永远是错位的","dd":"2024/12/06","line":"109","url_ok":true,"quote_ok":true}
+{"key":"zhprint.1","orig":"免费使用各式各样的打印模板","dd":"2020/03/02","line":"86","url_ok":true,"quote_ok":true}
+{"key":"hmuk.0","orig":"paid hefty amount for inventory","dd":"26 June 2026","line":"9","url_ok":true,"quote_ok":true}
+{"key":"hmuk.1","orig":"I paid for check-out service","dd":"15 July 2025","line":"7","url_ok":true,"quote_ok":true}
+{"key":"hmuk.2","orig":"Need an inventory done tomorrow","dd":"24 April 2025","line":"7","url_ok":true,"quote_ok":true}
+{"key":"hmuk.3","orig":"quoting £185","dd":"8 May 2026","line":"9","url_ok":true,"quote_ok":true}
+{"key":"hmuk.5","orig":"process for £95","dd":"23 September 2025","line":"9","url_ok":true,"quote_ok":true}
+{"key":"law1.0","orig":"template available","dd":"7 May 2025","line":"9","url_ok":true,"quote_ok":true}
+{"key":"law1.2","orig":"very small pictures","dd":"27 March 2023","line":"7","url_ok":true,"quote_ok":true}
+{"key":"law1.4","orig":"create my own inventory","dd":"12 June 2025","line":"7","url_ok":true,"quote_ok":true}
+{"key":"law1.6","orig":"filled in the word document","dd":"2 March 2024","line":"11","url_ok":true,"quote_ok":true}
+{"key":"gpx.0","orig":"what else am I missing","dd":"","line":"25","url_ok":true,"quote_ok":true}
+{"key":"gpx.1","orig":"How should I quote them","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"gpx.6","orig":"usual price to charge for labour","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"gpx1.4","orig":"no longer does the price math","dd":"","line":"46","url_ok":true,"quote_ok":true}
+{"key":"hp1.0","orig":"unable to bill these voice consultations","dd":"April 25, 2019","line":"3","url_ok":true,"quote_ok":true}
+{"key":"hp2.0","orig":"trying out the Rounding feature","dd":"March 17, 2025","line":"11","url_ok":true,"quote_ok":true}
+{"key":"hp2.1","orig":"report in 15 minute increments","dd":"June 25, 2026","line":"9","url_ok":true,"quote_ok":true}
+{"key":"hp2.2","orig":"138 billable hours logged","dd":"August 31, 2026","line":"15","url_ok":true,"quote_ok":true}
+{"key":"hp2.3","orig":"nearest 0.1-hour increment","dd":"September 18, 2025","line":"9","url_ok":true,"quote_ok":true}
+{"key":"hp2.7","orig":"minimum charge of 30 minutes","dd":"November 18, 2025","line":"10","url_ok":true,"quote_ok":true}
+{"key":"hp2.9","orig":"Rounding is a paid feature","dd":"May 5, 2026","line":"7","url_ok":true,"quote_ok":true}
+{"key":"ci4.1","orig":"为了货号交了会费","dd":"2020/04/14","line":"67","url_ok":true,"quote_ok":true}
+{"key":"gp1.2","orig":"不想让员工看到自己的成本价","dd":"2020/11/28","line":"95","url_ok":true,"quote_ok":true}
+{"key":"gp2.4","orig":"直接拉所有没结清的单子","dd":"2022/06/20","line":"84","url_ok":true,"quote_ok":true}
+{"key":"xx11.2","orig":"购买了专业版但是下次打开又说我没有购买","dd":"2023/08/18","line":"125","url_ok":true,"quote_ok":true}
+{"key":"xx6.1","orig":"priority score for each photo","dd":"2/17/2025","line":"529","url_ok":true,"quote_ok":true}
+{"key":"etyq.0","orig":"customer personalization text","dd":"June 4, 2020","line":"21","url_ok":true,"quote_ok":true}
+{"key":"etyq.1","orig":"two-week delay","dd":"","line":"17","url_ok":true,"quote_ok":true}
+{"key":"gt1.4","orig":"nothing to fix","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"gt1.5","orig":"paid after 100 images","dd":"","line":"27","url_ok":true,"quote_ok":true}
+{"key":"gt1.6","orig":"Didn't buy it in the end","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"gt1.7","orig":"Timezone on photos is wrong","dd":"","line":"25","url_ok":true,"quote_ok":true}
+{"key":"gt1.8","orig":"exhaused my 32 GB RAM","dd":"","line":"23","url_ok":true,"quote_ok":true}
+{"key":"gt2.0","orig":"fails to get the date","dd":"Apr 2, 2025","line":"133","url_ok":true,"quote_ok":true}
+{"key":"gt3.1","orig":"苹果还是能成功合并","dd":"Jun 14, 2022","line":"17","url_ok":true,"quote_ok":true}
+{"key":"gt3.4","orig":"命令学不会看不懂","dd":"Nov 22, 2024","line":"16","url_ok":true,"quote_ok":true}
+{"key":"gt3.5","orig":"只能一张一张复原","dd":"","line":"27","url_ok":true,"quote_ok":true}
+{"key":"gt3.6","orig":"写回照片本身","dd":"Oct 31, 2025","line":"24","url_ok":true,"quote_ok":true}
+{"key":"gt3.7","orig":"近万张照片视频编辑太累了","dd":"","line":"13","url_ok":true,"quote_ok":true}
+{"key":"gt3.9","orig":"live photo 正常识别","dd":"Oct 30, 2024","line":"21","url_ok":true,"quote_ok":true}
+{"key":"gt8.1","orig":"For $24 it was so worth it","dd":"","line":"78","url_ok":true,"quote_ok":true}
+{"key":"gt8.0","orig":"I paid for this","dd":"","line":"69","url_ok":true,"quote_ok":true}
+{"key":"gt9.0","orig":"$15 in-app cost","dd":"March 16 2021","line":"21","url_ok":true,"quote_ok":true}
+{"key":"cruk.3","orig":"time is my biggest factor","dd":"24 January 2024","line":"11","url_ok":true,"quote_ok":true}
+{"key":"cruk.9","orig":"I developed a spreadsheet","dd":"31 January 2021","line":"10","url_ok":true,"quote_ok":true}
+{"key":"cruk2.2","orig":"cut my kiln firings down","dd":"5 May 2025","line":"8","url_ok":true,"quote_ok":true}
+{"key":"cruk2.10","orig":"length of beading wire","dd":"22 May 2021","line":"7","url_ok":true,"quote_ok":true}
+{"key":"cruk2.11","orig":"reducing the amount of sterling silver","dd":"9 January 2026","line":"10","url_ok":true,"quote_ok":true}
+{"key":"cruk4.2","orig":"oversell something","dd":"","line":"34","url_ok":true,"quote_ok":true}
+{"key":"cruk4.3","orig":"purchases from the same vendor","dd":"","line":"82","url_ok":true,"quote_ok":true}
+{"key":"cruk4.8","orig":"id pay a small one time fee","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"cruk4.9","orig":"doing the free trial","dd":"","line":"21","url_ok":true,"quote_ok":true}
+{"key":"cruk4.11","orig":"when raw material cost varies","dd":"","line":"22","url_ok":true,"quote_ok":true}
+{"key":"hire2.2","orig":"price shifts since the previous update","dd":"","line":"102","url_ok":true,"quote_ok":true}
+{"key":"hire2.4","orig":"refresh prices every quarter","dd":"","line":"102","url_ok":true,"quote_ok":true}
+{"key":"hire2.9","orig":"every 90 days","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"hire3.3","orig":"Complete change-tracking","dd":"","line":"102","url_ok":true,"quote_ok":true}
+{"key":"hire3.5","orig":"Flag anything that doesn’t find a match","dd":"","line":"102","url_ok":true,"quote_ok":true}
+{"key":"hire3.9","orig":"correct and consistent across variants","dd":"","line":"103","url_ok":true,"quote_ok":true}
+{"key":"hire3.1","orig":"720 price points in total","dd":"","line":"103","url_ok":true,"quote_ok":true}
+{"key":"bidcert.0","orig":"Automatic date renewal and frequency","dd":"","line":"101","url_ok":true,"quote_ok":true}
+{"key":"bidcert.2","orig":"without breaking formulas","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidcert.4","orig":"staff training tracker","dd":"","line":"103","url_ok":true,"quote_ok":true}
+{"key":"bidcert.8","orig":"a user-defined warning period","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bcera.4","orig":"flag overdue items","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidlab.0","orig":"using data from an Excel spreadsheet","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidlab.1","orig":"information corresponding to that SKU","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidlab.2","orig":"One completed ZPL label template","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidcra.3","orig":"if any material cost changes","dd":"","line":"105","url_ok":true,"quote_ok":true}
+{"key":"bidcra.4","orig":"Not sure it needs to be this complicated","dd":"","line":"103","url_ok":true,"quote_ok":true}
+{"key":"bidpick.0","orig":"a picking list for all orders","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidpick.4","orig":"no manual tweaking","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidjob.0","orig":"photos for before and after maintenance","dd":"","line":"104","url_ok":true,"quote_ok":true}
+{"key":"bidrent.1","orig":"UK residential and commercial properties","dd":"","line":"103","url_ok":true,"quote_ok":true}
+{"key":"zsale5.3","orig":"每个客户的格式不同","dd":"Jun 18, 2024","line":"14","url_ok":true,"quote_ok":true}
+{"key":"zsale3.0","orig":"可自动打印送货单","dd":"2026-06-24","line":"116","url_ok":true,"quote_ok":true}
+{"key":"paya1.0","orig":"are not yet matched","dd":"","line":"101","url_ok":true,"quote_ok":true}
+{"key":"skuf25.0","orig":"using this method for years","dd":"June 11, 2025","line":"20","url_ok":true,"quote_ok":true}
+{"key":"skuf25.1","orig":"one at a time","dd":"February 28, 2025","line":"22","url_ok":true,"quote_ok":true}
+{"key":"skuf25.3","orig":"Quantity column disappeared","dd":"June 12, 2025","line":"9","url_ok":true,"quote_ok":true}
+{"key":"skuf25.4","orig":"large number of products with no costs","dd":"September 3, 2025","line":"30","url_ok":true,"quote_ok":true}
+{"key":"skuf27.0","orig":"Supplier SKU to be auto generated","dd":"September 5, 2023","line":"15","url_ok":true,"quote_ok":true}
+{"key":"skuf27.3","orig":"sift through price lists","dd":"February 20, 2025","line":"23","url_ok":true,"quote_ok":true}
+{"key":"skuf27.6","orig":"using the UPC to match","dd":"2025-04-03","line":"25","url_ok":true,"quote_ok":true}
+{"key":"skuf27.10","orig":"Then update the sheet and then Shopify","dd":"April 14, 2025","line":"29","url_ok":true,"quote_ok":true}
+{"key":"cv1.4","orig":"A subscription is $18/month","dd":"December 2, 2026","line":"14","url_ok":true,"quote_ok":true}
+{"key":"cv2.2","orig":"For US$95","dd":"September 9, 2026","line":"16","url_ok":true,"quote_ok":true}
+{"key":"xx5.0","orig":"Pro Lifetime: $24.99","dd":"November 7, 2026","line":"37","url_ok":true,"quote_ok":true}
+{"key":"xx4.2","orig":"API integration, Localization","dd":"","line":"42","url_ok":true,"quote_ok":true}
+{"key":"lblp.0","orig":"250 labels a month","dd":"","line":"145","url_ok":true,"quote_ok":true}
+{"key":"lblq.0","orig":"Free 200 labels per month","dd":"","line":"171","url_ok":true,"quote_ok":true}
+{"key":"lblr.0","orig":"9.19 AUD / month","dd":"","line":"169","url_ok":true,"quote_ok":true}
+{"key":"lbls.5","orig":"has a fixed layout","dd":"","line":"73","url_ok":true,"quote_ok":true}
+{"key":"lblt.6","orig":"no usage meter and no watermark","dd":"","line":"8","url_ok":true,"quote_ok":true}
+{"key":"lblt.2","orig":"Calibration offset X (mm)","dd":"","line":"16","url_ok":true,"quote_ok":true}
+{"key":"lblv.2","orig":"Creating is free and easy","dd":"","line":"11","url_ok":true,"quote_ok":true}
+{"key":"rik1.0","orig":"£29.99","dd":"","line":"11","url_ok":true,"quote_ok":true}
+{"key":"rik1.6","orig":"£30.00 / month + VAT","dd":"","line":"46","url_ok":true,"quote_ok":true}
+{"key":"rik2.5","orig":"7 Day Report Storage","dd":"","line":"30","url_ok":true,"quote_ok":true}
+{"key":"rik3.0","orig":"£85 Inc. VAT","dd":"","line":"126","url_ok":true,"quote_ok":true}
+{"key":"rik4.2","orig":"501,095 landlords","dd":"3 December 2026","line":"92","url_ok":true,"quote_ok":true}
+{"key":"rik5.0","orig":"contain dated photos","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"jobp.1","orig":"Includes 1 User","dd":"","line":"39","url_ok":true,"quote_ok":true}
+{"key":"jobq.3","orig":"one-time purchase of $5.99","dd":"","line":"160","url_ok":true,"quote_ok":true}
+{"key":"jobq.5","orig":"Pro is $9.99 once","dd":"","line":"9","url_ok":true,"quote_ok":true}
+{"key":"jobs.1","orig":"Pro Monthly £12.99","dd":"","line":"170","url_ok":true,"quote_ok":true}
+{"key":"jobu.0","orig":"846,000 or 15%","dd":"5 November 2026","line":"379","url_ok":true,"quote_ok":true}
+{"key":"cp1.11","orig":"Same product, same team, same data","dd":"","line":"7","url_ok":true,"quote_ok":true}
+{"key":"stock1.0","orig":"$490/yr, billed annually","dd":"","line":"16","url_ok":true,"quote_ok":true}
+{"key":"cp2.0","orig":"500 Product Variants","dd":"","line":"27","url_ok":true,"quote_ok":true}
+{"key":"cp3.0","orig":"Download free XLSX templates","dd":"","line":"13","url_ok":true,"quote_ok":true}
+{"key":"etys.0","orig":"5,836","dd":"October 28, 2026","line":"1222","url_ok":true,"quote_ok":true}
+{"key":"cp5.0","orig":"SKU numbers of items","dd":"","line":"38","url_ok":true,"quote_ok":true}
+{"key":"cp6.0","orig":"$9.99 / month","dd":"","line":"143","url_ok":true,"quote_ok":true}
+{"key":"cp7.6","orig":"3 fully customizable workflow stages","dd":"October 24, 2026","line":"33","url_ok":true,"quote_ok":true}
+{"key":"etyr.0","orig":"100 prints / month","dd":"","line":"143","url_ok":true,"quote_ok":true}
+{"key":"sc1.0","orig":"Any order note attribute values","dd":"","line":"91","url_ok":true,"quote_ok":true}
+{"key":"sc2.0","orig":"existing variants are deleted","dd":"","line":"57","url_ok":true,"quote_ok":true}
+{"key":"sc3.0","orig":"total fees for each payout","dd":"","line":"7","url_ok":true,"quote_ok":true}
+{"key":"sc3.2","orig":"starting balance, gross activity, fees","dd":"","line":"9","url_ok":true,"quote_ok":true}
+{"key":"selc.0","orig":"can return filenames that are partial matches","dd":"","line":"58","url_ok":true,"quote_ok":true}
+{"key":"seld.0","orig":"145,000 jobs in 2025","dd":"November 30, 2026","line":"255","url_ok":true,"quote_ok":true}
+{"key":"sely.2","orig":"matching RAW or full-size originals","dd":"","line":"7","url_ok":true,"quote_ok":true}
+{"key":"sely.5","orig":"Free for personal and commercial use","dd":"","line":"11","url_ok":true,"quote_ok":true}
+{"key":"exp2.0","orig":"8 people and 12 credential types","dd":"","line":"108","url_ok":true,"quote_ok":true}
+{"key":"exp3.0","orig":"15 Tracked Items","dd":"","line":"67","url_ok":true,"quote_ok":true}
+{"key":"expp.0","orig":"$528/year when billed annually","dd":"","line":"303","url_ok":true,"quote_ok":true}
+{"key":"exp4.0","orig":"conditional formatting is not applied","dd":"","line":"89","url_ok":true,"quote_ok":true}
+{"key":"gt5.0","orig":"1 device — $39","dd":"","line":"161","url_ok":true,"quote_ok":true}
+{"key":"gt6.2","orig":"Motion Photos or Live Photos","dd":"September 16, 2024","line":"45","url_ok":true,"quote_ok":true}
+{"key":"gt7.5","orig":"Most of your photos should have correct original EXIFs","dd":"","line":"232","url_ok":true,"quote_ok":true}
+{"key":"smer.0","orig":"millions of merchants from more than 175 countries","dd":"February 11, 2026","line":"268","url_ok":true,"quote_ok":true}
+{"key":"sme1.2","orig":"8419.8万户","dd":"2026-03-26","line":"4","url_ok":true,"quote_ok":true}
+{"key":"sme2.0","orig":"人均可支配收入34230元","dd":"2026/10/19","line":"101","url_ok":true,"quote_ok":true}
+{"key":"ps1.0","orig":"1.5% + £0.20","dd":"","line":"42","url_ok":true,"quote_ok":true}
+{"key":"px2.0","orig":"no code required","dd":"","line":"35","url_ok":true,"quote_ok":true}
+{"key":"ps3.1","orig":"0.6%-1%","dd":"","line":"73","url_ok":true,"quote_ok":true}
+{"key":"cnp1.9","orig":"网络支付用户规模达10.17亿人","dd":"2026-03-11","line":"114","url_ok":true,"quote_ok":true}
+{"key":"ukpay.0","orig":"64 per cent of all payments","dd":"","line":"14","url_ok":true,"quote_ok":true}
+{"key":"uspay.0","orig":"two-thirds of all payments","dd":"June 2, 2026","line":"268","url_ok":true,"quote_ok":true}
+{"key":"capay.0","orig":"68 per cent of total payment volume","dd":"October 6, 2026","line":"70","url_ok":true,"quote_ok":true}
+{"key":"eupay.0","orig":"representing 48%","dd":"","line":"110","url_ok":true,"quote_ok":true}
+{"key":"auspay.0","orig":"one in every two consumer payments","dd":"28 May 2026","line":"46","url_ok":true,"quote_ok":true}
+{"key":"fx1.2","orig":"Currency units per £1","dd":"1 December 2026","line":"62","url_ok":true,"quote_ok":true}
+{"key":"leguk.0","orig":"limited to what is necessary","dd":"","line":"50","url_ok":true,"quote_ok":true}
+{"key":"legeu.0","orig":"a company established outside the EU","dd":"","line":"151","url_ok":true,"quote_ok":true}
+{"key":"legeuv.0","orig":"minimal or no human intervention","dd":"19 December 2014","line":"140","url_ok":true,"quote_ok":true}
+{"key":"legukc.0","orig":"get the customer to agree to an instant download","dd":"","line":"109","url_ok":true,"quote_ok":true}
+{"key":"legus.0","orig":"Keep only what you need","dd":"","line":"25","url_ok":true,"quote_ok":true}
+{"key":"legca.0","orig":"limited to that which is needed","dd":"2025-05-29","line":"57","url_ok":true,"quote_ok":true}
+{"key":"legau.0","orig":"annual turnover of $3 million or less","dd":"","line":"160","url_ok":true,"quote_ok":true}
+{"key":"legcn.0","orig":"最小范围","dd":"2026-10-30","line":"58","url_ok":true,"quote_ok":true}
+{"key":"legcn2.0","orig":"履行备案手续","dd":"2023-08-04","line":"32","url_ok":true,"quote_ok":true}
+{"key":"aduk.0","orig":"sole traders and some partnerships","dd":"","line":"112","url_ok":true,"quote_ok":true}
+{"key":"adeu.0","orig":"14 days to withdraw","dd":"","line":"671","url_ok":true,"quote_ok":true}
+{"key":"adca.2","orig":"unsubscribe option","dd":"2026-11-04","line":"33","url_ok":true,"quote_ok":true}
+{"key":"adau.0","orig":"Make it easy to unsubscribe","dd":"29 November 2024","line":"19","url_ok":true,"quote_ok":true}
+{"key":"adus.0","orig":"no exception for business-to-business email","dd":"","line":"8","url_ok":true,"quote_ok":true}
+{"key":"adshop.0","orig":"Posting generic, templated, or AI-generated messages","dd":"","line":"26","url_ok":true,"quote_ok":true}
+{"key":"adukf.0","orig":"Don’t post spam","dd":"","line":"42","url_ok":true,"quote_ok":true}
+{"key":"adetsy.0","orig":"unsolicited advertising or promotions","dd":"Oct 5, 2026","line":"157","url_ok":true,"quote_ok":true}
+{"key":"chuk3.2","orig":"earned less than £10,000","dd":"","line":"391","url_ok":true,"quote_ok":true}
+{"key":"chuk1.0","orig":"organising Family Markets","dd":"","line":"6","url_ok":true,"quote_ok":true}
+{"key":"chuk2.4","orig":"do not allow unsolicited promotions","dd":"1 August 2014","line":"62","url_ok":true,"quote_ok":true}
+{"key":"pza3.5","orig":"every product that uses it updates","dd":"","line":"29","url_ok":true,"quote_ok":true}
+{"key":"pza3.3","orig":"We import your data free","dd":"","line":"12","url_ok":true,"quote_ok":true}
+{"key":"pza2.1","orig":"$19","dd":"","line":"16","url_ok":true,"quote_ok":true}
+{"key":"pza1.1","orig":"every product made with it updates too","dd":"","line":"35","url_ok":true,"quote_ok":true}
+{"key":"pza1.0","orig":"Change a material cost","dd":"","line":"31","url_ok":true,"quote_ok":true}
+{"key":"skua1.0","orig":"60-Day Bulk Edit History","dd":"","line":"193","url_ok":true,"quote_ok":true}
+{"key":"skua2.0","orig":"10 Products","dd":"","line":"193","url_ok":true,"quote_ok":true}
+{"key":"skua3.0","orig":"comparison is free","dd":"","line":"39","url_ok":true,"quote_ok":true}
+{"key":"skua3.1","orig":"$12.00 USD or more","dd":"","line":"8","url_ok":true,"quote_ok":true}
+{"key":"skua3.2","orig":"100 items/variant rows","dd":"September 24, 2026","line":"22","url_ok":true,"quote_ok":true}
+{"key":"ffco.1","orig":"Free members get 6 bids","dd":"","line":"183","url_ok":true,"quote_ok":true}
+{"key":"fcon.2","orig":"offsite communication","dd":"","line":"51","url_ok":true,"quote_ok":true}
+{"key":"bcerd.1","orig":"No email or registration required","dd":"","line":"44","url_ok":true,"quote_ok":true}
+{"key":"bcerd.2","orig":"A free Excel file","dd":"","line":"60","url_ok":true,"quote_ok":true}
+{"key":"zhpr.0","orig":"一年会员费用 ¥68.00","dd":"","line":"286","url_ok":true,"quote_ok":true}
+{"key":"zhpr.1","orig":"1年客户积分 ¥288.00","dd":"","line":"281","url_ok":true,"quote_ok":true}
+{"key":"zhpr.2","orig":"纯手机端1用户1年 ¥698.00","dd":"","line":"307","url_ok":true,"quote_ok":true}
+{"key":"zhpr.3","orig":"大订单支持分批发货","dd":"","line":"52","url_ok":true,"quote_ok":true}
+{"key":"zhpr.4","orig":"发票查验额度-300张 ¥85.00","dd":"","line":"382","url_ok":true,"quote_ok":true}
+{"key":"zsale2.0","orig":"一客一价","dd":"","line":"19","url_ok":true,"quote_ok":true}
+{"key":"zsale1.2","orig":"栏目和计价公式","dd":"","line":"50","url_ok":true,"quote_ok":true}
+{"key":"zsale2.4","orig":"每月可开 200 张单据","dd":"","line":"82","url_ok":true,"quote_ok":true}
+{"key":"zbid1.0","orig":"¥499.00","dd":"","line":"55","url_ok":true,"quote_ok":true}
+{"key":"zbid1.1","orig":"¥500.00","dd":"","line":"17","url_ok":true,"quote_ok":true}
+{"key":"alt1.0","orig":"your qualifying income is over","dd":"23 September 2021","line":"86","url_ok":true,"quote_ok":true}
+{"key":"alt3.0","orig":"Total filament cost","dd":"","line":"404","url_ok":true,"quote_ok":true}
+{"key":"alt4.1","orig":"6-minute intervals","dd":"","line":"32","url_ok":true,"quote_ok":true}
+{"key":"alt5.0","orig":"Calendar access, to view","dd":"11 June 2024","line":"52","url_ok":true,"quote_ok":true}
+{"key":"alt6.0","orig":"5% per order capped","dd":"","line":"137","url_ok":true,"quote_ok":true}
+{"key":"alt7.2","orig":"解析 支付宝、微信支付","dd":"","line":"201","url_ok":true,"quote_ok":true}
+{"key":"alt8.0","orig":"发票合并到一张 A4 纸","dd":"","line":"185","url_ok":true,"quote_ok":true}
+{"key":"alt10.0","orig":"matching two points","dd":"","line":"176","url_ok":true,"quote_ok":true}
+{"key":"alt11.0","orig":"multiple languages on all simulators","dd":"","line":"48","url_ok":true,"quote_ok":true}
+{"key":"alt12.0","orig":"Up to 20 stops","dd":"","line":"18","url_ok":true,"quote_ok":true}
+{"key":"alt13.0","orig":"Unlock Subscription Limit £0.99","dd":"","line":"313","url_ok":true,"quote_ok":true}
+{"key":"alt14.0","orig":"PDF or image","dd":"8/24/2026","line":"20","url_ok":true,"quote_ok":true}
+{"key":"alt15.0","orig":"Up to 200 orders a month","dd":"","line":"150","url_ok":true,"quote_ok":true}
+{"key":"mtfree.0","orig":"bridging software can connect","dd":"25 February 2019","line":"125","url_ok":true,"quote_ok":true}
+{"key":"metfree.3","orig":"not all images have a JSON companion","dd":"","line":"197","url_ok":true,"quote_ok":true}
+{"key":"ukcertz.0","orig":"£29/month","dd":"","line":"41","url_ok":true,"quote_ok":true}
+{"key":"uscertz.3","orig":"£24.99 once","dd":"","line":"215","url_ok":true,"quote_ok":true}
+{"key":"wbzz.0","orig":"GNI per capita, PPP","dd":"","line":"14","url_ok":true,"quote_ok":true}
+{"key":"gchpr.1","orig":"2109.8 亿笔","dd":"","line":"147","url_ok":true,"quote_ok":true}
+{"key":"gusa12.0","orig":"17.9 percent","dd":"November 19, 2026","line":"60","url_ok":true,"quote_ok":true}
+{"key":"gca21.0","orig":"1,079,188","dd":"","line":"172","url_ok":true,"quote_ok":true}
+{"key":"auecom.0","orig":"232,912","dd":"","line":"176","url_ok":true,"quote_ok":true}
+{"key":"eurb12.1","orig":"21.38% of small enterprises","dd":"","line":"87","url_ok":true,"quote_ok":true}
+{"key":"payales.1","orig":"Up to 100 Orders Per Month","dd":"","line":"124","url_ok":true,"quote_ok":true}
+{"key":"paya2.1","orig":"Up to 50 orders per export","dd":"","line":"113","url_ok":true,"quote_ok":true}
+{"key":"sku_f1.2","orig":"200 supplier rows","dd":"","line":"22","url_ok":true,"quote_ok":true}
+{"key":"sku_f3.0","orig":"reusable supplier column mappings","dd":"2026-10-21","line":"21","url_ok":true,"quote_ok":true}
+{"key":"sku_dn.1","orig":"how clean the file is","dd":"","line":"48","url_ok":true,"quote_ok":true}
+{"key":"sku_f2.0","orig":"Bring over your products","dd":"","line":"39","url_ok":true,"quote_ok":true}
+{"key":"certch.0","orig":"a CPD-accredited training provider","dd":"","line":"114","url_ok":true,"quote_ok":true}
+{"key":"zrule.0","orig":"第七条 禁止线下交易","dd":"","line":"247","url_ok":true,"quote_ok":true}
+{"key":"zrule2.0","orig":"0.6%-20%","dd":"","line":"348","url_ok":true,"quote_ok":true}
+{"key":"zfees.0","orig":"0%-20%","dd":"","line":"4","url_ok":true,"quote_ok":true}
+{"key":"migd1.0","orig":"more than 1.5 billion people","dd":"May 28, 2025","line":"273","url_ok":true,"quote_ok":true}
+{"key":"migd2.0","orig":"operating system can assign a new timestamp","dd":"","line":"259","url_ok":true,"quote_ok":true}
+{"key":"wakt1.0","orig":"save it as a template","dd":"","line":"100","url_ok":true,"quote_ok":true}
+{"key":"jobuk2.0","orig":"$756/year","dd":"","line":"51","url_ok":true,"quote_ok":true}
+{"key":"sgpay11.0","orig":"link the UEN","dd":"","line":"192","url_ok":true,"quote_ok":true}
+{"key":"sgpay12.1","orig":"Implementation Roadmap","dd":"18 November 2026","line":"25","url_ok":true,"quote_ok":true}
+{"key":"sgleg16.1","orig":"Over 94.6% of SMEs","dd":"2025-08-22","line":"55","url_ok":true,"quote_ok":true}
+{"key":"sgleg15.2","orig":"Personal Data Protection Act of 2012","dd":"27 February 2026","line":"439","url_ok":true,"quote_ok":true}

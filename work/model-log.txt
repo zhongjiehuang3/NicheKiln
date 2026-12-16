@@ -1,0 +1,10 @@
+scenario comparison count 1230
+checked after restore 2460
+targets [
+  [ 100, 2, 2, 12, '可达' ],
+  [ 1000, 17, 18, 63, '不可达' ],
+  [ 10000, 170, 179, 572, '不可达' ]
+] at cap 889.9066666666662
+{"kind":"notice","message":"Cell search matched 0 entries."}
+MONO_WASM: WebAssembly resource does not have the expected content type "application/wasm", so falling back to slower ArrayBuffer instantiation.
+Inspect result written to file: outputs/ai-business-lab/strategy/decision_model.xlsx.inspect.ndjson
