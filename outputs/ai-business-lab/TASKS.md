@@ -1,28 +1,30 @@
-# 研究和待授权事项
+# Studies and pending mandates
 
-截至 2026 年 12 月 12 日。首轮公开研究已完成。任何试验日期都从对应条件满足后起算。
+[English](TASKS.md) · [简体中文](zh/TASKS.md)
 
-## 已完成
+As of 2026 year 12 month 12.The first round of public research has been completed. Any test date begins when the corresponding condition has been met.
 
-- [x] 检查起始目录、公开网络读取和数据处理环境，单独保存研究文件。
-- [x] 记录 339 次关键词查询和 34 次未获可匹配正文的打开尝试。将登录、验证、无法读原文等另列限制。
-- [x] 去重保留 226 条独立需求原页，标明工作流、时点、替代、付款线索、地域语境与缺口。另建 127 条严格样本。
-- [x] 保存 155 项背景资料。完成中国大陆、英国、美国、欧洲大陆、加拿大、澳大利亚和新加坡的分区研究。
-- [x] 聚类 24 个方向，按六个加权维度逐一说明。独立评价可信度，比较移除委托、弱化较旧资料、加重免费替代三种情况。
-- [x] 写成 10 份独立专题和 30 组可复算的财务情景。补查四个 Shopify 应用、免费培训表和大陆模板，修正前三项分数。
-- [x] 逐条检查前三项 52 条需求与拟售服务的贴合程度。测算获客时间上限。
-- [x] 设计 14 天、10 天和 12 天的三个试验，按一次只推进一项安排。列明预算、样本、继续、暂停和停止线。
-- [x] 交付首选方向、暂缓开发的依据、收入路径、30 天门槛和一人产能约束。
-- [x] 比对原文和日期、独立重算分数与财务，检查试验状态、文档链接、工作簿及简报。
+## Completed
 
-## 后续尚未执行
+- [x] Check the initial directory, open web access and data-processing environment and maintain separate research documents.
+- [x] Records that 339 keyword queries and 34 failed to match the text with an open attempt. Could not close temporary folder: %s.
+- [x] Retain the original page of the 226 stand-alone requirement, indicating workflows, time points, substitutions, payment trails, geographical contexts and gaps. Another strict sample of 127 bars was constructed.
+- [x] Saves the 155 entry background information. Completion of subregional studies in mainland China, the United Kingdom, the United States, continental Europe, Canada, Australia and Singapore.
+- [x] Cluster 24 orientations, described in six weighted dimensions. Independent evaluation credibility, comparing the removal of commissioning, weakening older information and increasing free substitution.
+- [x] Written as 10 stand-alone topics and recoverable financial scenarios for 30 groups. Check four Shopify applications, free training tables and continental templates to amend the first three scores.
+- [x] An article-by-article examination of the extent to which the first three 52 requirements fit with the services to be sold. The maximum number of hours to obtain visitors is measured.
+- [x] Designs three tests for 14 days, 10 days and 12 days, with one advance arrangement at a time. The budget, sample, continuation, suspension and stop line are indicated.
+- [x] Preferred direction of delivery, basis for suspension of development, income path, 30 threshold and one-person capacity constraint.
+- [x] Compare the original language and date, independent recalculation scores with finance, check test status, document links, workbooks and briefing notes.
 
-- [ ] 在真实行动前核对经营主体、地区、付款资格、当时费率、隐私和税费。确定是否具备已获授权的客户渠道。
-- [ ] 只有在分别获准后才进行真人联系、公开招募、真实文件处理、注册、支付或收款。当前没有这些许可，未发消息、未支出。
-- [ ] 先验证供货调价复核的有效报价、实收、验收、行动与第二批使用。不足样本不得自行延长。若首选被否决再按条件选择下一项。
-- [ ] 第 14 天复盘净付款、失败渠道、本人时间和全部显性成本。任何涉及争议、输出错误或资料越界的事项优先处理。
-- [ ] 仅当证据支持且另获授权，才进入第 15 至 30 天的第二渠道、第二批次与复购观察。开发、发布、部署与长期支出另作决定。
+## Follow-up not implemented
 
-## 不能从本次样本回答
+- [ ] Check the owner, region, eligibility for payment, current rates, privacy and taxes before real action is taken. Determines whether there are mandated client channels.
+- [ ] True contact, public recruitment, processing of genuine documents, registration, payment or collection are only granted after each individual has been granted. These permits are not currently available and no information was sent and no expenditure was incurred.
+- [ ] Validation of valid offers, receipt, inspection, action and second instalment for review of price adjustments. Short samples may not be extended on their own. If the preference is denied, then the next item is selected on condition.
+- [ ] 14 round-up of net payments, channels of failure, personal time and all apparent costs. Any matter involving dispute, error of output or cross-border movement of information shall be treated as a priority.
+- [ ] Second channel, second batch and repurchase observation from 15 to 30 days only when the evidence supports it and is otherwise authorized. The development, issuance, deployment and long-term expenditure are decided separately.
 
-均未取得同一交付范围的实收数据、代表性市场渗透率、实际 CAC、实际复购与 LTV、可外推的平台搜索量、当前可直接调用的自愿合作方或本人单位工时成本。相关变量在测算和试验中明确标为假设。部分公开原页未标明发布日期，见[核验记录](research/verification_log.csv)。
+## Can't answer from this sample
+
+No collected data were obtained for the same range of delivery, representative market penetration rates, actual CACs, actual buy-backs and LTVs, extrapolatable platform searches, currently available voluntary partners or their own unit hour costs. Relevant variables are clearly presented as assumptions in measurements and tests. Part of the public page does not indicate the date of publication. See [Checking records](research/verification_log.csv).

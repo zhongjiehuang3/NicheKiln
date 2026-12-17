@@ -1,83 +1,85 @@
-# 一人经营能否算过来
+# Is it possible to run a business alone?
 
-2026年12月12日 · 英镑 · 静态决策模型
+[English](business_model.md) · [简体中文](../zh/strategy/business_model.md)
 
-## 执行摘要
+2026-12-12 · Pound · Static decision-making model
 
-£59 的供货调价复核，若每20份有效报价有3名新客、每批获客总计3小时和£6、每单交付含支持45分钟，按£20/小时计，首单贡献约£17.67。本人时间改为£30/小时时仅剩£0.17。尚无真实成交、流量或人工日志。**最先要测的是获客时间和处理异常的时间。**
+## Executive summary
 
-培训表定制在同样时薪下单笔余量更高，但小团队是否愿出£119、责任能否明确都未知。按客对账只剩£4.39，稍有改版就转负。退租、迁移和施工报告的基准首单贡献为负，结算复核即使单位为正，全成本打平也超出设定产能。以上结论取决于假设，不代替市场评分。
+£59 supply adjustment reviews, if each 20 valid offer consists of 3 new customers, total 3 hours per batch and £6, each delivery containing support 45 minutes, with a first-hand contribution of approximately £17.67 at £20/h. My own time is £30/ hour with only £0.17 left. There is no real transaction, traffic or manual log.**The first to be measured is the time of admission and the time of disposal.**
 
-## 基准横向比较
+The training forms are customised to pay higher amounts per unit at the same time, but it is not known whether small teams would prefer £119 and whether there would be clarity about responsibilities. Only £4.39 is on the client reconciliation, which is then reversed with a slight modification. The baseline for refunds, relocations and construction reports was negative in the first place, and clearance reviews, even if they were positive in units, were more cost-neutral than the established capacity. These conclusions depend on assumptions and do not replace market ratings.
 
-| 项目 | 试价 | CAC | 毛利 LTV | 首单贡献 | 计入开发后每月打平 / 产能 | 工时£30后首单 |
+## Horizontal comparison of benchmarks
+
+| Project | Test price | CAC | gross profit LTV | First order | Monthly flat after development / capacity | Working hours £30, first list after |
 | --- | --- | --- | --- | --- | --- | --- |
-| [供货调价复核](../opportunities/detailed_reports/01_SKU.md) | £59 | £22.00 | £47.60 | £17.67 | 6 / 56 | £0.17 |
-| [培训到期表修整](../opportunities/detailed_reports/02_CERT.md) | £119 | £38.00 | £87.01 | £41.10 | 4 / 29 | £7.77 |
-| [按客出对账表](../opportunities/detailed_reports/03_STORE.md) | ¥399 | £20.00 | £28.04 | £4.39 | 34 / 55 | −£13.11 |
-| [到货配签](../opportunities/detailed_reports/04_LABEL.md) | £49 | £18.67 | £32.77 | £9.83 | 21 / 57 | −£6.84 |
-| [手作旧表复价](../opportunities/detailed_reports/05_CRAFT.md) | £39 | £18.33 | £23.12 | £2.68 | 40 / 61 | −£13.15 |
-| [定制单分批拣货](../opportunities/detailed_reports/06_PICK.md) | £29 | £16.11 | £21.32 | £3.27 | 51 / 89 | −£7.62 |
-| [退租逐室核对](../opportunities/detailed_reports/07_RENT.md) | £35 | £20.33 | £19.84 | −£1.44 | 无解 / 61 | −£17.28 |
-| [相册迁移验收](../opportunities/detailed_reports/08_MIG.md) | £19 | £14.00 | £9.93 | −£4.07 | 无解 / 94 | −£13.99 |
-| [施工照片交付页](../opportunities/detailed_reports/09_JOB.md) | £24 | £18.33 | £17.03 | −£2.11 | 无解 / 85 | −£13.28 |
-| [结算差异标注](../opportunities/detailed_reports/10_PAY.md) | £49 | £28.00 | £37.89 | £2.32 | 89 / 48 | −£17.69 |
+| [Supplier price review](../opportunities/detailed_reports/01_SKU.md) | £59 | £22.00 | £47.60 | £17.67 | 6 / 56 | £0.17 |
+| [Training expiry register](../opportunities/detailed_reports/02_CERT.md) | £119 | £38.00 | £87.01 | £41.10 | 4 / 29 | £7.77 |
+| [Customer statements](../opportunities/detailed_reports/03_STORE.md) | ¥399 | £20.00 | £28.04 | £4.39 | 34 / 55 | −£13.11 |
+| [Goods receipt labels](../opportunities/detailed_reports/04_LABEL.md) | £49 | £18.67 | £32.77 | £9.83 | 21 / 57 | −£6.84 |
+| [Craft repricing](../opportunities/detailed_reports/05_CRAFT.md) | £39 | £18.33 | £23.12 | £2.68 | 40 / 61 | −£13.15 |
+| [Batch picking for custom orders](../opportunities/detailed_reports/06_PICK.md) | £29 | £16.11 | £21.32 | £3.27 | 51 / 89 | −£7.62 |
+| [Room inventory at checkout](../opportunities/detailed_reports/07_RENT.md) | £35 | £20.33 | £19.84 | −£1.44 | No solution / 61 | −£17.28 |
+| [Photo migration checks](../opportunities/detailed_reports/08_MIG.md) | £19 | £14.00 | £9.93 | −£4.07 | No solution / 94 | −£13.99 |
+| [Construction photo handover](../opportunities/detailed_reports/09_JOB.md) | £24 | £18.33 | £17.03 | −£2.11 | No solution / 85 | −£13.28 |
+| [Settlement reconciliation](../opportunities/detailed_reports/10_PAY.md) | £49 | £28.00 | £37.89 | £2.32 | 89 / 48 | −£17.69 |
 
-毛利 LTV 只取12个月，未扣 CAC。全成本打平按新客首单计算，复购不用于证明可行。产能是时间约束，不是能找到的买家数。按人民币定价的项目先换算为英镑。其余均为试验报价，跨境需重算。
+gross profit LTV takes only 12 months without withholding CAC.Full cost flat is calculated on the basis of a new guest list and repurchases are not used to demonstrate feasibility. Capacity is a time constraint, not the number of buyers that can be found. The RMB-pricing items are first converted to Pounds sterling. The rest are experimental quotations and require recosting across borders.
 
-## 哪些是公开价格，哪些是假设
+## Which are open prices and which are hypotheticals?
 
-- 收款。英国标准卡费率1.5%加£0.20，欧盟卡2.5%加£0.20。基准与乐观使用前者，保守5%加£0.20是含额外结算摩擦的自设压力值。原卡费在退款时通常不退，模型按全票面计费。Payment Links 可作获批后的直收入口，不存在本项目已开通的假设。[E050](https://stripe.com/gb/pricing)、[E051](https://stripe.com/gb/payments/payment-links)
-- 大陆。微信支付 PC 页面列按类目一般0.6%到1%，模型依次取1%、0.8%、0.6%且不另设每笔固定费。只适用于假设中的合资格商户。外币仅用英国领事部门2026年12月表做情景换算，每£1折¥9.10、US$1.36、C$1.94、A$2.06、€1.25，不作会计、税务或实收汇率。[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml)、[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv)
-- 直收文件或人工服务，无应用商店抽成。零平台费不适用于平台获客订单。若在 Freelancer 承接固定价项目，通常在获授并接受时收10%或US$5取高，客户一侧另有费用。站内沟通与收款，禁以低手续费为由导出客户。起始免费投标数有限，部分项目要求可用余额。[E090](https://www.freelancer.com/feesandcharges)、[E091](https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com?no_third_party_tracking=true&w=f)
-- 成本未包括所得税、增值税、注册、专业责任险、争议罚款、提现及已有设备折旧。主体、客户类型和交付自动化程度可能改变税费、消费者撤回及服务条款。真实报价前先确认合规主体及含税价格，无法确认就不收款。[E062](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers)、[E063](https://www.gov.uk/online-and-distance-selling-for-businesses/online-selling)、[E070](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)
-- 所有客户数、转化、获客时长、营销现金、退单率、重复订单、基础设施和开发工时都是规划变量。无用户画像推导的工资假设，£20只是经营者对自己时间的估值，另测£30。已有设备和获许可软件为前提。运行时无需模型，API 为0。若开发工具产生边际费或要另购许可，计入开发现金，先审批。
-- 月托管是小规模文件或静态说明页的预算占位。单笔基础设施是临时传输、存储与交付耗材预留，不含生产设备。每月固定维护只含日常兼容性检查与支持文档，不重复计入单笔答疑。
+- Receipts. British Standard Card Rate 1.5% plus £0.20, EU card 2.5% plus £0.20.The benchmark is the former, with conservative 5% plus £0.20 being a self-set pressure value with additional settlement frictions. Original card charges are normally not refunded and the model is fully billed. Payment Links has an approved straight line of income and there is no assumption that the project has been opened.[E050](https://stripe.com/gb/pricing),[E051](https://stripe.com/gb/payments/payment-links)
+- Continent. Micro-mail pays the PC page column 0.6% to 1% by class. The model then takes 1%, 0.8% and 0.6% without setting a fixed fee. This applies only to the eligible business in the hypothesis. Foreign currency is converted using the British consular service 2026 year 12 monthly schedule only for each £1 discount ¥9.10, US $1.36, C$1.94, A$2.06, €1.25, without accounting, taxation or actual exchange rate.[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml),[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv)
+- Direct receipt of documents or manual services, not made from the application store. Zero platform fees do not apply to the purchase orders of the platform. If a fixed price item is taken over by Freelancer, the 10% or US $5 are usually charged and accepted at higher cost on the customer side. In-station communication and collection are prohibited from exporting clients on the grounds of low handling fees. The initial number of free bids was limited, and some projects required available balances.[E090](https://www.freelancer.com/feesandcharges),[E091](https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com?no_third_party_tracking=true&w=f)
+- Costs do not include income tax, value added tax, registration, professional liability insurance, disputed fines, cash withdrawals and depreciation of existing equipment. Majority, customer type and degree of automation of delivery may change taxes and fees, consumer withdrawals and service terms. The true offer is preceded by the confirmation of the subject of compliance and its taxed price, which does not confirm non-collection.[E062](https://www.gov.uk/guidance/the-vat-rules-if-you-supply-digital-services-to-private-consumers),[E063](https://www.gov.uk/online-and-distance-selling-for-businesses/online-selling),[E070](https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm)
+- All clients, conversions, buy-outs, marketing cash, refund rates, duplicate orders, infrastructure and development hours are planning variables. The wage assumption, which is not derived from a user image, £20 is only an operator 's valuation of its own time and a separate test of £30.Preconditions for equipment and licensed software are available. No model needed to run, API is 0.If the development tool generates marginal fees or requires another licence, it is included in the development cash and approved first.
+- Monthly hosting is the budgetary position for small documents or static notes. The single infrastructure is the temporary transfer, storage and delivery of consumables, excluding production equipment. The monthly fixed maintenance consists only of routine compatibility checks and supporting documents, which are not repeated in a single answer.
 
-## 可复算口径
+## Recalculable calibration
 
-从[输入参数](scenario_inputs.csv)到[完整结果](financial_scenarios.csv)同一产品固定报价，仅改变运营假设。每个新客首单一笔，先计入付款订单，再按比例预留全额退款损失。获客分母包含可能随后退款的首付者。试点的继续门槛另要求未退的净付款人数。保守、基准、乐观是联动情景，不是概率分布或收入预测。
+From [Enter Parameters](scenario_inputs.csv) Present [Full result](financial_scenarios.csv) Fixed quotations for the same product only change operating assumptions. Each new customer is paid first against the payment order, and then the full refund loss is set aside pro rata. The recipient ' s denominator includes a down payment that may subsequently be refunded. The continuation threshold for the pilot also requires the number of net contributors that have not been refunded. Conservative, benchmark, optimistic are associated scenarios and not probabilities or income projections.
 
-| 量 | 算法 |
+| Measure | Calculation |
 | --- | --- |
-| 票面 P、净销售 R | P＝本币报价 ÷ 每英镑本币数。R＝P × (1−退款率)。 |
-| 支付及平台 | 票面 × 支付率＋固定费，另计票面 × 平台率。真实最低收费或阶梯费用按渠道替换本行，避免重复计算同一收款费用。 |
-| 完整 CAC | (一批获客现金＋全部获客分钟 ÷ 60 × 时薪) ÷ 同批首付新客。含筛选、无效线索、演示、跟进与失败投标。零成交时报告未回收投入，CAC 不可估。 |
-| 贡献毛利 G | R−支付费−平台费−API−单笔基础设施−(交付分钟＋单客支持分钟) ÷ 60 × 时薪。管理口径毛利率＝G ÷ R。 |
-| 首单贡献 U | G−完整 CAC。在已扣平台抽成的订单中，CAC 只含额外获客开支与工时。 |
-| 12个月毛利 LTV | G × (1＋每位客户年内额外同价订单期望数)。假设复购成本结构相同且无需重新获客。若另花销售工时，应再扣掉。零复购情形为 G。 |
-| 固定支出 | 现金固定费 H＝月托管＋其他固定现金。经营固定费 F＝H＋月维护工时 × 时薪。全成本 F*＝F＋(开发现金＋工时价值) ÷ 6。 |
-| 月打平人数 | 现金打平＝H ÷ (U＋交付、支持和获客工时价值)。经营打平＝F ÷ U。全成本打平＝F* ÷ U。均向上取整，分母非正则无解。现金口径不含一次性启动现金。 |
-| 可用产能 | 向下取整[(100−月维护小时) ÷ 单个新客总小时]。第一个月还应减开发和验证工时。未获客时没有这份收入。 |
-| 单位底价 | (每客 CAC＋交付与支持＋API＋单笔基础设施＋支付固定) ÷ (1−退单率−支付率−平台率)。不含固定费、税或目标利润。 |
-| 批次最少新客 | 使 G × 人数严格高于本批总获客投入的最小整数。高于可用线索数则该批无法打平。 |
+| List price P and net sales R | P = price in local currency ÷ local units per pound. R = P × (1 − refund rate). |
+| Payment and platform fees | P × payment rate + fixed charge, plus P × platform rate. Use actual minimum fees and tiers. Count each collection fee once. |
+| Fully loaded acquisition cost (CAC) | (Cash spent acquiring a batch + total acquisition minutes ÷ 60 × hourly rate) ÷ first-time paying customers in that batch. Include screening, unqualified leads, demonstrations, follow-up and failed bids. With no sales, report unrecovered spending and leave CAC unknown. |
+| Gross profit G | R − payment fees − platform fees − API costs − variable infrastructure − (delivery minutes + support minutes) ÷ 60 × hourly rate. Gross margin = G ÷ R. |
+| First-order contribution U | G − CAC. If the platform already deducted its commission, count only additional cash and labour in CAC. |
+| 12-month gross profit LTV | G × (1 + expected additional orders per customer at the same price). This assumes comparable costs and no reacquisition. Deduct any extra selling time. With no repeat orders LTV equals G. |
+| Fixed costs | Monthly fixed cash H = hosting + other fixed cash. Operating cost F = H + monthly maintenance hours × hourly rate. Fully loaded cost F* = F + (development cash + labour value) ÷ 6. |
+| Monthly break-even customers | Cash = H ÷ (U + value of delivery, support and acquisition labour). Operating = F ÷ U. Fully loaded = F* ÷ U. Round up. A non-positive denominator has no solution. The cash calculation excludes one-off startup cash. |
+| Capacity | Round down (100 − monthly maintenance hours) ÷ total hours per new customer. Also subtract development and validation hours in month one. Capacity alone produces no revenue. |
+| Price floor | (CAC + delivery and support + API + variable infrastructure + fixed payment fee) ÷ (1 − refund rate − payment rate − platform rate). Excludes fixed overhead, tax and target profit. |
+| Minimum buyers per batch | The smallest integer for which G × buyers exceeds total acquisition spend. If it exceeds leads, the batch cannot break even. |
 
-CSV 结果保留4位小数便于验算，正文金额按分展示，打平人数先用未舍入数字计算。决策依赖范围和方向，精度不代表估计可信度。
+The CSV results in the retention of 4 decimals that are easy to calculate, the text amounts are displayed in points and the number of people is evened by unrounded numbers. Decision-making depends on scope and direction, and precision does not represent an estimate of credibility.
 
-## 反算第一份委托
+## Inverse First Entrust
 
-| 一批20个有效报价 | 影响 |
+| A set of 20 valid quotations | Impact |
 | --- | --- |
-| 0人付 | 获客投入£66未回收。禁止把CAC写成£0。 |
-| 1人付 | CAC £66，首单贡献−£26.34。 |
-| 2人付 | CAC £33，首单贡献£6.67，只够再试，尚不能确认可持续。 |
-| 3人付 | CAC £22，首单贡献£17.67。£59 × 95% − £1.085 − £0.30 − £15 − £22＝£17.665。 |
-| 费用翻倍或多改表 | CAC 翻倍时−£4.34，多30分钟交付则£7.67。二者分开施压。 |
-| 站内佣金替代直收 | 按£59等值，10%为£5.90，高于US$5折算。仅替换支付渠道，首单贡献降至£12.85，未扣提现与汇差，站内获客时长也要重估。[E090](https://www.freelancer.com/feesandcharges)、[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv) |
-| 比预期更难触达 | 若20份报价要用6小时而非3小时，其他不变，CAC £42，首单贡献−£2.34。达成3单就不再足够。 |
-| 收入另留10% | 再划出£5.90风险准备金，首单余£11.77。这是压力参数，不是法定税率。 |
+| 0 Payable | Received input £66 not recovered. Prohibits the writing of CAC as £0. |
+| 1 Payable | CAC £66, first contribution - £26.34. |
+| 2 Payable | CAC £33, first contribution £6.67, only enough to try again and not yet sustainable. |
+| 3 Payable | CAC £22, first contribution £17.67.£59 × 95% − £1.085 − £0.30 − £15 − £22＝£17.665. |
+| Double or double the cost | CAC Double - £4.34, multi-30 minute delivery £7.67.The two are pressured separately. |
+| In-station commission instead of direct collection | By the £59 equivalent 10% is £5.90, greater than US $5.The first contribution is reduced to £12.85 by replacing the payment channel only, without discounting the difference between cash and remittances and re-evaluated for the length of time that the occupants are inside the station.[E090](https://www.freelancer.com/feesandcharges),[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv) |
+| It's harder than expected | If 20 offers are made for 6 hours instead of 3 hours, the rest is unchanged, CAC £42, first contribution - £2.34.Achieving 3 alone is no longer sufficient. |
+| Income separate 10% | Draws the £5.90 risk reserve, the first remaining £11.77.This is the pressure parameter, not the statutory rate. |
 
-大陆订单若来自猪八戒，不得引导站外交易，包括复购。简版与交易规则页的技术费下限不同，同为20%上限。按¥399和£1兑¥9.10，以20%代替直收0.8%，单笔贡献从£4.39变为约−£4.03，尚未扣可能适用的基础软件费。约10.80%的总渠道费即触及本情景的零贡献线。类目不明或需另交押金时暂停。[E134](https://rule.zbj.com/ruleshow-0?pid=712)、[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716)、[E136](https://news.zbj.com/newsdetail-8474.html)
+Continental orders may not be directed to out-of-station transactions, including repurchases, if they come from the eight-banded pigs. The simplified version is different from the technical fee floor of the transactional rule page and is the same as the 20% cap. Press ¥399 and £1 to ¥9.10 to replace 0.8% by 20%, with a single contribution from £4.39 to approximately -£4.03, which has not been deducted from the basic software fee that may be applied. The total channel fee of approximately 10.80% is the zero contribution line that touches this scenario. This is suspended when the category is unknown or a separate deposit is required.[E134](https://rule.zbj.com/ruleshow-0?pid=712),[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716),[E136](https://news.zbj.com/newsdetail-8474.html)
 
-平台提款还受最低余额和费用约束。平台显示成交、中选、托管、已释放、已实际结算要分开记。[E090](https://www.freelancer.com/feesandcharges) 所有外部动作仍需授权，付款账户、服务地区、退款处理或税费有一项未准备好时，只做内部核验。
+The Platform ' s withdrawals are also subject to minimum balances and costs. The platform is shown as a transaction, a selection, hosting, a release and an actual settlement to be recorded separately.[E090](https://www.freelancer.com/feesandcharges) All external movements still require authorization, and only internal verifications are performed when a payment account, service area, refund processing or tax charges are not prepared.
 
-## 本地复算
+## Local Recount
 
-在项目根目录执行下列命令，仅用 Python 3 标准库。默认只读。改价或换时薪时另存输入副本，输出路径必须此前不存在。模型不会更改原报告或发出网络请求。
+Execute the following commands in the root directory, using the Python 3 standard library only. Default read-only. Saves a copy of the input when the price change or hourly pay is changed, and the output path must have existed before. The model will not change the original report or issue a web request.
 
 ~~~sh
 python3 tools/recalculate.py
 python3 tools/recalculate.py --input strategy/scenario_inputs.csv --output strategy/alternative_results.csv
 ~~~
 
-对应证据和报价逻辑可从[排名](../opportunities/rankings.md)进入每份单项报告，实际实验日志的口径见[验证指标](../validation/validation_metrics.md)。
+Corresponding evidence and quotation logic [Ranking](../opportunities/rankings.md) Access to each individual report. The actual trial log is visible [Validation indicators](../validation/validation_metrics.md).

@@ -1,178 +1,180 @@
-# 03　按客出对账表（暂名）
+# 03  Customer statements
 
-研究日 2026-12-12 · STORE · 大陆优先 · [总排名](../rankings.md) · [台账](../../research/evidence_index.md)
+[English](03_STORE.md) · [简体中文](../../zh/opportunities/detailed_reports/03_STORE.md)
 
-## 执行摘要
+Research day 2026-12-12 · STORE · Continental priority · [Ranking](../rankings.md) · [Evidence](../../research/evidence_index.md)
 
-**71/100，需要补充证据。综合证据中。** 大陆市场最值得补证的一项。只测原系统已经能导出、但客户指定的版式仍要手改的订单。能直接发原生对账单的店铺不属于首批客户。
+## Executive summary
 
-情景试价 **¥399**，基准首单扣除获客后贡献 **£4.39**。这是假设测算，尚无本项目付款。收费样本大多购买整套管理软件，格式单项有距离。
+**71/100, additional evidence required. Consolidated evidence.** The continental market is one of the most worthy of recognizance. Only the original system is capable of exporting orders, but the layout specified by the client remains to be changed manually. The shop that can issue the original billing directly is not the first customer.
 
-## A　谁在何时需要它
+Scenario test price **¥399**, the baseline is the first one less the client 's contribution **£4.39**.This is a hypothetical calculation, for which no payment has been made. The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items.
 
-面向中国大陆批发档口、跟单员、代账协作方。批量按客户样式拆分送货记录，复核笔数和金额。
+## A Customer and trigger
 
-一个批发档口先后送了三批货，月底买方只接受自己的一张表。跟单员得筛出这个客户的已发件、退货和数量，再核页合计。用一份脱敏样表保留既有版式，输出按客户分别检查的文件、待处理行和防混单核对页。它不负责算税、确认应收或催款。
+In China, there is a large number of users in the country, including the Chinese government. The bulk splits delivery records by client style and reviews the number and amount.
 
-## B　需求、频次与买家证据
+Three shipments were made at one wholesale point, and the buyer accepted only one of its own forms at the end of the month. The individual must sift out the client ' s dispatch, return and quantity, and re-approve the pages. Maintain the existing layout with a dissensitized sample sheet and output document-checking, pending line-to-process and anti-mixer check pages by client. It is not responsible for calculating taxes, recognizing receivables or reminders.
 
-本组有 15 个不同需求原页，13条B级，2条C级。6条B级有2024年起的明确日期，13条进入严格子样本，两者有重叠。相关自述付过费3条、明确愿付或预算2条、公开外包任务0条。不同交付范围不能合并算转化。
+## B Demand, frequency and buyer evidence
 
-有开发者转述 ERP 客户需要上百种模板，明确了不同买家用不同格式的矛盾，但不代表单个小店有同等复杂度。另有用户需要自定义收据、有人反馈分享视图过繁、代采团队难分缺货和未发。都指向输出交接，不能混成同一种对账采购。[D216](https://s.v2ex.com/t/1050468)、[D021](https://www.v2ex.com/t/1173539)、[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[D018](https://s.v2ex.com/t/1116130)
+This group consists of 15 original pages, 13 level B, 2 level C.6 level B has a definite date from 2024, and 13 enters a strict sub-sampling, which overlaps. Related self-disbursement 3, express offer or budget 2, open outsourcing 0.Different delivery ranges cannot be combined to calculate conversion.
 
-一位用户曾提出单机计算及打印预算500，币种未写。记订单评论有年充，另一评论自述为了货号开会员。另有商户对原有直接拉未结清单据功能满意。这些支持现有品类有人花钱，也说明残余痛点需要重新筛。[D138](https://www.v2ex.com/t/655740)、[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad)、[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590)
+The developers relay that ERP clients need hundreds of templates to clarify the contradictions between different buyers in different formats, but this does not mean that individual small shops are equally complex. There is also a need for custom receipts, feedback sharing overloads of viewers, lack of alternative teams and non-issuance. Both point to an output interface and cannot be confused into a single reconciliation.[D216](https://s.v2ex.com/t/1050468),[D021](https://www.v2ex.com/t/1173539),[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[D018](https://s.v2ex.com/t/1116130)
 
-周期性来自月底、分批送货和客户换格式。若只偶尔改表，¥68的年费应用或免费套打就可能足够。[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[E101](https://www.qdhao.com/zh/faq.html)
+One user has submitted a single machine to calculate and print the budget 500, which is unwritten. The orders are of age and another comment is self-explanatory for the cargo caller. Other vendors were satisfied with the original direct filing of outstanding documents. The cost of these supporting existing products also points to the need for re-screening of residual pain spots.[D138](https://www.v2ex.com/t/655740),[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad),[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590)
 
-### 可核的市场边界
+Periodicity comes from end-of-month, batch delivery and customer change of format. The annual fee application for ¥68 or a free set may be sufficient if only occasional changes are made.[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[E101](https://www.qdhao.com/zh/faq.html)
 
-市场监管总局披露2025年新设个体工商户1,619.4万户、成立三年以上8,419.8万户。流量与存量不能相加，也不能选一个比例乘收入。[E048](https://www.samr.gov.cn/xw/sj/art/2026/art_2419444036874a609ccf41e23f9cdd48.html) 应按批发市场或自愿合作代账方逐户筛查有赊销、按月交表、仍需手改指定版式的交集。没有该交集的人数。
+### Market evidence and limits
 
-## C　对手已经做到了什么
+Disclosure by the General Directorate of Market Supervision2025New self-employed business households in the year1,619.4Ten thousand families, over three years old8,419.8Ten thousand households. Flows and stocks cannot be added to each other, nor can they select a ratio multiplied income.[E048](https://www.samr.gov.cn/xw/sj/art/2026/art_2419444036874a609ccf41e23f9cdd48.html) Household-to-house screening should be conducted on a wholesale market or voluntary cooperative account account, for cross-sections that are sold on credit, are submitted monthly and still require manual change of layout. There are no such numbers.
 
-| 竞品或替代 | 功能与收费 | 评价、限制和切入口 |
+## C Existing alternatives
+
+| Competition or substitution | Functions and fees | Evaluation, restrictions and access |
 | --- | --- | --- |
-| 记订单与聚货通 | 记订单年会员¥68，支持多级价和微信对账。聚货通说明含客户价、分批和欠款 | 年充及已能直接取未结项表明低价整套有吸引力。聚货通价格未核 [E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[E097](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590)、[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) |
-| 秦丝与管家婆 | 秦丝称可免费使用，¥898为微商城模块，并非打单价格。管家婆纯手机端列¥698/人年 | 有分享版式不适合的评论，也有权限已满足的好评。不能引申为普遍缺陷 [E095](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[E096](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300)、[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) |
-| 生意有数、QuickBill 和飚风 | 前者自述基础开单对账不限单量，QuickBill 免费每月200张，飚风宣称44类行业配置 | 免费与行业现成功能足以挡住通用开单。未独立实测所有模板 [E099](https://www.aisyys.com/news/product-release/free-edition-first-release)、[E101](https://www.qdhao.com/zh/faq.html)、[E100](https://www.fastmis.cn/) |
-| 一彩与信管飞 | 一彩列出月底自动出单。信管飞帮助目录有对账打印模板和扩展查询。未确证当前售价 | 先排除原软件已有模板的情况。未核任意客户旧版式的逐项兼容 [E153](https://www.yc620.com/yc/soft/1302.html)、[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html) |
-| 通用表格定制 | 另一拆分与脚本服务展示¥200、¥800及¥2,000三档 | 其页面显示近半年销量0。不能把最低档套用到本项目，也不能用卖家数量替代需求 [E154](https://www.zbj.com/fw/2394033.html) |
-| 对账定制服务 | 猪八戒有¥499匹配服务和展示¥500的拆表案例 | 双方工作范围不同。前者页面近半年成交栏见0，后者是卖方案例，均不能当作可验证回款 [E102](https://www.zbj.com/fw/2380732.html)、[E103](https://www.zbj.com/al/728648.html) |
+| Orders and collections | ¥68, an order year member, supports multi-grade and micro-credit reconciliations. The CP statement includes customer prices, instalments and amounts due | The year-to-year filling of open items is an indication of the attractiveness of the low price package. Combustion price unapproved [E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[E097](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590),[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) |
+| Quince and the housekeeper | Quince said it was free of charge, and ¥898 was a microbusiness module, not a single price. Housekeeper's net phone line ¥698/person years | There is a sharing of comments that are inappropriate in layout, and there is a favourable rating that has been met. We can't invoke it as a general flaw [E095](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[E096](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300),[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) |
+| Business, Quick Bill and Windy | The former described the basic billings as unlimited, QuickBill was free of charge monthly 200, and Hurricane declared an 44 industry configuration | Free trades and industries are now successful enough to block universal billing. Not all templates independently measured [E099](https://www.aisyys.com/news/product-release/free-edition-first-release),[E101](https://www.qdhao.com/zh/faq.html),[E100](https://www.fastmis.cn/) |
+| Color and pipe fly | A colour list is provided for the month-end automatic billing. There are reconciliation templates and extended queries in the Flying Help Directory. Current sale price not confirmed | Excludes the existing templates of the original software. Unsanctioned item-by-line compatibility of old layouts for any client [E153](https://www.yc620.com/yc/soft/1302.html),[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html) |
+| Customise Common Tables | Another split and script service display ¥200, ¥800 and ¥2,000 three-tier | The page displays nearly half-yearly sales of 0.The minimum package cannot be applied to this project, nor can the number of vendors be used as a substitute for demand [E154](https://www.zbj.com/fw/2394033.html) |
+| Reconciliation customization services | Porks with ¥499 matching service and ¥500 display list examples | The scope of the work of the parties is different. The former page is in the 0 bar for nearly six months, and the latter is a seller's case and cannot be considered a verifiable refund [E102](https://www.zbj.com/fw/2380732.html),[E103](https://www.zbj.com/al/728648.html) |
 
-只有上述明确引用的原帖属于用户评价。其余功能与价格取自标价页、服务陈述或报道，未购买、未实测。单独的美元符号沿用来源标注，不自动认定币种。区域价会变化。
+Only the above-mentioned explicitly quoted entry is for user evaluation. The remaining functions and prices were derived from price sheets, service statements or reports, and were not purchased and not measured. A separate dollar symbol is marked from the source and is not automatically recognized as a currency. Regional prices change.
 
-## D　如何收费
+## D Pricing
 
-测试¥399含一套源列、一份客户空白模板、一次校核调整。限无宏、无外部链接、最多500行、单币种，首期仅支持一种已验证桌面软件。低于两份卖方参照的范围也更小，远高于¥68年费。若现成产品满足，不劝升级。[E102](https://www.zbj.com/fw/2380732.html)、[E103](https://www.zbj.com/al/728648.html)、[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)
+The test ¥399 consists of a source column, a client blank template, and a calibration. Macro, no external link, maximum 500 rows, single currency, only one validated desktop software is supported in the first phase. The range of reference below the two sellers is also smaller, far higher than the annual cost of ¥68.Upgrading is discouraged if the ready-made product is satisfied.[E102](https://www.zbj.com/fw/2380732.html),[E103](https://www.zbj.com/al/728648.html),[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)
 
-| 方式 | 适用判断 |
+| Modalities | Application of judgement |
 | --- | --- |
-| 一次性 | 首份模板收一次配置费。 |
-| 月度订阅 | 暂不托管月账，不订阅。 |
-| 年度订阅 | 同一商户已有稳定多模板后再测年度更新包。 |
-| 免费增值 | 空白演示和5行虚构测试免费。 |
-| 按用量 | 新增版式或更换系统重新评估工时。 |
-| 企业授权 | 代账所批量授权须有客户隔离和售后约定，不提前卖。 |
+| One-time | The first template contains a one-time allocation fee. |
+| Monthly Subscriptions | Monthly accounts are not held for the time being and no subscriptions are expected. |
+| Annual Subscriptions | The same business has stable multiple templates before the annual update packages are measured. |
+| Free value added | Blank demonstration and 5 simulation test free of charge. |
+| By Usage | New layout or replacement system re-evaluated working hours. |
+| Business authorization | The bulk authorization of the account is subject to customer isolation and after-sale agreement, and not for advance sale. |
 
-## E　单位经济与压力测试
+## E Unit economics and stress tests
 
-**同一试价 ¥399，每笔以英镑计。以下全部是待测假设。** 若有合规大陆收款主体，使用人民币直收、按每英镑9.10元折算，0.6%至1%是参考范围，基准0.8%是假设。[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml)、[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv)直收假设平台抽成为0、运行时 API 为0。接单平台另算，不能据此承诺到账。
+This is a price test at CNY 399. The estimates below use GBP throughout. No order has been placed.
 
-| 情景 | 付费 / 有效报价 | 获客总分钟＋现金 | 交付＋支持分钟/人 | 预留退款 | 支付率＋每笔固定 | 每单基础设施 | 年内额外订单/人 |
+| Scenario | Buyers / quotes | Acquisition minutes + cash | Delivery + support minutes | Refund reserve | Payment rate + fixed fee | API + variable infrastructure | Extra orders per buyer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | 1/20 | 270＋£10.00 | 90＋45 | 10% | 1%＋£0.00 | £0.45 | 0 |
-| 基准 | 3/20 | 165＋£5.00 | 35＋15 | 5% | 0.8%＋£0.00 | £0.25 | 0.15 |
-| 乐观 | 5/20 | 100＋£0.00 | 20＋5 | 2% | 0.6%＋£0.00 | £0.10 | 0.35 |
+| Downside | 1/20 | 270 + £10.00 | 90 + 45 | 10% | 1% + £0.00 | £0.45 | 0 |
+| Base | 3/20 | 165 + £5.00 | 35 + 15 | 5% | 0.8% + £0.00 | £0.25 | 0.15 |
+| Upside | 5/20 | 100 + £0.00 | 20 + 5 | 2% | 0.6% + £0.00 | £0.10 | 0.35 |
 
-| 情景 | 每单支付费 | 客服人工 | 完整 CAC | 毛利 / 毛利率 | 12月毛利 LTV | 首单贡献 |
+| Scenario | Payment fee | Support labour | Full CAC | Gross profit / margin | 12-month gross profit LTV | First-order contribution |
 | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | £0.44 | £15.00 | £100.00 | −£6.43 / -16.3% | −£6.43 | −£106.43 |
-| 基准 | £0.35 | £5.00 | £20.00 | £24.39 / 58.5% | £28.04 | £4.39 |
-| 乐观 | £0.26 | £1.67 | £6.67 | £34.27 / 79.8% | £46.27 | £27.61 |
+| Downside | £0.44 | £15.00 | £100.00 | −£6.43 / -16.3% | −£6.43 | −£106.43 |
+| Base | £0.35 | £5.00 | £20.00 | £24.39 / 58.5% | £28.04 | £4.39 |
+| Upside | £0.26 | £1.67 | £6.67 | £34.27 / 79.8% | £46.27 | £27.61 |
 
-每月服务器或文件托管预算 £5.00，固定维护 3 小时折 £60.00。开发按 24 小时及新增现金 £0.00 计，共 £480.00，按6个月回收。经营固定成本加开发分摊后每月 £145.00。
+Base monthly hosting is £5.00. Maintenance labour costs £60.00 per month. The model amortises £480.00 of development costs over six months. Total monthly fixed costs including this allocation are £145.00.
 
-| 情景 | 现金 / 经营 / 含开发回收（月付费人数） | 月产能上限 | 全成本打平 | 多30分支持后首单 | CAC翻倍后首单 |
+| Scenario | Break-even buyers per month (cash / operating / full) | Monthly capacity | Full break-even | Extra 30 min of support | Double CAC |
 | --- | --- | --- | --- | --- | --- |
-| 保守 | 1 / 无解 / 无解 | 14 | 不可达 | −£116.43 | −£206.43 |
-| 基准 | 1 / 15 / 34 | 55 | 可达 | −£5.61 | −£15.61 |
-| 乐观 | 1 / 3 / 6 | 129 | 可达 | £17.61 | £20.94 |
+| Downside | 1 / No solution / No solution | 14 | Infeasible | −£116.43 | −£206.43 |
+| Base | 1 / 15 / 34 | 55 | Feasible | −£5.61 | −£15.61 |
+| Upside | 1 / 3 / 6 | 129 | Feasible | £17.61 | £20.94 |
 
-以£20/小时计自身工时，首单贡献扣获客，毛利 LTV 不扣获客。无复购时 LTV 就是首单毛利。基准价格下调20%后首单 −£3.87，工时改按£30后为 −£13.11。产能是每月100小时下的理想上限。无解表示每增加一名新客也不能补固定费。详见[输入](../../strategy/scenario_inputs.csv)、[30个结果](../../strategy/financial_scenarios.csv)及[公式](../../strategy/business_model.md)。
+The model values labour at £20 per hour. First-order contribution includes acquisition. Gross profit LTV excludes acquisition and equals first-order gross profit when no one buys again. A 20% price cut gives a first-order contribution of −£3.87. Changing labour to £30 per hour gives −£13.11. See [scenario inputs](../../strategy/scenario_inputs.csv) and [calculations](../../strategy/financial_scenarios.csv).
 
-## F　最小交付与技术可行性
+## F Minimum deliverable and technical feasibility
 
-用户本地将客户换成甲乙代号，只提供虚构行与空白结构。按单号和发货行而非仅按日期分组，分离退货、部分发货和缺少客户码。每个客户输出独立副本，核对页显示源行数、去向和金额差额，不一致时禁止标为就绪。用户自行复核后发送。
+Users change their clients locally to code 1B, providing only fictional lines and blank structures. Grouped by single number and shipping bank, not just by date, separating returned goods, partial deliveries and lack of customer codes. Each customer exports a separate copy, checking the page showing the number of lines, their destination and the difference in amounts, and is prohibited from marking them as being ready if they are inconsistent. Users review it and send it.
 
-中等。先配置一份无宏 XLSX 或 CSV 加固定模板，后续可用本地 Python、Decimal 与 XlsxWriter。保留前导零、中文编码、页眉页脚和金额舍入规则，测试目标 Excel 或 WPS 版本后才接单。不接微信群抓取、网银、发票核验或云端账本。若做小程序或面向境内提供互联网服务，另查备案、隐私及分发要求。[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html)、[E068](https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html)
+Medium. Configure an unmaximized XLSX or CSV with a fixed template, followed by local Python, Decimal and XlsxWriter. Keeps the lead zero, Chinese code, header footer and amount rounded to the rule, and tests the target Excel or WPS version before receiving the order. No micro-mails, online silver, invoice check or cloud bookings. In the case of minor procedures or internal Internet services, separate filing, privacy and distribution requirements are also investigated.[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html),[E068](https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html)
 
-若补证通过，首个可重复交付版本按 **24小时** 估，按每天6个有效小时向上取整约4个工作日。现金和时间见上表。只含受限版本和必要测试，不含资质审批、客户等待或商店发行。首笔人工试验不需要先投入这笔开发。
+The first delivery version is duplicated by **24 hours** Estimated to be an entire 4 working day at 6 hours per day. Cash and time are shown in the table above. Only restricted versions and necessary tests are included, excluding qualification approval, customer waiting or shop distribution. The first manual test does not require this development.
 
-**AI 分工**　50–65% 的开发与文档工时可尝试交给 AI 起草，再由人复核。属于任务拆分假设，未测节省率，不从成本里扣除。可用于拟字段对应、生成虚构多批次异常样本、检查漏行和编写交接说明。只使用虚构材料。
+**AI Division of labour**　50–65% development and document time can be tried for AI drafting and then reviewed. Under the mission split assumption, no savings are measured and not deducted from the cost. It can be used to develop field pairs, generate false multiple batches of abnormalities, check lines and prepare handover instructions. Only fictional materials are used.
 
-**人的职责**　经营者与客户确认退货、计量单位、舍入和授权。逐张比对打印预览，手工验明不同客户不会混页。
+**Human responsibilities**　The operator and the customer confirm the return, unit of measure, rounding and authorization. For print previews, hand-to-hand verification of different customers does not mix pages.
 
-## G　从一位买家到一百位使用者
+## G From one buyer to 100 users
 
-以下均为待授权的配额假设，未联系任何机构或用户。不把名录、粉丝和曝光计作客户。激活指不同目标业务或个人独立用一份有代表性的样本完成关键任务，另记付款。100人的配额为新的规模检验设计，不与前10人相加。
+The following are the quota assumptions to be authorized, and no agency or user has been contacted. The directories, fans and exposures are not counted as clients. Activation means that different target operations or individuals perform critical tasks independently of a representative sample and record payments separately. The 100 quota is designed for the new scale test and does not add to the former 10.
 
-### 获得第一个付费客户
+### Acquiring the first paying customer
 
-从获许可的打印耗材服务点或代账工作室的自愿咨询中找一个“月底还在复制粘贴”的经办人。对方先展示虚构表头，现场核对一行退货和一行分批。正式报价前约定收费上限、交付口径、发票及退款规则。平台买家全程站内。[E134](https://rule.zbj.com/ruleshow-0?pid=712)、[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml)
+A “end-of-month copying” operator is identified from a voluntary consultation with a licensed print-stamped material service point or account office. The other party first displayed a false header, checked the return of the goods in one line and the batch in one row. Prior to formal quotations, the maximum fees, delivery calibre, invoices and refund rules were agreed upon. The platform buyer is inside the entire station.[E134](https://rule.zbj.com/ruleshow-0?pid=712),[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml)
 
-### 首批10个使用者
+### First 10 users
 
-让3个同意试点的本地服务点各转介2家有版式约束的企业，另从允许的公开需求和自愿问诊找4家。不得使用客户通讯录和对账原件，不向群成员逐一推销。
+3 refers each of the local service points that agreed to pilot to the 2-based enterprises and to the 4 home from permitted public demand and voluntary consultations. The original customer address book and reconciliation shall not be used, and shall not be marketed to group members on a case-by-case basis.
 
-### 100人的渠道试算
+### Channel model for 100 users
 
-若两个行业的映射能复用，争取10家打印或代账合作点各带6家新商户。另以4组公开获准的“同一送货表按客户拆表”演示各验证10家。以独立商户完成第二批导出衡量质量，跨渠道去重。未验证合作前不计作现成流量。
+If maps from both industries are reused, the 10 printing or account cooperation points will be used for new businesses with 6.The certification of each 10 home is also demonstrated with the publicly approved "Same Delivery Form By Client Table" by the 4 group. The second batch of quality measurements was completed by independent vendors, with a heavy cut across the channels. No off-the-shelf flow is counted until cooperation has been validated.
 
-### 搜索、短视频和分享
+### Search, short video and referrals
 
-搜索词“一个 Excel 拆客户对账单”“送货单退货合并”“对账表客户格式”。短视频仅用虚构货号对比模板前后和防串单校验。可以转发不含客户名称的空白验收页。无需先买量，若只有投流才有咨询则按净贡献上限止损。
+The search term “a Excel to break the customer statement” “Consolidation of the delivery order” “Reconciling of the statement of account customer format”.The short video is verified only by pre-, pre-, pre- and pre-barrel matching templates. A blank receipt and inspection page without the name of the client can be forwarded. No first-in-time purchases are required, and if only the flow of advice is available, the loss is stopped by the net contribution ceiling.
 
-## H　最有力的否决理由
+## H The strongest reason to veto
 
-- 两份公开案例不能证明零散小店会按¥399买。客户可能要的是整个进销存、权限控制或微信自动跟单，这些都不接。[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300)、[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html)
-- 串单可能泄露客户和议价信息。不能只靠隐藏行或筛选视图，必须分别生成只含单个客户的文件。客户自己替换代号。任何误混立刻停止。
-- 猪八戒规则禁止平台外交易，包括复购。技术费两页下限不一，按20%做压力测试时每单约亏£4.03，尚未计可能的基础费。平台实际费率未核不报价。[E134](https://rule.zbj.com/ruleshow-0?pid=712)、[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716)、[E136](https://news.zbj.com/newsdetail-8474.html)
-- 重复改格式会吃掉利润。多30分钟人工在基准下转负。印刷硬件、跨境资料、真实人员身份和开票均需另核。[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html)
+- Two public cases did not prove that the small shop would be bought on ¥399.Clients may want a complete write-off, access control or micro-mail automatically, none of which is taken.[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300),[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html)
+- Serials may disclose information on customers and bargaining. You cannot hide a line or filter view alone, but must generate files that contain only one client separately. Clients replace their own code names. Any confusion ceases immediately.
+- The eight-decree rules prohibit off-site transactions, including repurchases. The technical fees are subject to a two-page floor limit of approximately £4.03 per unit lost at the time of the 20% pressure test and the possible base fee has not yet been taken into account. The actual rates for the platform were not quoted.[E134](https://rule.zbj.com/ruleshow-0?pid=712),[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716),[E136](https://news.zbj.com/newsdetail-8474.html)
+- Repeating the format will eat profits. Multiple 30 minutes manually rotated below the baseline. Printing hardware, cross-border information, real person identification and ticketing require additional verification.[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html)
 
-**继续或停止**　20个合格报价，至少3家净付，每家实际渠道费都要入账。至少2家独立完成第二批，至少1家为新的业务批次。零串单，首单完整贡献每家平均不低于£4且不靠补贴。任何格式都要重写时停止。
+**Continue or stop**　20 qualified quotations, at least 3 net payments, are recorded for each of the actual channel charges. At least 2 completes the second batch independently, and at least 1 completes the new business batch. Zero series, with the first complete contribution on average not less than £4 per household and not dependent on subsidies. Stops when any format is rewrited.
 
-## 评分复核
+## Rating review
 
-| 维度 | 分数 | 判断及依据 |
+| Dimensions | Fractions | Decision and basis |
 | --- | --- | --- |
-| 真实市场需求 | 20/25 | 分批发货、套用自定义单据及多格式对账分别出现，部分已有解法 [D018](https://s.v2ex.com/t/1116130)、[D021](https://www.v2ex.com/t/1173539)、[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[D216](https://s.v2ex.com/t/1050468)、[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) |
-| 用户付费意愿 | 17/25 | 有年充、为货号付费和定制预算，另见卖方案例。整套软件订费不能当模板订单 [D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad)、[D138](https://www.v2ex.com/t/655740)、[E103](https://www.zbj.com/al/728648.html) |
-| 获客与传播 | 13/20 | 有委托市场、可向获准的代账或打印服务点示范。无现成分发许可，服务页成交弱 [E102](https://www.zbj.com/fw/2380732.html)、[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html)、[E134](https://rule.zbj.com/ruleshow-0?pid=712) |
-| 竞争差异化 | 9/15 | 现有产品能开单、月结和下载模板。定制也有低价档，仅验证下游指定旧格式和防混单 [E099](https://www.aisyys.com/news/product-release/free-edition-first-release)、[E101](https://www.qdhao.com/zh/faq.html)、[D216](https://s.v2ex.com/t/1050468)、[E153](https://www.yc620.com/yc/soft/1302.html)、[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html)、[E154](https://www.zbj.com/fw/2394033.html) |
-| 开发可行性 | 9/10 | 限定一个无宏模板，先做分组和控制总额。不同表格软件要实测 [E103](https://www.zbj.com/al/728648.html) |
-| 运营维护 | 3/5 | 客户数据、账期、打印尺寸及退款行易要求定制，限制一次修改 [D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html) |
+| Real market demand | 20/25 | Discrepancies were found in batches, customized files and multiform reconciliations, partially resolved [D018](https://s.v2ex.com/t/1116130),[D021](https://www.v2ex.com/t/1173539),[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[D216](https://s.v2ex.com/t/1050468),[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) |
+| User willingness to pay | 17/25 | See also the seller case for an annualized, paid-for-cargo and customized budget. The entire software subscription fee cannot be a template order [D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad),[D138](https://www.v2ex.com/t/655740),[E103](https://www.zbj.com/al/728648.html) |
+| Guests and dissemination | 13/20 | There is a commissioning market, which can be demonstrated by authorized postage or printing service points. No ready distribution permit, service pages are weak [E102](https://www.zbj.com/fw/2380732.html),[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html),[E134](https://rule.zbj.com/ruleshow-0?pid=712) |
+| Competition differentiation | 9/15 | Existing products can be billed, monthly closings and download templates. Customization also has a low-price slot, which only validates the downstream designation of old formats and protection sheets [E099](https://www.aisyys.com/news/product-release/free-edition-first-release),[E101](https://www.qdhao.com/zh/faq.html),[D216](https://s.v2ex.com/t/1050468),[E153](https://www.yc620.com/yc/soft/1302.html),[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html),[E154](https://www.zbj.com/fw/2394033.html) |
+| Development feasibility | 9/10 | Limit an unmaximized template to group and control the aggregate first. Different table software needs to be measured [E103](https://www.zbj.com/al/728648.html) |
+| Operational maintenance | 3/5 | Client data, period, print size and refund bank easily require customization, limiting one change [D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[E067](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html) |
 
-[统一口径与压力测试](../scoring_model.md) · [完整参数](../../strategy/scenario_inputs.csv)
+[Uniform caliber and pressure tests](../scoring_model.md) · [Full Parameters](../../strategy/scenario_inputs.csv)
 
-[查看补证实验与达标门槛](../../validation/top_3_experiments.md)
+[Check the complementary test and the threshold of compliance](../../validation/top_3_experiments.md)
 
-## 证据附录
+## Appendix to the evidence
 
-网页检索日均为 2026-12-12。D 为需求原页，E 为背景与约束。无日期页面保留缺口，未倒推发布日期。正文编号直链原页。表中日期可能是评论、更新、观察期或相对显示。原文短摘与定位见[完整台账](../../research/sources.jsonl)。
+The page search day is 2026-12-12.D for original page, E for background and constraints. No date page maintains the gap, and the release date is not pushed backwards. The text is numbered straight through the original page. The dates in the table may be comments, updates, observation periods or relative indications. I'll see you in the originals [Full desk account](../../research/sources.jsonl).
 
-| 原始链接 | 级别与日期 | 可支持的判断 | 边界 |
+| Original Link | Level and date | Supportable judgement | Boundary |
 | --- | --- | --- | --- |
-| [D216 V2EX](https://s.v2ex.com/t/1050468) | B · 2024-06-18 | ERP导出后按客户出对账单。自述需适配上百种 Excel 格式，非直接购买方。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D021 V2EX](https://www.v2ex.com/t/1173539) | B · 2025-11-18 | 给客户打印自定义收据。需借用进销存发货单，流程繁琐。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D032 Apple App Store](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad) | B · 2022-02-28 | 微信分享对账单和自定纸张。明细复杂，想直接保存打印内容为图片并扩展机型。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D018 V2EX](https://s.v2ex.com/t/1116130) | B · 2025-03-05 | 连续多批采购验货退货。Excel 难分缺货、已发、剩余。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D138 V2EX](https://www.v2ex.com/t/655740) | B · 2020-03-24 | 销售费用及送货单。只想要单机计算和打印，不需库存，现有源码不支持公式。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D033 Apple App Store](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad) | B · 2025-07-11 | 追溯货品位置与历史价。要按关键词快速找出价格，现有工具已满足。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D163 Apple App Store](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad) | B · 2020-04-14 | 维护商品货号。免费档不满足货号需要。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [D165 Apple App Store](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) | B · 2022-06-20 | 给客户分享未结明细。曾需逐单核对，现能直拉，导出入口不明显。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [E094 Apple 中国区 · 记订单](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad) | A · 未见明确发布日期 | 应用说明含快捷微信对账、多级价、发货状态等，列一年会员¥68。 | 未核会员具体解锁项或历史购买价，和评论共用来源页。 |
-| [E101 QuickBill · 常见问题](https://www.qdhao.com/zh/faq.html) | A · 未见明确发布日期 | 列有 A4 送货及对账单模板，免费版每月200张，基础开单、多联打印和库存。 | 未确认每种模板的免费权益。 |
-| [E048 国家市场监督管理总局](https://www.samr.gov.cn/xw/sj/art/2026/art_2419444036874a609ccf41e23f9cdd48.html) | A · 2026-03-26 | 2025年新设个体工商户1619.4万户，成立三年以上的8419.8万户。 | 流量和存量不可加，未按客户赊销或手工对账筛选 |
-| [E097 Apple 中国区 · 聚货通](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) | B · 未见明确发布日期 | 公开说明支持灵活客户价、分批发货、单据分享和客户欠款管理。 | 未核真实数据量、版本与价目，与评论同页。 |
-| [E095 Apple 中国区 · 秦丝进销存](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad) | A · 未见明确发布日期 | 宣称可免费用基础软件，列1年基础版销货宝微商城¥898和1年客户积分¥288。 | 附加模块并非普通打单费用，与评论共用原页。 |
-| [E096 Apple 中国区 · 管家婆手机版](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) | A · 未见明确发布日期 | 产品说明含 Excel 匹配导入，列表纯手机端一用户一年¥698，标准版年费¥888。 | 不同版本权益和实际成交未核，与评论同页。 |
-| [D164 Apple App Store](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) | B · 2020-11-28 | 店员日常开单。不愿向员工公开成本利润，现有工具满足。 | 收费样本大多购买整套管理软件，格式单项有距离。身份、发生率、金额与当前版本均未独立复现。 |
-| [E099 生意有数 · 永久免费版](https://www.aisyys.com/news/product-release/free-edition-first-release) | B · 2026-08-18（厂商正文所述发布日） | 自述基础版开单、打单、对账、不限单量和使用时长，支持一客一价。 | 未安装，长期服务和复杂模板兼容性未核。 |
-| [E100 飚风 · 送货单打印](https://www.fastmis.cn/) | B · 未见明确发布日期 | 称有44种行业配置，计量计价和多联模板可选。 | 未验证覆盖和付费条件，未实装。 |
-| [E153 一彩送货单管理系统](https://www.yc620.com/yc/soft/1302.html) | A · 2026-05-14（版本更新日，非首次发布） | 说明列明月结、客户、送货管理和月底自动出对账单，部分显示字段可自定义。 | 该说明未确定价格，未核按每个下游客户分别套用其原 Excel 格式。 |
-| [E155 信管飞 · 送货单软件帮助中心](https://www.yatsoft.com/help/doc/doc6/6.20.html) | A · 目录未显示明晰发布日期 | 官方目录有对账单模板下载和扩展信息查询专题，常规打印本身已有工具支持。 | 仅核目录，不能确认定制兼容性、价格或实际使用情况。 |
-| [E154 猪八戒 · Excel数据处理与批量自动化脚本定制](https://www.zbj.com/fw/2394033.html) | B · 页面未见确切发布日期 | 拆分、转换与脚本定制页列¥200、¥800、¥2,000三档，页示近半年销量0。 | 挂价和展示期销量不能证明交易真值、适用档或整个市场销量。 |
-| [E102 猪八戒 · Excel自动汇总对账服务](https://www.zbj.com/fw/2380732.html) | B · 未见明确发布日期 | 卖方给客户表与内部账匹配、缺失差异和汇总报价¥499，预计2天交付。 | 页面近半年成交栏显示0，口径和统计时点未核，尤其不能把挂价当成交。 |
-| [E103 猪八戒 · Excel VBA 客户对账案例](https://www.zbj.com/al/728648.html) | C · 案例期2025-09，页面发布日期不详 | 卖方展示按客户拆表、单品汇总、客户总览的案例页金额¥500。 | 卖方自报案例，不能独立核实回款、费用或工作时长，不计入用户样本。 |
-| [E067 中华人民共和国个人信息保护法 · 官方转载](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html) | A · 2026-10-30（浙江省通信管理局转载，法律2021-08-20通过） | 第三条涉及向境内自然人提供产品服务的境外处理；第六条要求目的最小范围。 | 不据此直接断言所有数据须境内存储，跨境和委托另核 |
-| [E068 工信部 · APP备案通知](https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html) | A · 2023-08-04 | 在境内从事互联网信息服务的 APP 主办者需依法备案，通知涉及小程序等分发。 | 本地文件、网站和跨境主体适用情形另核 |
-| [E134 猪八戒 · 服务商管理规则](https://rule.zbj.com/ruleshow-0?pid=712) | A · 2018-03-14（2026年10月21日修订，10月28日生效） | 第七条禁止站外交易，含复购和引导行为，另要求履行售后义务。 | 承接前须查最新规则、保证金及对应类目。 |
-| [E052 微信支付商户平台 · PC网站接入](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml) | A · 未见明确发布日期 | PC网站接入有个体工商户等材料要求，按类目服务费一般0.6%至1%。 | 并非英国主体默认可用，类目、结算及合同价待核 |
-| [D217 猪八戒](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html) | C · 2026-06-24 | 报工后自动打印送货单。需要多终端、工序、图纸与权限协作，单据仅其中一环。 | 收费样本大多购买整套管理软件，格式单项有距离。仅见公开委托，未核预算执行及雇主地域。 利益关系、年代或任务贴合度限制，弱证据单列。 |
-| [E135 猪八戒 · 平台交易规则](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716) | A · 2019-01-28（2024年12月26日修订，2025年1月2日起） | 该版本规定雇佣、购买服务、招标等技术费0.6%至20%，部分类目另有0.6%基础软件费。 | 与另页最低值有差别，按最新类目、订单和合同确认，不能认定某个确定费率。 |
-| [E136 猪八戒 · 技术服务费规则](https://news.zbj.com/newsdetail-8474.html) | A · 未见明确发布日期 | 简版写0%至20%，后续退款可能不退技术服务费。 | 无版本日，两页下限不同，使用上端做压力测试，暂停报价直至核实。 |
-| [E059 英国 FCDO · December 2026 consular rates](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv) | A · 2026-12-01（月表更新日） | 领事折算表每£1约合CNY9.10、USD1.36、AUD2.06、CAD1.94、EUR1.25。 | 仅统一预算情景，不是即期交易价、税务或实际结算汇率 |
+| [D216 V2EX](https://s.v2ex.com/t/1050468) | B · 2024-06-18 | ERP exports and then makes a client statement. Self-specify 100 Excel formats, indirect purchasers. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D021 V2EX](https://www.v2ex.com/t/1173539) | B · 2025-11-18 | Prints a custom receipt for the client. The bill of lading needs to be borrowed and sold, and the process is cumbersome. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D032 Apple App Store](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad) | B · 2022-02-28 | We believe in the sharing of statements and custom paper. Details are complex, and you want to save print-out as pictures and expand the machine type. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D018 V2EX](https://s.v2ex.com/t/1116130) | B · 2025-03-05 | Remittances were processed in successive procurements. Excel Hardly available, shipped, surplus. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D138 V2EX](https://www.v2ex.com/t/655740) | B · 2020-03-24 | Sales fees and shipping orders. Only single machine computing and printing is desired, no inventory is required and the current source code does not support the formula. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D033 Apple App Store](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad) | B · 2025-07-11 | Retrospective location and historical price. Existing tools have been met to quickly identify prices by keyword. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D163 Apple App Store](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad) | B · 2020-04-14 | Maintenance of commodity numbers. The free slot does not meet the requirements of the number of goods. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [D165 Apple App Store](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) | B · 2022-06-20 | Share outstanding details with clients. There was a need to check individually, to pull straight now and to export access is not visible. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [E094 Apple China District. Orders recorded](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad) | A · No explicit publication date | The application description contains fast-track micro-reconciliation, multi-level price, shipping status, etc., for one year of membership ¥68. | Non-verification member specific unlocked items or historical purchase prices, and commented on common source pages. |
+| [E101 QuickBill. Common problems](https://www.qdhao.com/zh/faq.html) | A · No explicit publication date | A 4 delivery and billing templates are included, free of charge, in monthly 200 copies, with base billing, multiple printing and inventory. | No free entitlement for each template has been recognized. |
+| [E048 National Directorate of Market Supervision](https://www.samr.gov.cn/xw/sj/art/2026/art_2419444036874a609ccf41e23f9cdd48.html) | A · 2026-03-26 | 2025New self-employed business households in the year1619.4Ten thousand families, over three years old8419.8Ten thousand households. | Flows and stocks are not added and are not screened on credit or manual reconciliation |
+| [E097 Apple China Zone](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590) | B · No explicit publication date | Public statements in support of flexible customer prices, batches, document-sharing and customer debt management. | Non-nullified true data volume, version and price, same page as comments. |
+| [E095 Apple China District Qinth Golding](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad) | A · No explicit publication date | Declared free of charge to use basic software, 1 base editions of ¥898 and 1 customer credits ¥288. | The additional module is not an ordinary billing fee and shares the original page with the comments. |
+| [E096 Apple, China District Housekeeper's mobile version](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) | A · No explicit publication date | Product description consists of Excel matching import, list a user of a single year ¥698, standard annual fee ¥888. | Different versions of the rights and actual offers remain unapproved, on the same page as the comments. |
+| [D164 Apple App Store](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300) | B · 2020-11-28 | The clerk's on a daily basis. Reluctance to disclose cost profits to employees and satisfaction of existing tools. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. Identity, incidence, amount and current version are not reproduced independently. |
+| [E099. Business is in number. A free edition](https://www.aisyys.com/news/product-release/free-edition-first-release) | B · 2026-08-18 (published in the manufacturer body) | The self-statement of the base-version billing, billing, reconciliation, unlimited quantity and length of use supports a single price. | Not installed, long service and complex template compatibility not validated. |
+| [E100 Hurricane. Print delivery manifests](https://www.fastmis.cn/) | B · No explicit publication date | 44 industry configurations are described as options for measuring price and multi-coalition templates. | The coverage and payment terms were not verified and not physically loaded. |
+| [E153 Colour delivery order management system](https://www.yc620.com/yc/soft/1302.html) | A · 2026-05-14 (version update date, not first published) | The description identifies the month-end, customer, delivery management and month-end automated billings, with some display fields being self-defined. | The note did not determine the price and did not approve the original Excel format for each downstream customer. |
+| [E155 Tunnel Flight Delivery Bills Software Assistance Centre](https://www.yatsoft.com/help/doc/doc6/6.20.html) | A · The directory does not show a clear release date | The official directory has the theme of downloading and expanding information query with billing templates, and regular printing itself is supported by tools. | Only a verification catalogue does not confirm custom compatibility, price or actual use. |
+| [E154 Pork Eight Rings. Excel Data Processing and Batch Automation Script Custom](https://www.zbj.com/fw/2394033.html) | B · The page is not exactly published | Split, convert and customize the pages ¥200, ¥800, ¥2,000. The page shows nearly six months of sales 0. | The upswing and display period sales do not prove the true value of the transaction, the applicable slot or the entire market volume. |
+| [E102 Pork Eight Rings Excel Auto-Consolidation Reconciling Service](https://www.zbj.com/fw/2380732.html) | B · No explicit publication date | Vendor matching client forms with internal accounts, missing discrepancies and summary quotations¥499Projected2Day delivery. | The page has been closed for almost six months showing 0, caliber and statistical time points not valid, especially since the price is not considered a due date. |
+| [E103 Ugly Zone Excel VBA customer reconciliation case](https://www.zbj.com/al/728648.html) | C · Case period 2025-09, page release date unknown | The seller shows the amount of the case page by customer's form, collection of individual items, and client's summary ¥500. | The seller reported the case, and could not independently verify the refund, the cost or the length of the work, without taking into account the user sample. |
+| [E067 Law of the People ' s Republic of China on the Protection of Personal Information](https://zjca.miit.gov.cn/zwgk/zcwj/flfg/art/2026/art_478d44cc23f94e2bb4b12642b74c0972.html) | A · 2026-10-30 (reproduced by the Zhejiang Department of Communications, Law 2021-08-20 adopted) | Article 3 deals with the offshore treatment of goods provided to natural persons in the territory; Article 6 requires a minimum range of purposes. | It is not the basis for a direct assertion that all data must be stored in-country, cross-border and commissioning additional verifications |
+| [E068 Ministry of Industry and Communications](https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2023/art_dd783a581c9644a4aee10afa582811db.html) | A · 2023-08-04 | The APP sponsors of Internet information services in the country are required by law to file a notice for distribution, etc. | Local documents, websites and cross-border subject applications |
+| [E134 Pork Quantities Service Manager ' s Rules](https://rule.zbj.com/ruleshow-0?pid=712) | A · 2018-03-14 (Modified on 21 for 2026 year 10, effective 10 for 28) | Article 7 prohibits off-site transactions, including repurchases and inducements, and requires the performance of post-sale obligations. | The latest rules, bonds and corresponding categories are to be checked before acceptance. |
+| [E052 Micro-Credit Payment Business Platform PC website access](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml) | A · No explicit publication date | The PC web site has material requirements such as individual business owners, which typically cost 0.6% to 1% by category. | Not available by default for British subjects, class, settlement and contract price to be determined |
+| [D217. Porks](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html) | C · 2026-06-24 | After reporting, the delivery forms are automatically printed. Multiple terminals, processes, drawings and permissions are required, and only one of the documents is available. | The majority of the fee-based samples purchased the entire management software, with a distance in the format of individual items. See only public commission, non-verification budget execution and employer geography. Interest relationships, age or mission alignment limits, and weak evidence are listed separately. |
+| [E135 Pork Circumference Platform Trading Rules](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716) | A · 2019-01-28 (2024 year 12 revised by 26 day, 2025 year 1 month 2 date) | The version provides for technical fees such as hiring, purchasing services, tendering, etc. 0.6% to 20%, with additional basic software costs of 0.6% in some categories. | Differences from the other page of the lowest value are confirmed by the latest category, order and contract, and a certain defined rate cannot be determined. |
+| [E136 Pork Circumference * Technical Services Fee Rules](https://news.zbj.com/newsdetail-8474.html) | A · No explicit publication date | A short version of the 0% to 20%, with a subsequent refund that may not be refunded for technical services. | No version date, with two pages of different floors, using the upper end for pressure testing, and suspension of quotations until verification. |
+| [E059 UK FCDO Decenter 2026 consular rates](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv) | A · 2026-12-01 (Moon Table Update Day) | The Consular Translation Form corresponds to CNY 9.10, USD 1.36, AUD 2.06, CAD 1.94, EUR 1.25 per £1. | Unified budget scenario only, not spot transaction prices, taxes or actual settlement rates |
 
-### 本簇全部需求原页
+### All demand original page in this cluster
 
-[D018](https://s.v2ex.com/t/1116130)、[D019](https://www.v2ex.com/t/894990)、[D020](https://www.v2ex.com/t/778338)、[D021](https://www.v2ex.com/t/1173539)、[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[D034](https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%8D%95-%E6%89%B9%E5%8F%91%E5%95%86%E7%9A%84%E5%BC%80%E5%8D%95%E8%BF%9B%E9%94%80%E5%AD%98/id1559168082)、[D138](https://www.v2ex.com/t/655740)、[D139](https://apps.apple.com/cn/app/%E5%82%BB%E7%93%9C%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1504040491?platform=ipad)、[D140](https://apps.apple.com/cn/app/%E6%9C%8D%E8%A3%85%E8%BF%9B%E9%94%80%E5%AD%98-%E5%8D%95%E6%9C%BA%E7%89%88%E7%A7%BB%E8%81%94%E8%BF%9B%E9%94%80%E5%AD%98/id540672932)、[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad)、[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300)、[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590)、[D216](https://s.v2ex.com/t/1050468)、[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html)
+[D018](https://s.v2ex.com/t/1116130),[D019](https://www.v2ex.com/t/894990),[D020](https://www.v2ex.com/t/778338),[D021](https://www.v2ex.com/t/1173539),[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad),[D034](https://apps.apple.com/cn/app/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%8D%95-%E6%89%B9%E5%8F%91%E5%95%86%E7%9A%84%E5%BC%80%E5%8D%95%E8%BF%9B%E9%94%80%E5%AD%98/id1559168082),[D138](https://www.v2ex.com/t/655740),[D139](https://apps.apple.com/cn/app/%E5%82%BB%E7%93%9C%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1504040491?platform=ipad),[D140](https://apps.apple.com/cn/app/%E6%9C%8D%E8%A3%85%E8%BF%9B%E9%94%80%E5%AD%98-%E5%8D%95%E6%9C%BA%E7%89%88%E7%A7%BB%E8%81%94%E8%BF%9B%E9%94%80%E5%AD%98/id540672932),[D163](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E7%94%9F%E6%84%8F%E9%80%9A-%E8%BF%9B%E9%94%80%E5%AD%98%E8%AE%A2%E8%B4%A7%E4%B8%8B%E5%8D%95/id1028379813?platform=ipad),[D164](https://apps.apple.com/cn/app/%E7%AE%A1%E5%AE%B6%E5%A9%86%E6%89%8B%E6%9C%BA%E7%89%88-%E8%BF%9B%E9%94%80%E5%AD%98%E8%B4%A2%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id1217374300),[D165](https://apps.apple.com/cn/app/%E8%81%9A%E8%B4%A7%E9%80%9A/id1492867590),[D216](https://s.v2ex.com/t/1050468),[D217](https://www.zbj.com/xq/exAbWAVxR4wvJt74.html)

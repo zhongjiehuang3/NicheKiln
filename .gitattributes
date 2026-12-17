@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.pdf binary
+# Keep the original Chinese research files byte-for-byte for integrity checks.
+outputs/ai-business-lab/zh/** -text

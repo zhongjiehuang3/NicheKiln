@@ -1,11 +1,11 @@
 """Build only the research deliverables and verify them after extraction."""
-import sys, subprocess, tempfile, hashlib, zipfile, re
+import sys, subprocess, tempfile, hashlib, zipfile, re, shutil
 from pathlib import Path
 work=Path(__file__).resolve().parent
 out=work.parent/'outputs'
 root=out/'ai-business-lab'
 def permitted(f):
-    return f.is_file() and not f.is_symlink() and f.name!='MANIFEST.sha256' and not any(s.startswith('.')or s=='__pycache__' for s in f.relative_to(root).parts) and f.suffix in {'.csv','.json','.jsonl','.md','.xlsx','.pdf','.png','.py'}
+    return f.is_file() and not f.is_symlink() and f!=root/'MANIFEST.sha256' and not any(s.startswith('.')or s=='__pycache__' for s in f.relative_to(root).parts) and f.suffix in {'.csv','.json','.jsonl','.md','.xlsx','.pdf','.png','.py','.sha256'}
 files=sorted(t for t in root.rglob('*') if permitted(t))
 assert len(files)>=51
 def digest(t):return hashlib.sha256(t.read_bytes()).hexdigest()
@@ -46,5 +46,7 @@ with zipfile.ZipFile(archive) as pack:
     for args,expected in [(['D225','E146'],2),(['--topic','SKU','--fit','K'],5),(['--strict'],127),(['--market','CN','--pay','P'],4)]:
         rows=run('tools/lookup.py',*args,'--format','jsonl')
         assert len(rows.stdout.splitlines())==expected
+    print(run('zh/tools/validate.py', '--integrity').stdout.strip())
     print("All offline tools run from clean copied package.")
+    shutil.rmtree(copy)
 

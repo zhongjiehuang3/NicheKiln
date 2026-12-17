@@ -1,60 +1,62 @@
-# 访谈、报价与验收手册
+# Interviews, quotations and acceptance manuals
 
-只用于已获授权的自愿沟通。以下均是内部提纲和虚构测试条件。未对外发送或公开，不作为社区帖子、评论、私信或客户证言。Shopify 社区禁止通用模板和 AI 生成发布内容，真人应根据当时的提问和规则自行组织说明，不能粘贴本稿。
+[English](field_guide.md) · [简体中文](../zh/validation/field_guide.md)
 
-## 先听完上次经历，再谈报价
+For mandated voluntary communication only. The following are the internal outlines and fictional test conditions.(c) Not sent out or made public, and not acted as a community post, comment, private letter or client testimony. The community of Shopify prohibits the general template and AI generation of releases, and the actual person should organize himself/herself according to the questions and rules at the time, and cannot paste the draft.
 
-| 访谈顺序 | 中文问法 | 英语问法 |
+## Let's hear the last one before we talk about the offer
+
+| Interview order | Chinese question | English question |
 | --- | --- | --- |
-| 最近一次 | 上次收到新价表、培训规则或对账格式是什么时候？哪一步是你亲手做的？ | When did you last do this, and which step did you handle yourself? |
-| 还原流程 | 不打开真实文件，能用虚构的两三行按顺序说一遍吗？ | Could you walk me through two made-up rows without opening a live file? |
-| 实际成本 | 上次用了多久？哪一步重做过？当时实际付了什么费用？ | How long did it take last time? What had to be redone? What did you actually pay? |
-| 免费反例 | 有没有试过系统自带的导出或免费模板？现在还差哪一步？ | What happened when you tried the built-in export or a free template? |
-| 采购边界 | 谁批准这类支出？必须收到什么才能验收？ | Who approves this kind of expense, and what would you need to check before accepting the work? |
-| 再次使用 | 下一个不同批次什么时候出现？自己是否能用同一规则再完成一次？ | When is the next distinct batch due? Which part would you have to do again? |
+| Last | When was the last time a new schedule, training rules or reconciliation format was received? Which step did you make? | When did you last do this, and which step did you handle yourself? |
+| Revert Process | Can you say it in two or three lines of fiction without opening the real file? | Could you walk me through two made-up rows without opening a live file? |
+| Actual cost | How long was it last time? Which one did it again? What was actually paid at that time? | How long did it take last time? What had to be redone? What did you actually pay? |
+| Free cross-check | Have you tried the system's own export or free template? What's the next step? | What happened when you tried the built-in export or a free template? |
+| Procurement boundaries | Who approves such expenditures? What do you have to receive for acceptance? | Who approves this kind of expense, and what would you need to check before accepting the work? |
+| Use again | When will the next batch appear? Can you do it again with the same rule? | When is the next distinct batch due? Which part would you have to do again? |
 
-先记录没有提示时用户提到的时间、替代和失败。再展示同样的免费选项，允许立即选免费方案。不要用“你是不是经常因为错价损失收入”这类问题暗示答案。对“会考虑”“发我链接”只记兴趣。
+Records the time, substitution and failure mentioned by the user when there is no hint. The same free option is then displayed, allowing immediate free options. Don't use questions like “Do you often lose your income because of wrong prices” to suggest the answer. The only thing that interests us is to consider “linking me”.
 
-## 试价一页纸的内容清单
+## List of contents on one page of the test price
 
-只在买方同意接收且具备交易许可后说明以下信息。首轮保持一个版本。不要再加“仅剩几个名额”、虚构客户、虚构节省额、预选续费或虚假支付按钮。
+The following information is provided only after the buyer has agreed to receive it and obtained a licence for the transaction. The first round is maintained in one version. Do not add “only places”, fictional customers, fictional savings, pre-selection fees or false payment buttons.
 
-| 项目 | 买家拿到 | 主动排除 | 报价 |
+| Project | Buyer gets it | Active exclusion | Quote |
 | --- | --- | --- | --- |
-| 供货调价复核 | 供货行与店铺行的明细对照、待问供应商的问题、下次复用规则。两工作日内，含一次更正 | 不写后台、不抓价、不上传商品、不负责定价。每侧250行内，解释最多15组复杂冲突 | £59 |
-| 培训到期表 | 无宏工作簿、规则页、测试行、异常清单。一部门至多12类课程，含一次调整 | 不托管证照、不作资质结论、不自动群发、不接员工档案 | £119 |
-| 按客对账 | 一种空白客户模板、源列映射、拆表与控制合计核验，500行内一次调整 | 不收客户原始账，不自动外发，不开具税票或核定应收 | ¥399 |
+| Supplier price review | Detailed comparison between the supplier and the store, pending vendor questions, next re-use rules. Two working days, with one correction | It is not written backstage, it is not price-fixing, it is not commodity transferable and it is not responsible for pricing. In each side 250 row, explain the most complex group of 15 conflicts | £59 |
+| Training expiration schedule | No macrobooks, rule pages, test lines, list of anomalies. A sector up to 12 class, with one adjustment | No hosting, no qualification conclusion, no automatic group distribution, no staff files | £119 |
+| Client reconciliation | A blank client template, source map, break-table and control total check, one adjustment in 500 row | No collection of original client accounts, no automatic out-of-pocket issuance, no issuance of tax invoices or approval of receivables | ¥399 |
 
-交付起点为买家确认脱敏结构、规则和范围后。验收须可复算。写清付款日、营业主体、税费、适用的撤回和退改、售后终止时间、交付失败处理及数据删除时间。首轮不承诺节省金额或法律结果。不合格线索不收钱。交易若来自平台，必须按平台正式流程处理。
+The starting point for delivery is when the buyer confirms the dissensitization structure, rules and scope. Receiving and inspection must be recalculated. Writes the date of payment, business entity, taxes and fees, applicable withdrawals and refunds, time of termination after sale, delivery failure processing and data deletion. The first round does not commit to saving money or legal results. Unqualified leads don't charge money. If transactions come from the Platform, they must be processed in accordance with the Platform ' s official processes.
 
-## 只用虚构数据的初步验收
+## Only initial acceptance of fictional data
 
-### 供货调价
+### Supply pricing
 
-假设单币种、单位为件、双方批准用文本编码匹配。以下用于暴露边界，不能据此宣传实际成功率。
+Assume that a single currency, unit or unit is matched by a text code approved by both parties. The following are used to expose borders and cannot be used to promote actual success rates.
 
-| 场景 | 虚构输入 | 验收应看到 |
+| scene | Fiction Input | We should have seen it |
 | --- | --- | --- |
-| 唯一对应 | 同键 A11，旧成本10.00，新成本11.00 | 新旧值、来源行、差额+1.00和变化10%。不得自动写回 |
-| 前导零 | 供方 007，店方 7 | 未确认对应，不自动去零 |
-| 一对多 | B20 的供方价为4.50和5.00 | 两行都标冲突，不取首条或均价 |
-| 缺价 | C30 新价空白，原价8.00 | 缺价，不能变成0 |
-| 包装变化 | D40 原单位为件，新单位为盒 | 待确认，不能把盒价直接对件价 |
+| The only corresponding | Same key A11, old cost 10.00, new cost 11.00 | Old and new values, source lines, differences + 1.00 and changes 10%.Do not write back automatically |
+| Lead zero | Supply 007, store 7 | No matching confirmed, no automatic Zero |
+| A pair of many | The supply price for B 20 is 4.50 and 5.00 | Both lines are conflicting, with no initials or average prices |
+| Shortfalls | C 30 New price blank, original price 8.00 | We can't turn into 0 |
+| Change in packaging | D 40 is original in package and new in box | To be confirmed, the box price cannot be directly against the package price |
 
-另外用空键、无前价、零前价、负价、混币、小数点与千分位、重复文件和缺失变体作拒绝测试。重复行先隔离，不允许把店内售价当采购成本。输入作为纯文本阅读，不运行公式、外部链接或宏。报告只写静态数据，标清没有可直接导入的调价文件。
+Tests are also denied using empty keys, no prefix, zero front price, negative price, mixed currency, decimal points and thousands, duplicate files and missing variants. Repeated lines of segregation do not allow the in-sale price to be treated as a procurement cost. Enter to read as plain text without running formulae, external links or macros. Only static data are written in the report, indicating that there is no directly importable price adjustment file.
 
-**控制式**　对每张源表独立核对，源明细行数等于唯一对应、未匹配、冲突、缺失或口径不一致等互斥状态的行数之和。每个源行号恰好出现一次，不能用跨表连接后的行数近似。交付前全看待核行，再用独立顺序抽查已匹配结果。无法解释一行就暂停整批。
+**Control**　For each source table, the number of line details of the source equals the sum of the only rows corresponding to each other ' s state of mutually exclusiveness, such as non-matching, conflict, loss or calibre inconsistency. Each of the source lines appears at exactly one time and cannot be approximated by the number of lines that are linked across the table. All verification lines are viewed before delivery, and the results are matched by a random check in an independent sequence. Can't explain how the whole batch was suspended in one line.
 
-### 培训表
+### Training forms
 
-约定用虚构标识 T01–T04。明确到期日当天是否仍有效、月底和闰日如何推算，再对照“刚好到期、提前一天、过期一天、空白、永久、免修、无法解析”七类。未认定状态不允许落入有效。加行、插列、修改一个周期、改变模拟基准日后复核总数。客户用自己的软件版本复算。不得使用真实员工、证件、出生日期或名单。
+An agreement to use a fictional T01 –T04.It is clear whether the date of expiry is still valid, how the end of month and the date of maturity are calculated, with a comparison of the seven categories “just due, one day ahead, one day out of date, blank, permanent, no-removable, unable to resolve”.Failure to determine a state of affairs does not allow it to fall into force. Add, insert, revise a cycle and change the total number of reviews at a later date for mock-up benchmarks. Clients use their own software version to recalculate. Real employees, documents, dates of birth or lists may not be used.
 
-### 按客出表
+### Press the guest watch
 
-客户甲、乙共用货号 X。甲两笔出货100与60、退货20，乙一笔40。按示例预先约定退货作负数，则甲140、乙40、总计180。加入一条无客户代号的记录，必须进入单独异常页，不可默认归给上一客户。分别打开各客户独立副本，核隐藏页、备注、公式引用和打印页都不携带另一客户内容。真实资料只由商户本地操作。
+Client A and B shared goods X.One and two100and60Returned goods20Number two40.An example of a negative return is given, i. e. 140, ethyl 40, total 180.A record without a customer code must be entered on a separate anomaly page and cannot be attributed to the previous client by default. Separately open a separate copy of each client, and neither the hidden page, the notes, the formulae references nor the print page carries another customer content. The real data is only locally used by businesses.
 
-## 收尾与证据留存
+## Closure and retention of evidence
 
-保留报价版本、匿名代号、是否验收、耗时、已结算金额和匿名错误类别。无法在不收敏感数据的前提下完成时，停止并记录原因。经许可的虚构演示文件按约定尽快清除，计划在验收后7日内核对删除。收税和法定业务留存另按实际义务执行，不在本研究库写入客户身份。任何错误需要人工复核与适当修复，不能用 AI 自动确认争议。
+Retain the quotation version, anonymous code, acceptance or non-acceptance, time-consuming, settled amount and type of anonymous error. If it is not possible to do so without sensitive data, stop and record the reasons. The licensed fictional presentation document is cleared as soon as agreed and is scheduled to be checked for deletion within 7 days of acceptance. Tax collection and retention of statutory business are also performed in accordance with actual obligations and are not included in the database as clients. Any error requires manual review and proper repair, and no automatic confirmation of the dispute by AI is possible.
 
-[实验日程](top_3_experiments.md) · [记录口径](validation_metrics.md)
+[The experimental schedule](top_3_experiments.md) · [Record caliber](validation_metrics.md)

@@ -1,34 +1,36 @@
-# 访问边界、失败与替代路径
+# Access to borders, failures and alternative paths
 
-截至2026年12月12日。检索由公开网页搜索、正文阅读、页内查找和少量公开统计接口组成。没有借助登录、验证码处理、换身份或绕行限制。检索服务有缓存、地区差异和动态内容缺失，原网页在下一次打开时可能已变化。
+[English](access_limits.md) · [简体中文](../zh/research/access_limits.md)
 
-## 不能取得或不能当成需求的内容
+As of 2026 year 12 month 12.The search consists of public web searches, text reading, page searches and a small number of open statistical interfaces. There are no restrictions on login, authentication code processing, identity change or bypassing. Retrieving services have caches, regional differences and missing dynamic content, and the original web page may have changed by the time it is next opened.
 
-| 渠道 | 实际限制或失败 | 如何处理 |
+## Content not available or not considered as need
+
+| Channels | Actual restriction or failure | How? |
 | --- | --- | --- |
-| 小红书 | 特定 explore 搜索无结果，较宽检索返回入口或缺可读笔记正文 | 不猜收藏、评论或销量。以 V2EX、应用评论和公开委托补充 |
-| 知乎 | 部分命中安全验证或不能核验正文，另一部分是明显推广 | 不进入验证页，不采用摘要或营销稿 |
-| 微博 | 规则限制访问，站内目标搜索无可用结果 | 停止直接访问，用大陆商店和论坛原页 |
-| TikTok、YouTube | TikTok 所见多为商品或商店页，YouTube 有教程命中但目标视频页未能读取 | 不把播放量或教程当用户付费。短视频只列假设 |
-| Reddit | 原站自动抓取受限，只经公开网页检索工具查看能返回原帖的页面 | 不批量抓取。回复先于主帖导致部分日期回退。只有可见短摘对应首帖才采同帖索引日期 |
-| Hacker News、Indie Hackers | 部分 HN 属开发者自荐，另一次打开错误。Indie Hackers 两条目标原页报错 | HN 明确自用的弱信号降为 C。未读原文不收 |
-| GitHub、Shopify 社区 | 问题可能关闭，搜索还会命中作者广告、搬运帖和自动摘要 | 主帖与原始评论回查，问题号或主题号去重，卖方报价转 E 资料 |
-| Apple App Store、Google Play | 多地区和滚动评论，有些页不可匹配、日期省略年或跳转 | 记录地区与评论位置，不能据商店分区确认住址。同款评论不算独立产品 |
-| G2、Capterra | 阅读可见评价和利益披露，部分有礼卡或邀评 | 受激励评价降 C。目录描述不作独立用户评价 |
-| Product Hunt、Chrome Web Store | 目录、产品介绍和一个无法匹配的打开结果 | 只支持供给存在和标价，见 E003、E004、E030 |
-| Google Trends | 可打开介绍或入口，未获得同口径、可复验的跨地区关键词时序 | 不报精确搜索量、市场增速或排名成本，搜索词只作实验设计 |
-| 52pojie、ExcelHome、UK Workshop | 定向中文搜索没有返回可用结果。多个 UK Workshop 目标页读取失败 | 放弃这些样本，未用搜索片段填数 |
-| 英国租房、相册和短租社区 | 部分 Property Tribes 需登录或不显示。Apple 旧论坛和 Airbnb 部分链接跳主页或分类。MoneySavingExpert 的直接校时遇规则限制或403 | 排除无正文页。保留公开阅读器已有原文的问答和日期缺口，不尝试绕开状态码 |
-| Upwork、Freelancer、猪八戒 | Upwork 六条打开错误。Freelancer 有作品集、不同域名的同一任务和注册页，挂价不代表成交。猪八戒两页只显示移动端壳 | 剔除目录、作品集与重复，采公开雇主描述。卖方案例仅作低等级资料 |
-| 大陆产品站 | 上兔、智慧记原页读取失败，无法从搜索词确证其功能或定价 | 采用记订单、秦丝、公开购项和可读的其他厂商页，避免直接使用失败页面 |
-| 机构数据 | CNNIC 原 PDF 读取受限，部分 HMRC 月度汇率、Crafts Council 入口和 Eurostat PDF 未能获得可核原页 | 数字支付优先用人行原始报告，E053 仅为二手。另从 FCDO 月表、工艺协会公开 PDF 和 Eurostat HTML 核实，均为不同可公开访问的材料 |
-| 新加坡 | PDPC 与 IMDA 文件只返回需要验证的界面，新加坡法规站两个页面读取失败 | 不继续尝试验证页。采用 MAS、银行业协会及美国国际贸易署、专业指南的可见信息，未作当地经营合规保证 |
-| 本地读取与生成 | Python 默认 TLS 信任链错误。部分页内查找失败。报告生成首次校验预期字段数和小数金额被误认引用，曾中止 | 未关闭证书验证，改用系统 curl 及公开阅读器。修正生成器仅解析括号内来源键，重建全部十份。验算与链接检查单列 |
+| Little Red | Specific explore search failed, wider search returned entry or absence of readable text | Do not guess the collection, comment or sales volume. Complemented with V 2 EX, applied comments and public commissioning |
+| I know | Part of the security check or non-validation of the text, and part of the obvious promotion | No access to the validation page, no summary or marketing drafts |
+| Weibo | Rules limit access. Target search in station is not available | Stop direct access and use the original pages of Continental Shops and Forums |
+| TikTok, YouTube | TikTok most of the products or shop pages that you have a hit on YouTube but the target video page is not read | No charge is made for playloads or tutorials. Short Videos Only |
+| Reddit | Original station is automatically restricted to accessing pages that can return to their original postings only through the Open Web Search Tool | No batch grab. The response preceded the main post and led to a partial withdrawal of dates. Only a short summary of the entry is available for the reference index date |
+| Hacker News, Indie Hackers | Part HN is self-produced by the developer, another opening error. Indie Hackers, both target originals are wrong | HN clearly reduces the self-used weak signal to C.Unread Original Text Not received |
+| GitHub, Shopify Community | The problem could be closed, the search could result in the author's advertisement, removal post and automatic summary | The main post is rechecked with the original comment, the question number or the subject number is weighed, the seller's offer is forwarded to E |
+| Apple App Store, Google Play | Multi-area and rolling reviews, some pages not match, dates omitted or jump | The location of the area and the comments are recorded and the address cannot be confirmed by the shop division. The same comment is not a stand-alone product |
+| G2, Capterra | Read visible evaluations and disclosure of interests, partially with courtesy cards or invitees | Incentived to downgrade C.Catalogue description is not independent user evaluation |
+| Product Hunt, Chrome Web Store | Directory, Product Introduction and Unmatched Open Results | Only supply presence and pricing is supported. See E003, E004, E030 |
+| Google Trends | An introduction or entry point with no same calibre, reversible time series for cross-regional keywords | No precise search volume, market acceleration or ranking cost, search words only for experimental design |
+| 52pojie, ExcelHome,UK Workshop | Directed Chinese search does not return the available result. Could not close temporary folder: %s | Drop the samples, no search clips filled out |
+| British rental housing, albums and short-term rental communities | Partial Tribes needs to log in or not be shown. Apple Forum and Airbnb Part Links Jumping Home Page or Classification. MoneySavingExpert is subject to rule limits or 403 | Excludes no text page. Keep open readers with questions and answers and date gaps in the original language, without trying to circumvent the status code |
+| Upwork, Freelancer, Porks | Upwork Six Opened Errors. Freelancer has a collection of works, the same assignment with different domain names and a registration page at a price that does not represent a deal. Porks are only shown on two pages of eight knots to move the shell | Remove directories, collections and repetitions and make employer descriptions public. The seller's case is classified as low |
+| Continental Products Station | Reading failed on the Hare, Wisdom Note page. It is not possible to verify function or pricing from search words | Use order bookings, Qinth, public purchases and other readable vendor pages to avoid direct use of failed pages |
+| Institutional data | CNNIC Original PDF read-only, part of the monthly exchange rate for HMRC, Crafts Council entrance and Eurostat PDF could not get access the verification original page | The original report of the first line of digital payment, E053, is only secondhand. Also verified from the FCDO monthly schedule, the open PDF and Eurostat HTML of trade unions are different publicly accessible materials |
+| Singapore | PDPC and IMDA files returned only to the interface that requires authentication, and two Singapore Law Station pages failed to read | Do not continue to try to authenticate the page. Use of visible information from MAS, banking associations and the United States International Trade Agency, professional guidance without local business compliance assurance |
+| Local Read and Generate | Python default TLS trust chain error. Could not close temporary folder: %s. Report that the number of expected fields and decimal amounts generated for the first verification was misquoted and aborted | Could not close temporary folder: %s. Fixes the generator only resolves the source keys in brackets and rebuilds all ten copies. Check column for calibration and link |
 
-[打开失败明细](open_failures.csv)记录34次未匹配到可用正文的尝试，包含同页重试。其中3次是 E147 与 E148 的无分类参数链接回查。重新检索后，从另两条公开的 Shopify 分类链接再次读到了匹配、价格、上架日期与未见评价的说明。台账保留这两页的公开类目和位置参数，去掉搜索标识。其余失败中部分只是返回解析不匹配，不能断言站点拒绝访问。未保存站点回传的联系方式、账号、验证码内容或错误噪声。[检索台账](search_log.csv)记录检索式和返回量，不包括所有直接打开及补查。检索结果本身不属于可采信的正文。
+[Open Failed Line](open_failures.csv) Records that 34 does not match the available body with an attempt to retry the same page. Where 3 is returned with a link to E147 with no classification parameter for E148.After re-searching, the other two public Shopify classification links were read again to match, price, date of shelf and unevaluated statements. The billboards retain the public headings and position parameters of both pages and remove the search markings. The remainder of the failures were simply a return to resolve mismatches and no assertion that the site refused access. No contact, account number, authentication code content or error noise is saved.[Retrieving desk accounts](search_log.csv) Records retrieval and return volumes, excluding all direct openings and backup. The search results are not per se an acceptable body.
 
-## 何时重查
+## When do we recheck?
 
-- 首次拟真实报价前，重开费用、规则和核心替代品原页，记录页面日期、币种、地域、席位、税和到账条件。遇到红线或无法验证资质即不收款。
-- 旧帖只用于发现任务。若实时演示显示已有解决方案能低成本完成，在需求表另建复核记录，保留历史原文，降低差异化和付费分。
-- 若平台后续可合法打开，先找明确任务、现有成本与最近使用时点，核完再新增记录。没有额外授权时不注册账号、不探查隐藏数据、不下载客户文件。
+- Re-open the original pages of the original cost, rules and core alternatives to record page dates, currencies, geography, seats, taxes and terms of entry before making the first true offer. No payments are made when there is a red line or if it is not possible to verify the qualifications.
+- The old post was used only for the discovery mission. If real-time demonstrations show that existing solutions can be achieved at low cost, separate review records are established in the demand table, historical originals are maintained and differences and fee points are reduced.
+- If the platform can be legally opened for subsequent use, clear tasks, current costs and recent usages are identified and additional records are verified. Do not register account numbers without additional authorization, do not detect hidden data and do not download client files.

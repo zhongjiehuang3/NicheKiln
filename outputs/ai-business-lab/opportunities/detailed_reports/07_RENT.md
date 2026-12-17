@@ -1,156 +1,158 @@
-# 07　退租逐室核对（暂名）
+# 07  Room inventory at checkout
 
-研究日 2026-12-12 · RENT · 仅先考察英格兰 · [总排名](../rankings.md) · [台账](../../research/evidence_index.md)
+[English](07_RENT.md) · [简体中文](../../zh/opportunities/detailed_reports/07_RENT.md)
 
-## 执行摘要
+Research day 2026-12-12 · RENT · We'll just go to England · [Ranking](../rankings.md) · [Evidence](../../research/evidence_index.md)
 
-**68/100，需要补充证据。综合证据中。** 暂缓。付费购买第三方现场服务的原因，未必能转移到一张自助表。除非找到不接受云端且已有旧清单的房东，否则试价没有优势。
+## Executive summary
 
-情景试价 **£35**，基准首单扣除获客后贡献 **−£1.44**。这是假设测算，尚无本项目付款。已付费常买独立第三方到场服务，无法用自助文件替代。
+**68/100, additional evidence required. Consolidated evidence.** Pause. The reason for paying for third-party on-site services may not necessarily be transferred to a self-help table. The test price is not advantageous unless the landlord who does not accept clouds and has an old list.
 
-## A　谁在何时需要它
+Scenario test price **£35**, the baseline is the first one less the client 's contribution **−£1.44**.This is a hypothetical calculation, for which no payment has been made. Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation.
 
-面向自管少数物业、已有入住清单的房东。将旧清单转为可逐室带走核对的空表。
+## A Customer and trigger
 
-英格兰自管房东在退租前拿出几年前的入住清单，希望面对卧室门、台面和表计时能马上核对旧项目。将客户自己摘出的房间和物件编号整理成顺序一致的空白对照页。它只辅助记录，不裁定正常损耗、押金责任或争议证据效力。
+For landlords who own a few properties and have a residence list. The old list was converted to an empty room-by-room checklist.
 
-## B　需求、频次与买家证据
+The landlord of England's own administration had drawn up a list of residences for several years before the lease was withdrawn, and it was hoped that the old items would be checked immediately in front of the bedroom door, the table and the schedule. The rooms and objects removed by the client themselves are numbered into a consistent blank control page. It only supplements records and does not rule on normal wear or tear, liability for deposits or evidentiary validity of the dispute.
 
-本组有 11 个不同需求原页，10条B级，1条C级。8条B级有2024年起的明确日期，9条进入严格子样本，两者有重叠。相关自述付过费2条、明确愿付或预算0条、公开外包任务1条。不同交付范围不能合并算转化。
+## B Demand, frequency and buyer evidence
 
-一名房东称此前支付较高清点费，想自己做。另一名房东付费后要求退租时对照期初记录，供应方随后以无档期为由取消。不能从先后顺序判断取消原因，也不知是否退款。另有人嫌成品图片过小。[D143](https://community.openrent.co.uk/t/inventory-check-in/90323)、[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051)、[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896)
+This group consists of 11 original pages, 10 level B, 1 level C.8 level B has a definite date from 2024, and 9 enters a strict sub-sampling, which overlaps. Related self-disbursement 2, express offer or budget 0, open outsourcing 1.Different delivery ranges cannot be combined to calculate conversion.
 
-有一周排期和£185报价的抱怨，说明及时性有潜在价值，但未证明会选择不会到场的工具。长期可能每次换租复用，单套房业主的月度频次很低。[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400)、[D146](https://community.openrent.co.uk/t/expensive-inventory-prices/89571)
+One landlord said that he had previously paid a higher count fee and wanted to do it himself. Another landlord, after paying for the lease, requested an initial record against the period and the supplier subsequently cancelled it on the grounds that it had no slot. The reasons for the cancellation cannot be judged in a sequential manner, and it is not known whether or not the refund will be made. Others are afraid that the picture is too small.[D143](https://community.openrent.co.uk/t/inventory-check-in/90323),[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051),[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896)
 
-### 可核的市场边界
+A one-week scheduling and £185 bid complaint indicated potential value for timeliness, but did not prove the choice of a tool that would not be available. There is a long-term possibility of re-letting each time, with very low monthly frequency for individual flat owners.[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400),[D146](https://community.openrent.co.uk/t/expensive-inventory-prices/89571)
 
-英格兰2026年私人房东调查所代表的是自行以本名登记押金的501,095名房东、约130万租约。43%只有一套房，约占其中租约的21%。这是调查覆盖总体，非实际答卷数，亦非年度换租次数。[E016](https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report) 目标交集还要满足近期退租、可取得旧表、自行核对。未延伸至苏格兰等不同制度。
+### Market evidence and limits
 
-## C　对手已经做到了什么
+The 2026 Private Landlord Survey for England represents the 501,095 landlord who registers a deposit in his own name, approximately 130, for ten thousand leases.43% has only one set of rooms, about which 21% is the lease. This is the total survey coverage, the number of non-actual responses and the number of annual lease changes.[E016](https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report) The cross-purposes also meet the immediate refund, the availability of old forms and self-checking. Different regimes, such as Scotland, are not extended.
 
-| 竞品或替代 | 功能与收费 | 评价、限制和切入口 |
+## C Existing alternatives
+
+| Competition or substitution | Functions and fees | Evaluation, restrictions and access |
 | --- | --- | --- |
-| OpenRent 现场服务 | 清点含税£95起，清点加入住£145起，退租£85起 | 专业人员可到场、核对和记录。也有排期或取消自述。不能用£85减产品价宣称等效节省 [E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services)、[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051)、[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400) |
-| DIY Inventory 与 FreshRent | 前者按报告下载£29.99。后者免费2套，含检查和退租 PDF，保存7天，Starter £4.99/月10套 | 现成自助产品已经便宜。退租前重排旧清单必须比重新录入更省时 [E012](https://www.diyinventory.co.uk/pricing)、[E014](https://freshrent.co.uk/pricing) |
-| Inventory Hive 与自行整理 | 前者50套方案£30/月或£300/年另加 VAT。旧表和相机无需另购清点软件 | 多房组合更适合专业系统。机构建议重视带日期照片、租客意见等，空白表不能替代现场信息 [E013](https://www.inventoryhive.co.uk/pricing)、[E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process) |
+| OpenRent Field Service | Take up tax inclusive £95, add £145 to the count and refund £85 | Professionals can be present, checked and recorded. There are also scheduling or cancellations. No £85 to claim equivalent savings [E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services),[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051),[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400) |
+| DIY Inventory and Freshrent | The former downloads £29.99 by report. The latter is a free 2 set, containing checking and refunding PDF, saving 7 days, Starter £4.99/month 10 set | The ready-made self-help products are already cheap. Reordering old lists before re-entry must be more time-consuming than re-entry [E012](https://www.diyinventory.co.uk/pricing),[E014](https://freshrent.co.uk/pricing) |
+| Inventory Live and self-organizing | The former 50 package £30/month or £300/year added VAT.No additional inventory software for old watches and cameras | The multi-room mix is better suited to the professional system. The agency recommended that attention be given to date photographs, tenants' opinions, etc., and that blank tables are not a substitute for on-site information [E013](https://www.inventoryhive.co.uk/pricing),[E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process) |
 
-只有上述明确引用的原帖属于用户评价。其余功能与价格取自标价页、服务陈述或报道，未购买、未实测。单独的美元符号沿用来源标注，不自动认定币种。区域价会变化。
+Only the above-mentioned explicitly quoted entry is for user evaluation. The remaining functions and prices were derived from price sheets, service statements or reports, and were not purchased and not measured. A separate dollar symbol is marked from the source and is not automatically recognized as a currency. Regional prices change.
 
-## D　如何收费
+## D Pricing
 
-£35 限5个房间、60个脱敏文字项、一次更正。比£29.99的完整自助报告还贵，唯一可辩护的溢价是代重排客户自己的旧资料。收费前必须让客户看清这个替代。[E012](https://www.diyinventory.co.uk/pricing)
+£35 limit 5 rooms, 60 dissensitive text items, one correction. It is more expensive than a full self-help report for £29.99, and the only defenceable premium is to reorder the client ' s own old information. The client must see this alternative before charging for it.[E012](https://www.diyinventory.co.uk/pricing)
 
-| 方式 | 适用判断 |
+| Modalities | Application of judgement |
 | --- | --- |
-| 一次性 | 一份旧清单重排一次收。 |
-| 月度订阅 | 单套房不适合按月。 |
-| 年度订阅 | 只有多套物业确有周期检查才考虑年包。 |
-| 免费增值 | 一间房的虚构示例可免费。 |
-| 按用量 | 按一次入住或退租项目，不能按争议结果收费。 |
-| 企业授权 | 物业管理公司要求多人及留档，暂不覆盖。 |
+| One-time | An old list has been reordered. |
+| Monthly Subscriptions | Single suites are not suitable for monthly periods. |
+| Annual Subscriptions | Yearly packages are considered only when multiple sets of property have a periodic check-up. |
+| Free value added | An example of the fiction of a room is free of charge. |
+| By Usage | A single-entry or lease item cannot be charged as a result of the dispute. |
+| Business authorization | Property management companies require a large number of people and leave them behind. |
 
-## E　单位经济与压力测试
+## E Unit economics and stress tests
 
-**同一试价 £35，每笔以英镑计。以下全部是待测假设。** 以可获批的英国直收主体为假设，基准用英国标准卡费用。保守档5%为压力参数，不能当作公开费率。[E050](https://stripe.com/gb/pricing)直收假设平台抽成为0、运行时 API 为0。接单平台另算，不能据此承诺到账。
+This is a price test at GBP 35. The estimates below use GBP throughout. No order has been placed.
 
-| 情景 | 付费 / 有效报价 | 获客总分钟＋现金 | 交付＋支持分钟/人 | 预留退款 | 支付率＋每笔固定 | 每单基础设施 | 年内额外订单/人 |
+| Scenario | Buyers / quotes | Acquisition minutes + cash | Delivery + support minutes | Refund reserve | Payment rate + fixed fee | API + variable infrastructure | Extra orders per buyer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | 1/20 | 250＋£15.00 | 65＋30 | 10% | 5%＋£0.20 | £0.50 | 0 |
-| 基准 | 3/20 | 165＋£6.00 | 25＋15 | 5% | 1.5%＋£0.20 | £0.30 | 0.05 |
-| 乐观 | 5/20 | 95＋£0.00 | 15＋5 | 2% | 1.5%＋£0.20 | £0.15 | 0.15 |
+| Downside | 1/20 | 250 + £15.00 | 65 + 30 | 10% | 5% + £0.20 | £0.50 | 0 |
+| Base | 3/20 | 165 + £6.00 | 25 + 15 | 5% | 1.5% + £0.20 | £0.30 | 0.05 |
+| Upside | 5/20 | 95 + £0.00 | 15 + 5 | 2% | 1.5% + £0.20 | £0.15 | 0.15 |
 
-| 情景 | 每单支付费 | 客服人工 | 完整 CAC | 毛利 / 毛利率 | 12月毛利 LTV | 首单贡献 |
+| Scenario | Payment fee | Support labour | Full CAC | Gross profit / margin | 12-month gross profit LTV | First-order contribution |
 | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | £1.95 | £10.00 | £98.33 | −£2.62 / -8.3% | −£2.62 | −£100.95 |
-| 基准 | £0.73 | £5.00 | £20.33 | £18.89 / 56.8% | £19.84 | −£1.44 |
-| 乐观 | £0.73 | £1.67 | £6.33 | £26.76 / 78.0% | £30.77 | £20.43 |
+| Downside | £1.95 | £10.00 | £98.33 | −£2.62 / -8.3% | −£2.62 | −£100.95 |
+| Base | £0.73 | £5.00 | £20.33 | £18.89 / 56.8% | £19.84 | −£1.44 |
+| Upside | £0.73 | £1.67 | £6.33 | £26.76 / 78.0% | £30.77 | £20.43 |
 
-每月服务器或文件托管预算 £6.00，固定维护 2 小时折 £40.00。开发按 20 小时及新增现金 £0.00 计，共 £400.00，按6个月回收。经营固定成本加开发分摊后每月 £112.67。
+Base monthly hosting is £6.00. Maintenance labour costs £40.00 per month. The model amortises £400.00 of development costs over six months. Total monthly fixed costs including this allocation are £112.67.
 
-| 情景 | 现金 / 经营 / 含开发回收（月付费人数） | 月产能上限 | 全成本打平 | 多30分支持后首单 | CAC翻倍后首单 |
+| Scenario | Break-even buyers per month (cash / operating / full) | Monthly capacity | Full break-even | Extra 30 min of support | Double CAC |
 | --- | --- | --- | --- | --- | --- |
-| 保守 | 1 / 无解 / 无解 | 17 | 不可达 | −£110.95 | −£199.28 |
-| 基准 | 1 / 无解 / 无解 | 61 | 不可达 | −£11.44 | −£21.78 |
-| 乐观 | 1 / 3 / 6 | 150 | 可达 | £10.43 | £14.09 |
+| Downside | 1 / No solution / No solution | 17 | Infeasible | −£110.95 | −£199.28 |
+| Base | 1 / No solution / No solution | 61 | Infeasible | −£11.44 | −£21.78 |
+| Upside | 1 / 3 / 6 | 150 | Feasible | £10.43 | £14.09 |
 
-以£20/小时计自身工时，首单贡献扣获客，毛利 LTV 不扣获客。无复购时 LTV 就是首单毛利。基准价格下调20%后首单 −£7.99，工时改按£30后为 −£17.28。产能是每月100小时下的理想上限。无解表示每增加一名新客也不能补固定费。详见[输入](../../strategy/scenario_inputs.csv)、[30个结果](../../strategy/financial_scenarios.csv)及[公式](../../strategy/business_model.md)。
+The model values labour at £20 per hour. First-order contribution includes acquisition. Gross profit LTV excludes acquisition and equals first-order gross profit when no one buys again. A 20% price cut gives a first-order contribution of −£7.99. Changing labour to £30 per hour gives −£17.28. See [scenario inputs](../../strategy/scenario_inputs.csv) and [calculations](../../strategy/financial_scenarios.csv).
 
-## F　最小交付与技术可行性
+## F Minimum deliverable and technical feasibility
 
-旧项目编号、房间、描述、待查与未能进入状态、照片索引空位、双方备注栏。无变化不自动勾选，能核对每个旧项目一次。允许在用户本机打印，手填，报告无签署或独立证明标志。
+Old project number, room, description, pending and non-accessible status, photo index empty, bipartite comment box. No change does not automatically tick and can be reconciled once for each old item. Printing, hand-filling and reporting without signature or independent certification are allowed on the user's own machine.
 
-低至中等。无宏表格或本地 HTML 打印模板，按房间分页，校验重复编号。禁止收租客资料、地址、钥匙细节、签名和原照片。无云档案和应用商店审核。若要自动读取旧扫描文件须重评最少收集范围。[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/)
+Low to medium. No macro table or local HTML print template, page break by room, and double-numbered. Renter information, address, key details, signatures and original photographs are prohibited. No cloud files and application store audits. Automatically read old scanned documents requires a re-evaluation of the minimum collection range.[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/)
 
-若补证通过，首个可重复交付版本按 **20小时** 估，按每天6个有效小时向上取整约4个工作日。现金和时间见上表。只含受限版本和必要测试，不含资质审批、客户等待或商店发行。首笔人工试验不需要先投入这笔开发。
+The first delivery version is duplicated by **20 hours** Estimated to be an entire 4 working day at 6 hours per day. Cash and time are shown in the table above. Only restricted versions and necessary tests are included, excluding qualification approval, customer waiting or shop distribution. The first manual test does not require this development.
 
-**AI 分工**　45–60% 的开发与文档工时可尝试交给 AI 起草，再由人复核。属于任务拆分假设，未测节省率，不从成本里扣除。可用于生成匿名样例的分组草稿、页码与遗漏测试。只使用虚构材料。
+**AI Division of labour**　45–60% development and document time can be tried for AI drafting and then reviewed. Under the mission split assumption, no savings are measured and not deducted from the cost. Draft grouping, page numbers and missing tests that can be used to generate anonymous samples. Only fictional materials are used.
 
-**人的职责**　房东逐一核对原件并现场记录，经营者核每个编号和分页。租赁争议由有资质人士处理。
+**Human responsibilities**　The landlord checks the originals on a case-by-case basis and records them on site, and the operator approves each number and page. Tenancy disputes are handled by qualified persons.
 
-## G　从一位买家到一百位使用者
+## G From one buyer to 100 users
 
-以下均为待授权的配额假设，未联系任何机构或用户。不把名录、粉丝和曝光计作客户。激活指不同目标业务或个人独立用一份有代表性的样本完成关键任务，另记付款。100人的配额为新的规模检验设计，不与前10人相加。
+The following are the quota assumptions to be authorized, and no agency or user has been contacted. The directories, fans and exposures are not counted as clients. Activation means that different target operations or individuals perform critical tasks independently of a representative sample and record payments separately. The 100 quota is designed for the new scale test and does not add to the former 10.
 
-### 获得第一个付费客户
+### Acquiring the first paying customer
 
-只在获准的房东培训活动中展示一间房的虚构对照页。先问是否一定要独立现场人员。如不需要、旧记录手录费时且认可只交空表，才按单报价。
+Only a false control page for one room is displayed in approved landlord training activities. The question arises whether it is necessary to have an independent field presence. A single quotation is offered only when no old recording fees are required, and only empty forms are accepted.
 
-### 首批10个使用者
+### First 10 users
 
-预计从2个同意转发的房东互助组织各找3名自管者，再经2家愿意转介的搬家整理服务点各找2名。禁止借 OpenRent 论坛群发，联系前先查同意和平台条件。[E075](https://community.openrent.co.uk/guidelines)、[E069](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
+It is expected that each 3 homekeeper will be approached from the 2 Landlords ' Mutual Assistance Organisations, and the other 2 names will be found through the 2 family's offer to refer to the relocation services. It is prohibited to borrow OpenRent for a group of meetings, check consent and platform conditions before contacting.[E075](https://community.openrent.co.uk/guidelines),[E069](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
 
-### 100人的渠道试算
+### Channel model for 100 users
 
-若确认复用，8场退租前准备讲解各验证5名，6个物业服务合作方各验证10名。只记真实用过一次空表的不同业主，同一房东多套不重复。
+If re-use is confirmed, 8 is prepared to speak about each 5 and each 6 property service partner validates each 10.The same landlords do not repeat the list of different owners who have actually used an empty watch once.
 
-### 搜索、短视频和分享
+### Search, short video and referrals
 
-搜索词 check out against existing inventory England。短片演示相同编号复查，不涉及租客或纠纷。可传递匿名清单，实际现场资料不用于传播。对合作渠道依赖强，不宜依赖搜索广告。
+Check out against opening words. The short film shows the same numbering for review, and does not involve tenants or disputes. An anonymous list can be transmitted, and actual on-site information is not used for dissemination. Reliance on cooperative channels is not appropriate to rely on search advertising.
 
-## H　最有力的否决理由
+## H The strongest reason to veto
 
-- 专业第三方身份可能就是购买价值，模板无法给出。买家要求押金一定能扣或接受性保证就拒接。[E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process)
-- 免费工具足够、换租低频和临时赶工会抬高服务成本。即使不发生退款，主情景也难覆盖劳动时间。
-- 房屋信息可识别人和位置，错误合并记录会影响争议。只收编号和抽象物件，不以本产品解释法律。[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/)
+- Professional third-party status may be the value of the purchase, and the template cannot be given. The buyer refused to accept the deposit if it was necessary to withhold or accept a sexual guarantee.[E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process)
+- Free tools are sufficient, rents are replaced with low frequency and temporary catch-up unions raise the cost of services. Even without a refund, it is difficult to cover working hours in the main scenario.
+- House information can identify people and locations, and erroneous combinations of records can affect disputes. Only numbered and abstract objects are accepted, and the law is not interpreted in this product.[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/)
 
-**继续或停止**　基准首单贡献为负。仅在已有渠道能把完整 CAC 持续降到£12以下，且3份明确自助的试单都无需敏感资料和到场时复议，否则不启动。
+**Continue or stop**　The baseline has a negative first contribution. Only if there are channels available to keep the CAC complete below £12, and none of the 3 explicitly self-help tests require sensitive information and on-site review, otherwise they will not be activated.
 
-## 评分复核
+## Rating review
 
-| 维度 | 分数 | 判断及依据 |
+| Dimensions | Fractions | Decision and basis |
 | --- | --- | --- |
-| 真实市场需求 | 20/25 | 英格兰房东流程相邻的多条清点、排期与退租对照需求，单房低频 [D143](https://community.openrent.co.uk/t/inventory-check-in/90323)、[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051)、[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400)、[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) |
-| 用户付费意愿 | 16/25 | 两人报告付过清点服务费，费用含专业人员独立性，不能当自助工具购买 [D143](https://community.openrent.co.uk/t/inventory-check-in/90323)、[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051)、[E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) |
-| 获客与传播 | 12/20 | 退租节点可搜，但房东分散且论坛禁垃圾信息，合作有利益冲突 [E075](https://community.openrent.co.uk/guidelines)、[D147](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044) |
-| 竞争差异化 | 9/15 | 免费检查应用和专业退租对照均有。旧清单转空白复查表的时间价值待证 [E014](https://freshrent.co.uk/pricing)、[E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) |
-| 开发可行性 | 8/10 | 按房间复制文字即可，旧扫描件和实拍照片一律不接 [D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) |
-| 运营维护 | 3/5 | 低频、敏感居住信息与争议期售后压低得分，不承诺法律效果 [E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process)、[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/) |
+| Real market demand | 20/25 | Multi-counting, scheduling and re-tenancy requirements of the next-door landlord process in England, low-frequency single-room [D143](https://community.openrent.co.uk/t/inventory-check-in/90323),[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051),[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400),[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) |
+| User willingness to pay | 16/25 | Both reported having paid for the services, which included professional independence and could not be purchased as a self-help tool [D143](https://community.openrent.co.uk/t/inventory-check-in/90323),[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051),[E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) |
+| Guests and dissemination | 12/20 | Refundable nodes are searchable, but landlords are scattered and forums prohibit garbage information and cooperation has a conflict of interest [E075](https://community.openrent.co.uk/guidelines),[D147](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044) |
+| Competition differentiation | 9/15 | There is a free check-up of applications and professional refunds. Time value of old inventory transferred to blank review forms pending [E014](https://freshrent.co.uk/pricing),[E015](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) |
+| Development feasibility | 8/10 | Just copy the text by room, and no old scans or actual photographs [D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) |
+| Operational maintenance | 3/5 | Low frequency, sensitive residential information and low score after sale during the disputed period, with no promise of legal effect [E017](https://www.depositprotection.com/agents-landlords/repayments/checkout-process),[E060](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/) |
 
-[统一口径与压力测试](../scoring_model.md) · [完整参数](../../strategy/scenario_inputs.csv)
+[Uniform caliber and pressure tests](../scoring_model.md) · [Full Parameters](../../strategy/scenario_inputs.csv)
 
-## 证据附录
+## Appendix to the evidence
 
-网页检索日均为 2026-12-12。D 为需求原页，E 为背景与约束。无日期页面保留缺口，未倒推发布日期。正文编号直链原页。表中日期可能是评论、更新、观察期或相对显示。原文短摘与定位见[完整台账](../../research/sources.jsonl)。
+The page search day is 2026-12-12.D for original page, E for background and constraints. No date page maintains the gap, and the release date is not pushed backwards. The text is numbered straight through the original page. The dates in the table may be comments, updates, observation periods or relative indications. I'll see you in the originals [Full desk account](../../research/sources.jsonl).
 
-| 原始链接 | 级别与日期 | 可支持的判断 | 边界 |
+| Original Link | Level and date | Supportable judgement | Boundary |
 | --- | --- | --- | --- |
-| [D143 OpenRent](https://community.openrent.co.uk/t/inventory-check-in/90323) | B · 2026-06-26 | 入住物品与房况记录。中介清点成本高，准备自己做。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [D144 OpenRent](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051) | B · 2025-07-15 | 退租对照入住。自述付费后要求对照，供应商取消。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [D149 OpenRent](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) | B · 2023-03-27 | 整理检查图片。认为成品图片太小，担心看不清。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [D145 OpenRent](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400) | B · 2025-04-24 | 次日交接。可预约时间要等一周。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [D146 OpenRent](https://community.openrent.co.uk/t/expensive-inventory-prices/89571) | B · 2026-05-08 | 空房入住检查。自述报价£185偏高，另寻服务。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [E016 英国住房部 · English Private Landlord Survey 2026](https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report) | A · 2026-12-03 | 英格兰调查代表以自身名义登记押金的501,095名房东、约130万租约。43%房东有一套，涉及21%租约。 | 抽样框不涵盖所有房东，非年度成交量或可触达买家数 |
-| [E015 OpenRent · Inventory Services](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) | A · 未见明确发布日期 | 人工服务含税起价为单清点£95、清点加入住£145、退租£85。退租含与期初资料对照。 | 独立人员上门费用，不能当软件支付意愿，房间数与家具加价 |
-| [E012 DIY Inventory · Pricing](https://www.diyinventory.co.uk/pricing) | A · 未见明确发布日期 | 自助按报告下载£29.99，含逐室提示、照片、表计、钥匙和声明。 | 站方报价，未验证付款或报告接受度 |
-| [E014 FreshRent · Pricing](https://freshrent.co.uk/pricing) | A · 未见明确发布日期 | 免费2套，含库存、巡检、退租 PDF，保存7天。Starter 10套£4.99/月，保存14天。 | 未核能否导入旧版 PDF 配对，也未验证服务表现 |
-| [E013 Inventory Hive · Pricing](https://www.inventoryhive.co.uk/pricing) | A · 未见明确发布日期 | 展示50套物业不限报告，月£30或年£300，另加 VAT，含模板与云存储。 | 订阅面向较大组合，另有附加模块 |
-| [E017 Deposit Protection Service · Check-out](https://www.depositprotection.com/agents-landlords/repayments/checkout-process) | A · 未见明确发布日期 | 建议记录租客意见，带日期照片、租客签名、第三方制作通常有帮助。 | 计划机构建议，不能承诺证据有效或作出扣款判断 |
-| [E060 英国 ICO · Data minimisation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/) | A · 未见明确发布日期 | 个人信息限于目的所需，定期检查不需要的信息。 | 页面提示随法规调整复核中，进入真实试点前再检查 |
-| [E075 OpenRent Forum · Guidelines](https://community.openrent.co.uk/guidelines) | A · 未见明确发布日期 | 论坛禁止垃圾信息。 | 没有取得推广许可，研究渠道不能直接转为营销渠道 |
-| [E069 ICO · Business-to-business marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/) | A · 未见明确发布日期 | 英国个体户和部分合伙按个人订户处理，电子营销通常需同意或满足特定既有客户条件。 | 公司订户等另有规则，仍要判断个人信息用途 |
-| [D147 OpenRent](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044) | B · 2025-09-23 | 交钥匙与入住检查。中介报价约另一方案两倍，需协调本人到场。 | 已付费常买独立第三方到场服务，无法用自助文件替代。身份、发生率、金额与当前版本均未独立复现。 |
-| [E050 Stripe UK · Pricing](https://stripe.com/gb/pricing) | A · 未见明确发布日期 | 英国标准卡1.5%加£0.20，欧盟卡2.5%加£0.20，英国高端卡另档。 | 地区、卡类型、结汇、退款、争议、税费及额外产品不同，开户资格未核 |
+| [D143 OpenRent](https://community.openrent.co.uk/t/inventory-check-in/90323) | B · 2026-06-26 | Check-in items and records. Intermediaries have a high cost of accounting and are prepared to do it themselves. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [D144 OpenRent](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051) | B · 2025-07-15 | Refund check-in. The vendor cancelled the claim after stating that it had been paid. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [D149 OpenRent](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896) | B · 2023-03-27 | Collapse the pictures. It's too small to be seen. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [D145 OpenRent](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400) | B · 2025-04-24 | The next day, the handover took place. An appointment may be made for a week. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [D146 OpenRent](https://community.openrent.co.uk/t/expensive-inventory-prices/89571) | B · 2026-05-08 | Empty rooms for check-in. The self-quota £185 is high and alternative services are sought. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [E016 British Housing Department — English Private Landlord Survey 2026](https://www.gov.uk/government/statistics/english-private-landlord-survey-2026-main-report/english-private-landlord-survey-2026-main-report) | A · 2026-12-03 | 501,095 landlords, approximately 130 ten thousand leases, who register deposits in their own name. The 43% landlord has a set of leases covering the 21% lease. | Sample frames do not cover all landlords, non-annual turnover or touchable buyers |
+| [E015 OpenRent · Inventory Services](https://www.openrent.co.uk/landlord-inventory-and-check-in-services) | A · No explicit publication date | The manual service consists of a single £95 count, an inventory added to £145 and a refund of £85.Refunds are compared with opening data. | The cost of an independent person going to the door cannot be increased when the software pays for the room and furniture |
+| [E012 DIY Inventory · Pricing](https://www.diyinventory.co.uk/pricing) | A · No explicit publication date | The self-service downloads £29.99 by report, containing room-by-room tips, photographs, tabulations, keys and statements. | Station price quotations, unverified payment or reported acceptance |
+| [E014 FreshRent · Pricing](https://freshrent.co.uk/pricing) | A · No explicit publication date | Free 2 kit, including inventory, inspection, refund of PDF, to keep 7 for days. Starter 10 set £4.99/month, save 14 days. | Unsanctioned import of old PDF pairs and unvalidation of service performance |
+| [E013 Inventory Hive · Pricing](https://www.inventoryhive.co.uk/pricing) | A · No explicit publication date | Displays an open-ended 50 set of property reports, month £30 or year £300, plus VAT containing templates and cloud storage. | Subscriptions to larger groups with additional modules |
+| [E017 Deposit Protection Service · Check-out](https://www.depositprotection.com/agents-landlords/repayments/checkout-process) | A · No explicit publication date | It is recommended that the tenant ' s opinion be recorded, with a date photograph, the tenant ' s signature and third-party production usually help. | Planners recommended that evidence not be valid or withheld |
+| [E060 UK ICO Data Minimation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/data-minimisation/) | A · No explicit publication date | Personal information is limited to what is needed for the purpose and is periodically checked for information that is not required. | Page prompts are reviewed with legislation and checked before entering the real pilot |
+| [E075 OpenRent Forum · Guidelines](https://community.openrent.co.uk/guidelines) | A · No explicit publication date | The Forum prohibits garbage information. | Research channels cannot be directly diverted to marketing channels without a promotional licence |
+| [E069 ICO · Business-to-business marketing](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/) | A · No explicit publication date | Individual and part of the partnership in the United Kingdom is treated as individual subscribers, and electronic marketing is usually subject to consent or fulfilment of certain established customer conditions. | There are other rules for company subscribers to judge the use of personal information |
+| [D147 OpenRent](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044) | B · 2025-09-23 | Turn the key and check in. The broker offered about twice as much as the other option and was required to coordinate his presence. | Independent third-party presence has often been purchased at a fee and cannot be replaced by self-help documentation. Identity, incidence, amount and current version are not reproduced independently. |
+| [E050 Stripe UK · Pricing](https://stripe.com/gb/pricing) | A · No explicit publication date | British Standard Card 1.5% plus £0.20, EU card 2.5% plus £0.20 and British High-end Card to the other. | Different regions, types of cards, remittance, refunds, disputes, taxes and charges and additional products; eligibility to open accounts not certified |
 
-### 本簇全部需求原页
+### All demand original page in this cluster
 
-[D066](https://www.reddit.com/r/uklandlords/comments/14okjky)、[D143](https://community.openrent.co.uk/t/inventory-check-in/90323)、[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051)、[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400)、[D146](https://community.openrent.co.uk/t/expensive-inventory-prices/89571)、[D147](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044)、[D148](https://community.openrent.co.uk/t/mid-tenancy-inspection-template/81962)、[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896)、[D150](https://community.openrent.co.uk/t/diy-inventory-recommendations/83574)、[D151](https://community.openrent.co.uk/t/inventory-video/61968)、[D215](https://www.freelancer.co.uk/projects/php/property-inventory-for-estate-agents)
+[D066](https://www.reddit.com/r/uklandlords/comments/14okjky),[D143](https://community.openrent.co.uk/t/inventory-check-in/90323),[D144](https://community.openrent.co.uk/t/check-out-service-inventory-comparison-with-check-in/85051),[D145](https://community.openrent.co.uk/t/need-an-inventory-done-urgently/81400),[D146](https://community.openrent.co.uk/t/expensive-inventory-prices/89571),[D147](https://community.openrent.co.uk/t/check-in-inventory-open-rent-process/87044),[D148](https://community.openrent.co.uk/t/mid-tenancy-inspection-template/81962),[D149](https://community.openrent.co.uk/t/openrents-inventory-small-pictures-and-not-fit-for-purpose/46896),[D150](https://community.openrent.co.uk/t/diy-inventory-recommendations/83574),[D151](https://community.openrent.co.uk/t/inventory-video/61968),[D215](https://www.freelancer.co.uk/projects/php/property-inventory-for-estate-agents)

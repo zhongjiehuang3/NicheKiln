@@ -1,41 +1,43 @@
-# 复核范围与剩余不确定性
+# Scope of review and remaining uncertainty
 
-检索和验算日期为 2026 年 12 月 12 日。公开研究只核对可见文字、日期、来源关系和算式。无法凭一次网页读取证明当事人身份、后台损失、报价执行或净利润。
+[English](quality_checks.md) · [简体中文](../zh/reports/quality_checks.md)
 
-## 证据
+The search and validation date is 2026-12-12. Public research only checks visible text, date, source relationship and algorithm. One page could not be read to prove the identity of the person, the back office loss, the execution of the quotation or the net profit.
 
-| 检查 | 结果 | 仍然不能说明什么 |
+## Evidence
+
+| Inspection | Results | It still doesn't mean anything |
 | --- | --- | --- |
-| [原始记录](../research/sources.jsonl) | 226 条需求、155 项其他资料，共 381 行和 376 个 URL。5 个应用页同时提供评价和背景，只有一个 D 编号。 | 不等于 376 家企业。不同帖子也可能来自同一经营者。 |
-| [网页短摘核对](../research/verification_log.csv) | 380 行网页记录按本次公开返回内容比对链接、原文短摘和所在行。归一空白和引号，带社区自动总结的帖子回到下方正文。另有一项机构接口。 | 文本匹配不核实发言真伪。页面可能更新或在别的地区显示不同价格。没有永久保存网页、联系人或全部评论。 |
-| 日期 | 182 行在原页有对应日期文字，13 行来自同帖公开索引，3 行为同页时间戳，另 182 行不精确到日。E145 单列数据库更新日。日期可能是评论日、发布日期、核查日、上架日或更新日。 | 日期文字出现不保证首次发表时间。以 date_note 解释，绝不把检索日当成原始发布日期。 |
-| [严格样本](../research/strict_sample.csv) | 127 条，排除 C、无精确日期、仅同帖索引日期和 Freelancer。含 7 条相关付费自述、4 条意向、23 条间接、7 条价格阻力和 86 条未知。 | 严格样本仍有地区、年代、平台与自行发帖偏差。不能从中计算总体付费率。 |
-| [区域数据原响应](../research/wdi_response.json) | 比对 World Bank 指标、国家和年份。3 年 33 项响应中的 11 个 2025 年购买力平价值均与地区表一致。 | 国际元只作环境背景，不能当订阅价格、汇率或本产品可服务人数。 |
-| 关键证据回查 | D225 的条码匹配、D226 的发票后改价、D196 的按季更新、D197 的历史中选、D216 的客户指定格式均回到原文。E146、E149、E151、E152 页面再次读到额度或价格。E147 和 E148 的短链接回查遇到读取错误，另两条公开分类链接成功。 | 保留了失败记录。没有对全部网址再发起实时请求，也未尝试登录、安装或绕过限制。 |
+| [Original records](../research/sources.jsonl) | 226 requirements, 155 items of other information, with 381 rows and 376 URLs.5 application pages provide both evaluations and background with only one D number. | Not equal to 376 businesses. Different posts may also come from the same operator. |
+| [Page Syndication Check](../research/verification_log.csv) | The 380 line record compares the links to the original text and the rows in which the content is returned in public this time. A blank and quotation mark, with an automatic community summary, goes back to the text below. There is another institutional interface. | Text matching does not verify the authenticity of statements. The page may be updated or a different price may be shown elsewhere. There is no permanent web page, contact person or all comments. |
+| Date | 182 rows have the corresponding date text on the original page, 13 rows from the public index of the same address, 3 behavioral time stamping on the same page, and 182 lines are inaccurate to the day. E145 separate column database update date. The date may be the date of comment, the date of issuance, the date of verification, the date of embarkation or the date of update. | Date text does not guarantee the first time of publication. Explanation by date_note that the date of search is never used as the original date of publication. |
+| [Strict sample](../research/strict_sample.csv) | 127 excludes C, no exact date, only the index date and Freelancer. Includes the self-statement of the relevant payments under 7, the intent under 4, the indirect effect of 23, the price resistance under 7 and the unknown under 86. | The rigorous sample still differs from region, age, platform and self-platform. It is not possible to calculate the overall rate of payment. |
+| [Regional data original response](../research/wdi_response.json) | Compared to World Bank indicators, countries and years.11 of 2025 in 3 year 33 response is consistent with the regional table. | International dollars are used only as an environmental background and cannot be considered a subscription price, exchange rate or the number of people to be served by this product. |
+| Key evidence back | D225 matches the bar code, D226 changes the invoice, D196 updates quarterly, D197 historically selected and D216 client-specified formats are returned to the original text. The E146, E149, E151, E152 page is read again to the amount or price. E147 and E148 have a readback error, and two other open category links have been successful. | A record of failures was kept. No real-time requests were launched for all web sites, and no attempts were made to log in, install or bypass restrictions. |
 
-日期复查时，D055 和 D168 页底也有同日相关链接。现以同帖索引中带前导零的首帖日期作为定位，二者均未入严格子集。来源页若更改，应先核短摘和语境。查不到时应降级或标为未复核，不得以源站仍存在替代证据。
+The D055 and D168 pages are also linked to the same day when the date is reviewed. The date of the header zero is now positioned in the index, neither of which has been placed in a strict subset. Changes to the source page should be preceded by short summaries and language. Degraded or marked as not being reviewed if found, no alternative evidence may remain at the source.
 
-## 排名与反向审查
+## Ranking and Reverse Review
 
-- 需求键、标准化论坛主题号、委托路径、短摘去重。每条需求只落一个主任务。根据原表重新合计各组 B 级、严格样本、日期、渠道、付款类型和地区构成。
-- 24 个方向均有 6 个分项理由与原页引用，重新检查分项上限、总分门槛、并列次序和 3 套压力结果。权重为 25、25、20、15、10、5。初步排序与最终排序之间的变更见[决策历史](../PROGRESS.md)。
-- [贴合度复审](../opportunities/red_team.md)覆盖前三项全部 52 条，包含核心动作的分别为 5、10、1 条。该分组和六维打分均为分析判断，没有第二位标注者校准。剔除外包的付费证明力，第一名变化。投入不能只由一两分差距决定。
+- Demand keys, standardized forum theme numbers, commissioning paths, short weights. Each demand is given only one main task. Reaggregate groups B according to the original table, rigorous sample, date, channel, type of payment and regional composition.
+- Each 24 direction has the 6 sub-justification and original page references, rechecking the sub-ceiling, total sub-threshold threshold, splitting order and 3 set of pressure results. The weight is 25, 25, 20, 15, 10, 5.See changes between initial and final rankings [Decision-making history](../PROGRESS.md).
+- [Compatibility review](../opportunities/red_team.md) Covers the first three full 52 bars, which contain the core actions 5, 10 and 1.Both the subgroup and the six-dimensional score are analytical judgements, with no second reference calibration. First change in fee proof power for exclusion packages. Inputs cannot be determined by one or two gaps alone.
 
-## 计算和文件
+## Calculator and File
 
-| 项目 | 实际核验 |
+| Project | Actual verification |
 | --- | --- |
-| CSV 模型 | [原计算器](../tools/recalculate.py)使用十进制数，生成结果与随附 30 行逐字段比对。[独立验算](../tools/validate.py)用分数计算每组 36 项，含各成本项、毛利、LTV、打平、产能、临界价格和四种压力。金额与比率容差为输出最后一位的半单位，人数和类别精确匹配。三项渠道时间边界另算。 |
-| 工作簿 | 在电子表格计算引擎中完成三档切换。每轮对照 30 组 × 31 项计算和 30 组 × 10 个摘要引用。另改末列获客时间、时薪、空白和零成交，复原后重跑。检查错误值、三张表的渲染与输出文件缓存。未在 Microsoft Excel、Numbers 或 WPS 中逐个运行。 |
-| 展示精度 | 基准首单按十进制为 £17.665。工作簿贡献显示三位，报告按十进制四舍五入至 £17.67。汇总和打平不使用已舍入的单客展示值。试验财务实际需以结算账单为准。 |
-| 试验工具 | 49 项模拟检查，包含三种门槛、空日志、退款、未决、报价不足、仅历史回放、七天窗口、日期顺序、负数、缺少费用、重复编号、零成交和没有带来报价的渠道。边界测试先遗漏 £6 的试算现金，补齐后 207 分钟满足 CAC，208 分钟超出。虚构算例仅用于程序测试，未写入研究或用户记录。 |
-| 续研重排 | 重新生成的严格样本、分组与敏感性结果均与快照一致。在隔离副本中移除再恢复一条真实记录，复核清单分别记录减少和增加。另测不覆盖已有目录、越界分数拒绝和高分低可信暂缓。 |
-| 简报 | 两页逐页渲染，检查标题、中文货币、表格、图片和页码。11 个链接与来源台账一致。首次标题字体渲染缺少英镑符号，已改为中文币种并重新核对。 |
-| 引用与目录 | 全部 Markdown 外链和编号与来源表比对。本地相对链接检查存在性。数据文件的表头、格式和主键另查。压缩包排除系统文件、个人路径、缓存、原始工作区和中间测试材料。 |
+| CSV Model | [Original Calculator](../tools/recalculate.py) Use the decimal number to produce a field-by-field comparison of the results with the accompanying 30 line.[Independent Validation](../tools/validate.py) Each group of 36 items is calculated using fractions, including cost items, gross profit, LTV, flattening, capacity, critical prices and four pressures. The difference between the amount and the ratio is half of the output unit, with a precise match between the number and category. Three channels of time and boundaries are considered separately. |
+| Workbook | 3-class switch completed in spreadsheet computing engine. The 30 group x 31 item calculation and the 30 group x 10 summary references per round. Reset the client time, hourly pay, blanks and zero-sum transactions, and then rerun once he recovers. Checks the error values, the rendering of three tables and the output file cache. Do not run individually in Microsoft Excel, Numbers or WPS. |
+| Show precision | The base first list is £17.665 on Decimal. The book contribution is three and the report is rounded to £17.67 on a decimal basis. Summarizing and levelling does not use rounded single-time displays. The experimental finance was actually based on the billing. |
+| Testing tools | The 49 simulator check consists of three thresholds, an empty log, refunds, pending, insufficient quotations, historical releasing only, seven days window, date sequence, negative numbers, lack of cost, duplicate numbering, zero transaction and channels for not bringing quotations. The border test first omits the trial cash for £6, and then completes the 207 minutes to meet CAC, 208 minutes exceeding. Fiction calculations are used only for program tests and are not written in research or user records. |
+| Reordering | The results of the regenerated rigorous sample, grouping and sensitivity are consistent with the snapshot. Remove a copy of the isolation and restore a true record, and review lists are reduced and increased, respectively. It is also observed that existing catalogues, cross-border scores are not covered and credible moratoriums with high scores are not covered. |
+| Briefing | Page by page, check title, Chinese currency, tables, pictures and page numbers.11 links are consistent with the source account. The initial title font is not marked with a pound sterling symbol and has been changed to Chinese currency and rechecked. |
+| Reference and Directory | All Markdown extra-chains and numbering match the source table. Checks the existence of local relative links. The header, format and primary key of the data file are checked separately. Compressed packages exclude system files, personal paths, caches, original workspaces and intermediate test materials. |
 
-## 固定快照的复现
+## Fixed snapshot recurrence
 
-在解压后的 ai-business-lab 根目录运行以下只读命令。--integrity 比对交付文件摘要，清单自身不放进清单。该检查只能发现内容变化，不是电子签名。工具不重读外部网站，不认证广告内容或真实收款。
+Runs the following read-only command for ani-business-lab root directory after depression.--integrity compares the summary of the delivery documents, and the list itself is not included in the list. The check can only detect changes in content, not electronic signatures. The tools do not reread external websites, authenticate advertising content or actual collections.
 
 ~~~sh
 python3 tools/validate.py --integrity
@@ -44,4 +46,4 @@ python3 tools/lookup.py --topic SKU --fit K
 python3 tools/pilot.py
 ~~~
 
-三项实验的默认输出均为未启动。手工判断仍包括授权、行业合规、是否合格报价、是否同一企业、实际退改期限、质量、子预算、渠道费用分摊及资料删除。外部许可、真实付款和留存仍须独立验证。
+The default output for all three experiments was not started. Manual determinations still include delegation of authority, industry compliance, qualified quotations, same enterprise or not, actual withdrawal period, quality, sub-budget, channel cost sharing and removal of information. External licences, genuine payments and retentions are still subject to independent verification.

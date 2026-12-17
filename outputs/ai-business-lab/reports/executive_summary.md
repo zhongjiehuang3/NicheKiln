@@ -1,49 +1,55 @@
-# 一人公司的第一笔钱，先验证谁愿意为调价复核付费
+# Will merchants pay for a price review?
 
-**2026 年 12 月 12 日　｜　研究完成，未开始销售**
+[English](executive_summary.md) · [简体中文](../zh/reports/executive_summary.md)
 
-**暂停完整产品开发。** 如果能通过合规渠道接触到近期换价的英语 Shopify 商户，先用 14 天验证一笔 **£59 的人工复核**。只看一份供货表和一份店铺导出，每边不超过 250 行。交付可信的成本变化、不能确认的匹配和下一批可重用的字段规则。商户自行决定如何改价。试验现金上限 £60，个人时间上限 12 小时，尚未获准执行。
+**12 December 2026** · Research complete. Sales have yet to begin.
 
-最值得先查的风险是买家只愿意付钱让人把后台改好。商户确实提过逐张核发票、先改表再改店，或供应商只给条码而没有店内标识。也有公开委托明确要求每季更新。然而，另一个显示中选 US$55 的旧任务要求人工改约 1,600 个商品。能证明有工作和外包行为，不能证明有人会买一份只读报告。[D226](https://community.shopify.com/t/how-do-you-manage-pricing/408441)、[D225](https://community.shopify.com/t/importing-products-using-the-upc-to-overwrite-not-the-handle/405628)、[D196](https://www.freelancer.com/projects/data-entry/convert-vendor-csvs-shopify)、[D197](https://www.freelancer.com/projects/data-entry/edit-pricing-shopify-site-for)
+**Keep full product development on hold.** If an approved channel can reach English-speaking Shopify merchants facing a supplier price change, test a **£59 manual review** over 14 days. Compare one supplier list with one store export, each limited to 250 rows. Return verified cost changes, ambiguous matches and reusable field rules. The merchant decides how to update prices. The proposal caps cash at £60 and labour at 12 hours. Execution still requires authorisation.
 
-## 三个方向，三种证据缺口
+The main risk is that buyers expect someone to update the store. Merchants describe checking invoices, changing spreadsheets before editing the store and matching products from barcodes alone. One tender asked for quarterly updates. An earlier award of US$55 involved editing roughly 1,600 products. These show work and outsourcing. Willingness to pay separately for a read-only report remains unproven.
 
-| 先后 | 候选与初步可信度 | 最接近的需求 | 拟验证的固定报价 | 可能迫使我们换题的事实 |
+[D226](https://community.shopify.com/t/how-do-you-manage-pricing/408441) · [D225](https://community.shopify.com/t/importing-products-using-the-upc-to-overwrite-not-the-handle/405628) · [D196](https://www.freelancer.com/projects/data-entry/convert-vendor-csvs-shopify) · [D197](https://www.freelancer.com/projects/data-entry/edit-pricing-shopify-site-for)
+
+## Three candidates and the missing evidence
+
+| Priority | Candidate | Closest signals | Test offer | Main reason to stop |
 | --- | --- | --- | --- | --- |
-| 1 | [供货调价复核](../opportunities/detailed_reports/01_SKU.md)　76 分，中上 | 22 条中 5 条含查价差或跨码匹配，3 条为委托 | £59，14 天，现金 ≤ £60 | 现有应用免费档可每月导入 1,000 行，另有只读工具 US$15/月。简单差异没有定价优势。[E146](https://apps.shopify.com/supplier-updates)、[E147](https://apps.shopify.com/price-review-readonly?surface_detail=selling-products-pricing-pricing-optimization&surface_inter_position=1&surface_intra_position=6&surface_type=category&surface_version=redesign) |
-| 2 | [培训到期表修整](../opportunities/detailed_reports/02_CERT.md)　75 分，中上 | 15 条中 10 条需要处理到期规则。其中 4 条来自委托 | £119，10 天，现金 ≤ £55 | 有免费表能设 20 门课的周期。须证明买家既要原版式又有例外规则，且能明确由谁确认规则。[D079](https://learn.microsoft.com/en-us/answers/questions/2237321/colour-call-by-future-expiry-date-for-training)、[D203](https://www.fr.freelancer.com/projects/excel-vba/certification-expiry-tracker-spreadsheet)、[E151](https://three60training.com/resources/staff-training-matrix/) |
-| 3 | [按客出对账表](../opportunities/detailed_reports/03_STORE.md)　71 分，中 | 15 条里只有 1 条明确提到各客户指定格式，且来自技术方 | ¥399，12 天，现金 ≤ ¥455，约 £50 | 整套软件有付款自述，单项模板未核成交。按高费率平台计算可能亏损。[D216](https://s.v2ex.com/t/1050468)、[D033](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)、[E102](https://www.zbj.com/fw/2380732.html)、[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716) |
+| 1 | [Supplier price review](../opportunities/detailed_reports/01_SKU.md) · 76 | Five of 22 mention price differences or matching, including three tenders. | £59 over 14 days, up to £60 cash | A free tier imports 1,000 rows monthly. Another read-only product costs US$15 a month. Simple comparisons have little pricing power. |
+| 2 | [Training expiry register](../opportunities/detailed_reports/02_CERT.md) · 75 | Ten of 15 need expiry rules, including four tenders. | £119 over 10 days, up to £55 cash | Free tools support 20 courses. Buyers would need exceptions and an existing layout they want to keep. |
+| 3 | [Customer statements](../opportunities/detailed_reports/03_STORE.md) · 71 | Only one of 15 explicitly requires customer-specific formats. It came from a technical provider. | ¥399 over 12 days, up to ¥455 cash, about £50 | Reports of payments for full suites do not establish demand for one template. High platform fees could erase the margin. |
 
-**这三个方向都在 65–79 分的补证区间。** 24 项中另有 7 项在这一区间，14 项低于 65 分。应用商店的进一步核查让第一项差异化从初始 10 分降至 6 分，合计从 80 降至 76。若取消公开委托对付费分的支持，按客对账 71 分、调价和培训表各 69 分。分差不足以认定赢家。首试调价看重的是一次能核完、无需后台、出错前可拒绝处理。若已有愿意转介且能用虚构员工行验收的培训渠道，培训表更值得先问。
+Ten of 24 candidates scored 65–79 and require more evidence. The other 14 scored below 65. New competitor evidence reduced the first candidate's differentiation score from 10 to 6 and total from 80 to 76. Removing the tender signal puts customer statements at 71 and the other two at 69. These differences are too small to choose a winner.
 
-[24项排名和144条分项理由](../opportunities/rankings.md)　·　[逐条核查52条相关证据](../opportunities/red_team.md)　·　[改变评分假设](../opportunities/sensitivity.csv)
+The price review can be completed in one session without store access. Decline unsafe matches before delivery. If a training partner can make introductions and accept synthetic employee rows, start by asking about training instead.
 
-## 时薪和获客速度比软件成本更重要
+[Rankings and 144 rationales](../opportunities/rankings.md) · [52 evidence checks](../opportunities/red_team.md) · [Sensitivity](../opportunities/sensitivity.csv)
 
-![按基准、提高每份报价时间和提高时薪三种情况比较，培训表每单余量较大，调价接近零，大陆对账可能变负](assets/unit_contribution.png)
+## Labour and acquisition time drive the economics
 
-调价基准假设为 20 份有效报价成交 3 份，全部获客用 3 小时、现金 £6，交付和支持每单 45 分钟，本人时薪 £20。按英国标准卡定价和 5% 预计退款计算，约 **£17.67** 可用于覆盖每月固定支出与开发摊销。实际收款资格、卡种、税费和退款均未核。[E050](https://stripe.com/gb/pricing)
+![First-order contribution under three cost assumptions](assets/unit_contribution.png)
 
-- **最容易被低估的是没成交的人。** 若每份报价连同寻找、筛选和跟进平均耗时 15 分钟，仍只成交 3 份，则每单余 £4.33，低于继续线。若整批花 6 小时，每单亏 £2.34。要守住净付获客成本 £25，3 单情况下只容许全批 207 分钟，即平均每份 10.35 分钟。
-- **培训表的利润空间更好。** 代价是要处理更长的验收周期和误标风险。大陆对账若以 20% 平台费替代 0.8% 直收费，每单余量从 £4.39 降至约负 £4.03。任何一项都不能靠尚未观察到的续费补亏。
-- **目标收入要区分营业额与结余。** 调价服务月票面收入达到 £1,000 需要 17 位新客。若希望扣完假设成本后剩 £1,000，需要 63 位，高于每月 100 小时假设下的 56 位产能。若要走到更高目标，需先证明提价、缩时或合作机构多次采购中的至少一项。
+The price review assumes three buyers from 20 qualified quotes, three hours and £6 spent acquiring the batch, 45 minutes of delivery and support per buyer and labour at £20 per hour. With standard UK card pricing and a 5% refund allowance, **£17.67** remains per order before fixed costs and development amortisation. Payment eligibility, card type, tax and actual refunds are unverified. [E050](https://stripe.com/gb/pricing)
 
-[更改时薪和报价](../strategy/decision_model.xlsx)　·　[30组情景与公式](../strategy/business_model.md)　·　[获客工时上限](../validation/channel_limits.csv)
+- **Include unsuccessful leads.** At 15 minutes per quote, contribution falls to £4.33. Six hours per batch loses £2.34 per order. A £25 acquisition cost ceiling allows 207 minutes for the batch, or 10.35 minutes per quote.
+- **Training offers more margin** but adds acceptance delays and misclassification risk. For customer statements, replacing a 0.8% direct charge with a 20% platform fee turns £4.39 into a loss of about £4.03. Repeat purchases remain speculative.
+- **Separate revenue and surplus.** A £1,000 monthly top line requires 17 price-review customers. Clearing £1,000 after assumed costs requires 63, above the 56-customer capacity at 100 working hours. Test higher pricing, shorter reviews or repeat partner purchases before raising the target.
 
-## 哪些证据值得信
+[Workbook](../strategy/decision_model.xlsx) · [Thirty scenarios](../strategy/business_model.md) · [Acquisition time limits](../validation/channel_limits.csv)
 
-本次保留 **226 条独立原页需求记录、155 条产品与背景资料**，共 381 条记录、376 个不同链接。按问题页、委托或特定评价去重，不能视作 226 个独立买家。需求里 205 条为可定位的 B 级陈述，21 条较弱。再排除弱证据、无确切原页日期、只见索引日期和外包平台任务后留下 127 条。12 条自述付过相关费用，8 条有意向或预算，22 条是外包任务，均未核实为本项目成交。
+## Evidence quality
 
-英语语境未定地区有 138 条，中文未定地区 19 条。可定位业务语境或商店分区的有中国大陆 28、英国 26、美国 6、加拿大 4、澳大利亚 3、意大利与荷兰各 1。地域线索不能确认买家住址。英国先用英镑试算，其他地区须分开验证收款、规则和渠道。小红书、知乎、微博、短视频与 Google Trends 有访问或可复核性限制，未用热度或宏观人口推算细分客户总数。
+There are **226 demand records and 155 contextual records** across 376 URLs. Deduplication identifies source pages, tenders and reviews. A person can appear more than once. Of the demand records, 205 have traceable grade B statements and 21 are weaker. The strict sample of 127 excludes weaker sources, missing or index-only dates and outsourced tasks. Twelve mention related payments, eight report willingness or a budget and 22 are tenders. No sale of the proposed service has been verified.
 
-[证据索引](../research/evidence_index.md)　·　[严格子样本](../research/strict_sample.csv)　·　[地区比较](../research/market_research.md)　·　[方法和局限](../research/methodology.md)　·　[校验说明](quality_checks.md)
+Location remains unresolved for 138 English-language and 19 Chinese-language records. The rest suggest mainland China (28), the UK (26), the US (6), Canada (4), Australia (3), Italy (1) and the Netherlands (1). Market context cannot establish residence. Verify payments, legal constraints and channels separately by region.
 
-## 怎样决定第 15 天还值不值得做
+[Evidence](../research/evidence_index.md) · [Strict sample](../research/strict_sample.csv) · [Regions](../research/market_research.md) · [Method](../research/methodology.md)
 
-1. **先拿许可。** 确认业务主体、收款与渠道。只在有人主动请求或获准介绍时沟通。先看免费方案能否完成任务，再针对剩余冲突报价。没有合格入口就暂停。
-2. **继续人工单需同时达标。** 20 份合格报价至少 3 位陌生买家全额结算且验收、无退款。至少 2 位在不同批次独立复用，至少 1 位用新到文件，2 位能说明采取的业务行动。交付含支持中位不超过 45 分钟，净付获客成本不超过 £25，平均贡献至少 £10。无质量事故和未决争议。
-3. **停或等。** 报满 20 份只有 0–1 位净付、完整贡献不为正，或出现静默误配与数据越界，就停止当前方案。2 位净付、观察窗口不足、未结算或只有旧表回放时保持待定。第 30 天仍需见到第二渠道和第二次实际收款，才讨论内部工具。
+## Decision on day 15
 
-[14天和30天决定](../strategy/final_recommendation.md)　·　[三份实验](../validation/top_3_experiments.md)　·　[中英文访谈与验收](../validation/field_guide.md)　·　[回到工作目录](../README.md)
+1. **Get permission.** Confirm the business entity, payment setup and channel. Respond only to requests or authorised introductions. Try a free solution first. Quote for unresolved conflicts and pause if there is no eligible channel.
+2. **Continue manually only if all checks pass.** From 20 qualified quotes, require three independent new buyers who pay in full, accept and receive no refund. At least two must reuse the result independently on another batch, one with a newly arrived file. Two must describe a resulting action. Median delivery and support must stay within 45 minutes, acquisition cost within £25 and average contribution at or above £10. Require no quality incidents or unresolved disputes.
+3. **Stop or wait.** Stop after 20 offers with at most one net payment, non-positive contribution, a silent mismatch or a data boundary violation. Wait with two payers, short observation windows, unsettled payments or replays of old files only. By day 30, require a second channel and a repeat payment before considering internal tooling.
 
-本轮仅做公开研究和本地分析。未联系用户、注册、支付、发布、公开部署、接触真实客户文件或开发候选产品。实际试验支出和项目收入均为 £0。
+[Day 14 and day 30](../strategy/final_recommendation.md) · [Experiments](../validation/top_3_experiments.md) · [Interviews and acceptance](../validation/field_guide.md) · [Contents](../README.md)
+
+This study used public sources and local analysis only. There were no contacts, registrations, payments, publications, customer files or product deployments. Experiment spending and revenue were both £0.

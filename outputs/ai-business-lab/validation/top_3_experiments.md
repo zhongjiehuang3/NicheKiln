@@ -1,93 +1,95 @@
-# 三个低成本补证实验
+# Three low-cost complementary experiments
 
-2026年12月12日 · 设计稿 · 未启动 · 现金支出 £0
+[English](top_3_experiments.md) · [简体中文](../zh/validation/top_3_experiments.md)
 
-## 执行摘要
+2026-12-12 · Designer · Not started · Cash expenditure £0
 
-只先考虑 **供货调价复核**。目的为检验陌生经营者在看过免费选项后，会不会单独为差错复核付款。另两项按次序保留，若首项被否决再启动下一项。全部低于80分，三者都没有获得完整开发、联络或交易授权。
+## Executive summary
 
-| 项目 | 周期 | 报价与分母 | 最低净付款 | 现金最高额 | 个人总时间上限 |
+Just think about it **Supplier price review**.The aim is to test whether the alien operator, after having seen the free option, will be paid for the review of the error alone. The other two are retained in order and the next one is activated if the first one is rejected. All below 80, none of which was fully authorized to develop, communicate or trade.
+
+| Project | Cycle | Quote and denominator | Minimum net payment | Cash ceiling | Total time limit for individuals |
 | --- | --- | --- | --- | --- | --- |
-| 供货调价复核 | 14天 | £59 × 20家 | 3家 | £60 | 12小时 |
-| 培训到期表修整 | 10天 | £119 × 15家 | 2家 | £55 | 12小时 |
-| 按客出对账表 | 12天 | ¥399 × 20家 | 3家 | ¥455，约£50 | 12小时 |
+| Supplier price review | 14 days | £59 x 20 Home | 3 Home | £60 | 12 hours |
+| Training expiry register | 10 days | £119 x 15 Home | 2 Home | £55 | 12 hours |
+| Customer statements | 12 days | ¥399 x 20 Home | 3 Home | ¥455 about £50 | 12 hours |
 
-报价乘目标人数只是邀请设计，不能解读成收入。现金上限含渠道、样品、手续费和不可退损失预留，绝不为达到上限而支出。不得垫资、向买家返利或用礼品换购买。工时另计，12小时按£20计相当于£240机会成本。若希望连机会成本也不超过£100，先用不超过5小时做内测与拒绝筛查，不能声称完成了全样本试验。汇率仅用领事月表。[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv)
+The quotation multiplier target number is simply an invitation design and cannot be interpreted as income. The cash ceiling, which includes channels, samples, fees and irrevocable losses, is in no way set aside for expenditure to reach the ceiling. No advance, return to the buyer or purchase with a gift. The 12 hour rate is the same as the £240 opportunity cost at £20.If it is hoped that the opportunity cost will not exceed £100, then the internal detection and rejection of screening for up to 5 hours cannot be claimed that the whole sample test was completed. The exchange rate is used only for the monthly consular scale.[E059](https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv)
 
-## 开始前逐项确认
+## Confirm item by item before start
 
-- 执行者先拿到对相关外部动作的明确授权。公开招募、联络真人、使用身份、开账户、收费或发生费用、公开部署和接触业务资料分开核准。允许一种动作不等于其他动作。所有日程为相对日期，今天不是第1天。
-- 购买人只通过自愿报名、明确请求帮助的合规入口、许可活动或公开承接平台进入。个人主页、商店评论、问题帖、机构目录均非获客名单。Shopify 的推广限定指定板块，禁通用模板或 AI 生成帖，不能把本报告或 AI 草稿直接贴出。Freelancer 和猪八戒来的需求在原平台完成联络、交付和收款。[E074](https://community.shopify.com/guidelines)、[E091](https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com?no_third_party_tracking=true&w=f)、[E134](https://rule.zbj.com/ruleshow-0?pid=712)
-- 确认合同主体、服务范围、税费、交付日和退款。无合法收款路径则只标“无法测试付款”，不可用留资代替。若平台收费或最低余额超出批准额，跳过。直接客户只有在已获准且具备适用账户时才用官方托管收款。[E050](https://stripe.com/gb/pricing)、[E051](https://stripe.com/gb/payments/payment-links)、[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml)、[E090](https://www.freelancer.com/feesandcharges)
-- 不收原始客户表、账号、付款凭据、地址、证件或联系人。用虚构或不可回推个人的代理字段展示结构。真实内容由客户自行在本地套用。任何不能安全分离的项目退出。平台必需业务记录与匿名研究记录分开管理。
+- The implementer is first given a clear mandate for the relevant external actions. Public recruitment, contact of the person, use of identity, opening of accounts, charging or making of costs, public deployment and access to operational information are approved separately. Allows one action to be equal to another. All schedules are relative dates, not today 1 days.
+- The purchaser only enters through voluntary registration, a compliance portal with an explicit request for help, licensing activities or a public reception platform. The home page, shop reviews, question sheets, directories of institutions are not on the list of recipients. The extension Shopify limits the specified panel, disables the generic template or AI generation post and cannot post this report or draft AI directly. Freelancer and Pig Eight demand is completed on the original platform for communication, delivery and collection.[E074](https://community.shopify.com/guidelines),[E091](https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com?no_third_party_tracking=true&w=f),[E134](https://rule.zbj.com/ruleshow-0?pid=712)
+- Recognition of the subject of the contract, scope of services, taxes and charges, date of delivery and refund. No legal route for collection is only marked “unable to test payment” and cannot be replaced by a retention fund. Skip if the Platform ' s fees or minimum balance exceed the approved amount. Direct clients only use the official custodian ' s receipts when approved and an applicable account is available.[E050](https://stripe.com/gb/pricing),[E051](https://stripe.com/gb/payments/payment-links),[E052](https://pay.wechatpay.cn/static/applyment_guide/applyment_detail_website.shtml),[E090](https://www.freelancer.com/feesandcharges)
+- No original client form, account number, payment certificate, address, identification or contact person is received. Displays the structure with a fictional or non-reversible individual proxy field. The real content is used locally by the client. Any project that cannot be safely separated exits. The Platform is required to manage business records separately from anonymous research records.
 
-## 01　供货调价复核　14天
+## 01　Supplier price review　14 days
 
-**假设。** 价格更新时，与完全自动化相比，买家重视的是有人把冲突、单位和匹配依据逐项说明。已能按准确货号自行比较的买家会拒付。已有免费每月1,000导入行、免账号本地对比和低价导出的替代。若机构接受安装，先看内置审核流程能否胜任。[E146](https://apps.shopify.com/supplier-updates)、[E147](https://apps.shopify.com/price-review-readonly?surface_detail=selling-products-pricing-pricing-optimization&surface_inter_position=1&surface_intra_position=6&surface_type=category&surface_version=redesign)、[E150](https://community.shopify.com/t/free-tool-to-compare-supplier-price-list-updates-and-catch-margin-changes/684485) [D225](https://community.shopify.com/t/importing-products-using-the-upc-to-overwrite-not-the-handle/405628)、[D226](https://community.shopify.com/t/how-do-you-manage-pricing/408441)、[D196](https://www.freelancer.com/projects/data-entry/convert-vendor-csvs-shopify)、[E130](https://www.capterra.com/p/10185787/Feedstead/)、[E087](https://sheet2store.com/pricing)
+**Assumptions.** When prices are updated, buyers focus on a breakdown of the basis for conflict, unit and matching compared to full automation. Buyers who are able to compare themselves by the exact number of the goods will refuse to pay. Free monthly 1,000 import lines, account-free local comparisons and low price export alternatives already exist. If the agency accepts the installation, then the internal audit process is competent.[E146](https://apps.shopify.com/supplier-updates),[E147](https://apps.shopify.com/price-review-readonly?surface_detail=selling-products-pricing-pricing-optimization&surface_inter_position=1&surface_intra_position=6&surface_type=category&surface_version=redesign),[E150](https://community.shopify.com/t/free-tool-to-compare-supplier-price-list-updates-and-catch-margin-changes/684485) [D225](https://community.shopify.com/t/importing-products-using-the-upc-to-overwrite-not-the-handle/405628),[D226](https://community.shopify.com/t/how-do-you-manage-pricing/408441),[D196](https://www.freelancer.com/projects/data-entry/convert-vendor-csvs-shopify),[E130](https://www.capterra.com/p/10185787/Feedstead/),[E087](https://sheet2store.com/pricing)
 
-**招募。** 目标是下一周有新的供应商价表、或过去30天做过更新且能提供两批不同的脱敏结构的多变体店。每个经营主体只进一次，审批人或可提出支出的人必须在场。计划从自愿的目录服务合作活动取得10家、获准的版块或独立自愿报名取得6家、允许承接的明确需求至多4家。渠道配额可互补，不用某店多个员工补数。免费会员初始投标次数有限。[E132](https://www.shopify.com/uk/partners/directory/services?locationCodes=loc-gb&sort=DEFAULT)、[E074](https://community.shopify.com/guidelines)、[E090](https://www.freelancer.com/feesandcharges)
+**Recruitment.** The goal is to have a new supplier price list next week or, in the past, 30-day, a multivariant shop that has been updated and can provide two different dissensitization structures. Each business entity will only enter once and the approving officer or person who may claim to incur expenses must be present. It is planned to obtain 10 families from voluntary catalogue service co-operation activities, approved block or independent voluntary register for 6 households, with clear demand allowed up to 4.Channel quotas can complement each other and do not need to be supplemented by multiple employees in a particular shop. The number of initial bids from gratis members is limited.[E132](https://www.shopify.com/uk/partners/directory/services?locationCodes=loc-gb&sort=DEFAULT),[E074](https://community.shopify.com/guidelines),[E090](https://www.freelancer.com/feesandcharges)
 
-**真实试价。** 统一£59。两边各至多250行，单一成本口径、同一币种与计量单位、一个供应商、最多15组人工解释、一次修订。两工作日内交付复核表和规则清单，不上传店铺。先展示免费替代和含冲突的虚构样例，再给同一范围的书面报价。首轮不拆成两组小样本做显著性检验。后续只有原价通过才能另开£79独立批次，登记不同版本，不能合并转化。
+**Real test price.** Harmonize £59.On each side up to 250 rows, single-cost caliber, same currency and unit of measure, one supplier, up to 15 group manual interpretation, one revision. The review forms and the list of rules are delivered within two working days and are not available at the store. The free substitution and conflict-containing fictions are presented, followed by a written offer of the same scope. The first round did not break into two small groups to perform a prominent test. Subsequent £79 separate batches can only be opened at the original price, with different versions registered and not consolidated.
 
-**开支。** 试验材料上限£8，获准渠道£12，支付及平台费用£25，意外不可退费用£15。合计£60。先测零广告路径。任何要求额外充值、付费投标或外部发布的操作都需单独授权。达到任一上限即暂停。所有分母包含不同意购买的合格报价对象。
+**expenditure.** The test material ceiling £8, approved channel £12, payment and platform costs £25, unrefundable cost £15.Total £60.Checking the Zero Advertising Path. Any operation requiring additional recharge, a fee bid or external issuance would require separate authorization. Any upper limit shall be suspended. All denominators include qualified quotationees who do not agree to purchase.
 
-| 日 | 动作 | 观察与决策 |
+| Day | Actions | Observation and decision-making |
 | --- | --- | --- |
-| 01 | 检查独立经营和收款条件、费率、税务和隐私。列出允许发布或回应的渠道。 | 授权分项、可服务地区、费用上限有记录。未获准只作内部推演。 |
-| 02 | 用5行虚构数据走一遍正确匹配、前导零、重复、缺价、包装不一致。明确只给待核报告。 | 测试五种结果，无自动合并。准备现有免费工具作对照。 |
-| 03 | 在获准的两种入口邀请近期要改价的业务买家。先听最近一次实务，不先谈方案。 | 渠道及全部花费、时间入账。争取4个独立有效报价。 |
-| 04 | 回放上次操作。询问从哪里拿表、如何映射、谁签字。给5行样例和免费替代。 | 累计8个有效报价。记录能自己解决的比例和原因。 |
-| 05 | 对适配对象明示统一£59、范围、交付日、退改、文件处理和不含后台操作。 | 累计10家。若10个中8个能立即免费解决且无人愿付，停止。 |
-| 06 | 完成第一份获准的付费试单。验收前核两边行数及每类去向，确认争议行保持空白。 | 留去身份化的支付状态、交付分钟、人工判断次数及错误。 |
-| 07 | 检查买家来源、渠道时间和失败原因。只补充缺少的渠道，不能重复计人。 | 少于6份有效报价且已耗3小时获客，标渠道失败，停止当前入口。 |
-| 08 | 用第二个获准渠道补到15份报价。按同样规则处理后续样例，记录对方是否独立打开。 | 若必须给店铺权限、上传客户信息或另付平台余额，拒绝该单。 |
-| 09 | 补到20份报价，保持同一价格，不用折扣救转化。若额度不足记录缺口。 | 标记20家中的净付、拒绝、未决。没有入账不得计为已付。 |
-| 10 | 逐单复核交付是否在两工作日内，答复一次修订。找出反复出现的异常类型。 | 累计交付、支持、返工与退款。晚到的新单必须有完整观察窗口。 |
-| 11 | 让已使用者在另一天独立处理第二批。换一个新文件，记录是否仍需人工。 | 区分新到价表、第二历史批次回放和同文件演示。后者不算复用。 |
-| 12 | 检查第二份是否产生真实动作，例如按异常清单向供应方核对，或确认不修改。 | 只收匿名的结果类别。第二次购买需单独入账，不把免费复查算续费。 |
-| 13 | 核实际收款净额、退单、本人全部获客时间、交付中位数及最长一次。 | 按实际渠道分别算贡献。列明未到账、待撤回或来不及观察的订单。 |
-| 14 | 按预设成功、失败或信息不足三类封存结果，不移动门槛。 | 只在达标后继续人工试售。等待新批次要另排观察窗口，不能以历史回放代替。 |
+| 01 | Inspection of independent business and collection conditions, rates, taxes and privacy. Lists the channels through which publication or response is allowed. | Sub-authorization, serviceable areas, maximum cost recorded. No internal introspection allowed. |
+| 02 | Use 5 to run the correct match, lead zero, duplicate, price deficit, and non-conformity of packaging.(c) Clearly, only reports to be approved. | Five results tested, no automatic consolidation. Prepare a comparison of the available free tools. |
+| 03 | Business buyers are invited to change prices in the near future at both approved entry points. Listen to the latest practice, not the programme. | Channels and all spent, time recorded. Seeks an independent and valid offer for 4. |
+| 04 | Play back the last operation. Ask where to get the watch, how to map and who to sign. For 5 line examples and free substitution. | Cumulative 8 valid quotations. Record the proportion and causes that can be solved by themselves. |
+| 05 | An express alignment of £59, scope, delivery date, withdrawal, document processing and back-office-free operations for fit objects. | Cumulative 10 home. If 10 of 8 can be solved free of charge and no one wants to pay, stop. |
+| 06 | Completion of the first approved fee test. The number of lines and the movement of each category prior to acceptance confirm that the line remains blank. | Leave the status of the unidentified payments, the minutes of delivery, the number of manual judgments and errors. |
+| 07 | Check the buyer ' s origin, channel time and cause of failure. The only channels available are missing and cannot be duplicated. | Fewer than 6 valid offers and spent 3 hours getting visitors, failed to mark the channel and stopped the current entrance. |
+| 08 | 15 quotations were filled with the second approved channel. Follow-up examples are treated according to the same rules, recording whether the counterparty opens independently. | If the store is required to be authorized, to upload customer information or to pay for Platform balances, the order must be refused. |
+| 09 | Completing 20 quotations, maintaining the same price without discount conversion. If the amount is not sufficient to record the shortfall. | Mark 20 home net payment, rejection, outstanding. Not recorded in the accounts shall be counted as paid. |
+| 10 | A response is sent within two working days to review whether the referral is submitted on a case-by-case basis. Find out what kind of anomalies are recurring. | Cumulative delivery, support, repatriation and refund. Late new sheets must have a full observation window. |
+| 11 | The second batch was handled independently by the user on another day. A new document is needed to record whether manual work is still required. | Distinguishing between new to the price list, second historical batch playback and same document presentation. The latter is not reused. |
+| 12 | Check whether the second action resulted in a real move, such as checking with suppliers on an abnormal list or confirming non-modification. | Only anonymous outcome categories. Second purchases are recorded separately and no free review is considered a continuation fee. |
+| 13 | Net actual receipts, refunds, full time spent in person, median delivery and maximum once. | Contributions are calculated on a practical basis. Identify the outstanding, pending or unobserved orders. |
+| 14 | Do not move the threshold based on three types of storage result that are preset for success, failure or insufficient information. | Tests continue only manually after the standards have been met. Waiting for a new batch of secondary alternate observation windows cannot be replaced by historical replay. |
 
-**继续人工服务**需同时达到20份有效报价、3家陌生且已验收净付、2家完成不同批次的第二次使用，其中至少1份为自然到来的新批次。至少2家能指出报告让自己做了哪一项决定。每单交付和支持中位≤45分钟、完整 CAC≤£25、平均首单贡献≥£10，未出现错误自动匹配、泄密或争议未决。若有未到退改截止的订单，结论为暂定。
+**Continue manual services**The 20 valid quotation, the 3 independent, fully paid and accepted orders, and the 2 complete the second use of different batches, at least 1 of which is a new batch of natural arrivals. At least the 2 family can point out which decision the report gave itself. Each single delivery and support medium-sized 45 minutes, complete CAC ≤ £25, average first contribution £10, no automatic matching, leaking or dispute pending. The conclusions are provisional in the case of orders that have not been withdrawn.
 
-**停止或待定。** 20份报价中仅0至1家净付、或扣完整工时平均贡献≤0，停止当前范围。2家付、样本不足、延迟结算或只有历史回放均为证据不足，不开发。新价表按季度到达时，14天里没观察到第二次不能说没有复购，亦不得宣称留存。未付但表示感兴趣不算成功。
+**Stopped or to be determined.** 20Quote only0To1Average contribution of net home payment, or deduction of full working hours0, stop the current range. The 2 payments, the lack of samples, delays in settlement or historical repossessions were not sufficient evidence and were not developed. On arrival of the new schedule on a quarterly basis, 14 did not observe a second non-repurchase or claim retention for days. The outstanding but expressed interest was not a success.
 
-## 02　培训到期表修整　10天
+## 02　Training expiry register　10 days
 
-**假设与目标。** 10至49人团队的培训协调员维护有混合有效期、永久项或免修项的原表。愿意按原版式支付£119，原因是规则可检查且插入新人员不会漏算。免费表能设20门课的周期，另有£24.99的专业表和£4.99月费方案，足以击败简单需求。[E151](https://three60training.com/resources/staff-training-matrix/)、[E152](https://www.simplecertificatetracker.com/employee-certification-tracking) [D078](https://learn.microsoft.com/en-us/answers/questions/5219014/how-to-make-cells-turn-red-after-3-years-from-the)、[D079](https://learn.microsoft.com/en-us/answers/questions/2237321/colour-call-by-future-expiry-date-for-training)、[E093](https://safetypro360.co.uk/guides/training-matrix-template/)、[E120](https://spreadsheetland.com/product/staff-training-records-spreadsheet/)、[D206](https://www.fr.freelancer.com/projects/data-analysis/automated-excel-training-matrix-build)
+**Assumptions and targets.** Training coordinators for the 10 to 49 teams maintain original tables with mixed validity, permanent or no-fix items. The £119 is willing to be paid in its original layout, as the rules allow check and the insertion of new personnel does not miss. The free schedule allows for a cycle of 20 sessions, plus the £24.99 professional chart and the £4.99 monthly fee scheme, which is sufficient to defeat simple demand.[E151](https://three60training.com/resources/staff-training-matrix/),[E152](https://www.simplecertificatetracker.com/employee-certification-tracking) [D078](https://learn.microsoft.com/en-us/answers/questions/5219014/how-to-make-cells-turn-red-after-3-years-from-the),[D079](https://learn.microsoft.com/en-us/answers/questions/2237321/colour-call-by-future-expiry-date-for-training),[E093](https://safetypro360.co.uk/guides/training-matrix-template/),[E120](https://spreadsheetland.com/product/staff-training-records-spreadsheet/),[D206](https://www.fr.freelancer.com/projects/data-analysis/automated-excel-training-matrix-build)
 
-**样本。** 15家合格决策方，先争取2家有明确合作意愿的培训提供机构各邀请5家，再从公开定制任务、获准的工作坊取得5家。目录只证明存在潜在合作角色。禁止向名单批量发信。[E133](https://directory.cpdstandards.com/)、[D202](https://www.my.freelancer.com/projects/automation/employee-training-tracker-spreadsheet)、[E069](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
+**Sample.** 15Qualified decision makers, first2Invitations from training providers with a clear willingness to cooperate5Home, get it from a public custom-made, approved workshop5[GRUNTS].The catalogue only demonstrates the existence of a potential collaborative role. Bulk correspondence to the List is prohibited.[E133](https://directory.cpdstandards.com/),[D202](https://www.my.freelancer.com/projects/automation/employee-training-tracker-spreadsheet),[E069](https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/)
 
-| 日 | 实验动作 | 核查 |
+| Day | Experimental Actions | Verification |
 | --- | --- | --- |
-| 1–2 | 在授权后问最近一次课程变更和最难维护的例外。展示免费表，再收口头规则与空白结构 | 先做5次有效报价。至少3家能说清为什么要保留原表，否则缩小范围 |
-| 3 | 对早期买家演示月底、闰日、缺日期、永久和免修，提出£119同价试单 | 筛掉要法定有效性判断、全员信息或自动投递的任务 |
-| 4–5 | 完成15家报价。争取2家真实付款，在客户环境用新课程和虚构员工验收 | 明示一部门、最多12课、两档预警、一次修改 |
-| 6–7 | 用户不依靠讲解独立新增行和更改课程期限，人工核对异常项 | 不需要采集员工信息。对照负责人认定结果 |
-| 8–10 | 让第3日或更早激活者在至少7天后再完成一次新增或修改 | 较晚激活不足7日的标记未成熟，不能补为成功。核退款与完整工时 |
+| 1–2 | The most recent curriculum changes and the most difficult exceptions to maintain are asked after delegation of authority. Show free tables, then get the rules and blank structures | First make a valid offer for 5.At least the 3 family can explain why they want to keep the original watch, or else narrow it down |
+| 3 | Present £119 equivalent bid for early buyers to demonstrate end of month, date, missing date, permanent and unrecovered | Sift out tasks for statutory validity judgement, full-time information or automatic delivery |
+| 4–5 | Finish the 15 quote. Seeking real payments from 2 families, using new courses and fictional employee acceptance in client environments | Identify a department, up to 12, two sets of alerts, one change |
+| 6–7 | Users do not rely on lectures about independent additions and changes in course duration, manually checking anomalies | There is no need to collect information about employees. The results of the checks against those responsible |
+| 8–10 | Let the 3-day or earlier activating person complete another addition or modification after at least 7 days | The late activation of the mark that does not have 7 days is premature and cannot be added to success. Refund and full hours |
 
-现金上限£55，材料£5、获客£10、渠道及收款£25、不可退预留£15。**成功**须15份报价、2家陌生净付、2家在7天后独立完成新变化、所有约定边界均正确、交付含支持中位≤95分钟、完整 CAC≤£40、平均贡献≥£20。若前5个样本中4个只需免费变色，或15家无人付，停止。若有一次把无效或未知错误标成有效，立即暂停、通知受影响客户的动作须另行授权，未经复验不得继续。只有1家付款或观察期不足属于待定。达标后也只复测另一份不同格式的模板，不做托管系统。
+Cash cap £55, materials £5, successful customers £10, channels and receipts £25, unrefundable £15.**Success**15 quotations, 2 family net payment, 2 family independent of 7 days later, all agreed boundaries are correct, delivery contains medium support 95 minutes, complete CAC ≤ £40, average contribution £20.If 4 of the former 5 sample is only required to change colour free of charge, or the 15 family is not paid for, stop. In one case, invalid or unknown errors were marked as valid, the immediate suspension, notification of the affected customer must be authorized and may not continue without a review. Only 1 family payments or insufficient observation periods are to be determined. Only another template in a different format will be rechecked when the standards are met, rather than as a hosting system.
 
-## 03　按客户格式拆对账表　12天
+## 03　Split the reconciliation by client format　12 days
 
-**假设与目标。** 仍要在月底或每次送货后按下游客户模板重新排版的大陆批发店，愿意一次付¥399换一份可以重复套用的模板。只做按客拆分、笔数金额核验和异常行，拒绝处理会计判断、发票、催收和生产系统接入。[D216](https://s.v2ex.com/t/1050468)、[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad)、[E103](https://www.zbj.com/al/728648.html)、[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)
+**Assumptions and targets.** The continental wholesale shop, which is still to be re-formulated at the end of the month or after each delivery by means of a downstream customer template, is willing to pay ¥399 in one-time exchange for a template that can be replicated. Only splits, amounts verified and unusual are processed, accounting judgements, invoices, collections and access to production systems are refused.[D216](https://s.v2ex.com/t/1050468),[D032](https://apps.apple.com/cn/app/%E7%A7%A6%E4%B8%9D%E8%BF%9B%E9%94%80%E5%AD%98-%E4%BB%93%E5%BA%93%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6/id913781293?platform=ipad),[E103](https://www.zbj.com/al/728648.html),[E094](https://apps.apple.com/cn/app/%E8%AE%B0%E8%AE%A2%E5%8D%95-%E7%94%9F%E6%84%8F%E8%AE%B0%E8%B4%A6-%E9%94%80%E5%94%AE%E7%AE%A1%E7%90%86-%E5%BA%93%E5%AD%98%E7%AE%A1%E7%90%86/id1584822691?platform=ipad)
 
-**样本。** 优先在月末前7至10日，经3家愿意合作的打印、耗材或代账服务点各邀请4家，另在获准展示的档口小组和明确发布需求的站内路径取得8家。20家须过去一月有两次以上相关处理，至少一处客户格式约束，能用代号样例演示。若平台费率或保证金不清楚，不以该渠道报价。[E134](https://rule.zbj.com/ruleshow-0?pid=712)、[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716)、[E136](https://news.zbj.com/newsdetail-8474.html)
+**Sample.** Prioritizes 7 to 10 days before the end of the month, 4 families are invited by each 3 family to work together on printing, materials or account service points, and 8 families are obtained on the routes within the authorized slot groups and stations where the needs are clearly communicated. The 20 family has had to process it more than twice in the past month, with at least one customer format binding and capable of demonstrating it by code. If the Platform rate or bond is not known, it is not quoted in that channel.[E134](https://rule.zbj.com/ruleshow-0?pid=712),[E135](https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716),[E136](https://news.zbj.com/newsdetail-8474.html)
 
-| 日 | 动作 | 必须能观察到 |
+| Day | Actions | It has to be observed |
 | --- | --- | --- |
-| 1–2 | 看最近一次怎样筛客户、处理退货。展示免费开单、月结和模板下载 [E153](https://www.yc620.com/yc/soft/1302.html)、[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html) | 从首5家里确认至少2家有现成工具不能直接满足的版式 |
-| 3–4 | 用两家同货号、一行退货、一行部分发货的虚构例子，给前10家统一报价 | 一种空白模板、500行上限、一个币种、一次调整，客户自己还原名称 |
-| 5–7 | 取得20份报价，争取3家净付。在目标 Excel 或 WPS 版本由客户本地核一批 | 各行去向唯一，分表总金额等于同口径入选合计，异常另列 |
-| 8–10 | 用户在另一日套第二批数据。测试更名、相同货号、分页和退货 | 首批与次批都不串客户，不要求远程接管或手工重新制表 |
-| 11–12 | 核对独立使用、渠道费、返工和未到账 | 计算每个客户的净贡献。第二次用了原样例不算复用 |
+| 1–2 | See how customers are screened and returned recently. Show free billing, month closing and template download [E153](https://www.yc620.com/yc/soft/1302.html),[E155](https://www.yatsoft.com/help/doc/doc6/6.20.html) | Confirm from the first 5 home at least 2 has layouts that cannot be met by a ready-made tool |
+| 3–4 | Using the fictional example of two identical numbers, one line of refunds and one line of partial deliveries, a uniform offer was given to the former 10 family | A blank template, 500 line cap, one currency, one adjustment, client returning name |
+| 5–7 | 20 quotations were obtained for net payment to the 3 family. In target Excel or WPS versions to be verified locally by the client | All lines are the only ones to go, the total amount of the schedule is equal to the sum of the same caliber |
+| 8–10 | Users in another issue set of second batch data. Test change of name, same number, page break and return | First and second batches of customers without requests for remote take-overs or manual rearrangement |
+| 11–12 | Reconciliation of independent usage, channel charges, re-entry and outstanding accounts | Calculate the net contribution of each client. The second time, the original is not repeated |
 
-预算上限¥455，打印和演示¥45、获准渠道¥90、平台和收款¥240、不可退预留¥80。**成功**须20份报价、3家净付、至少2家完成第二批且至少1家使用新发生的业务批次、零串单和不明差异、支持加交付中位≤50分钟、完整 CAC≤£20、首单平均贡献≥£4。若前5家中4家免费解决且无人愿付，或最终0至1家净付、贡献非正、发生任何客户信息混入他表，立即停止。2家付或观察不足待定。达标再仅测第二种模板。
+The budget ceiling ¥455, printing and demonstrating ¥45, approved channels ¥90, platforms and receipts ¥240, unrefundable ¥80.**Success**20 quotations, 3 net payments, at least 2 completes the second batch and at least 1 uses new business batches, zero series and unknown differences, supports delivery of median 50 minutes, complete CAC ≤ £20, first sheet average contribution £4.If the former 5 family 4 is settled free of charge and no one wants to pay, or eventually 0 to 1 net payments, contributions are irregular, and any customer information has been mixed into other forms. The 2 home is either not paid or under-observed to be determined. The second template is only measured for compliance.
 
-大陆平台技术费的两个公开下限不一致。按已设基准成本，约10.8%的总渠道费已接近零贡献，达到£4贡献需要远低于此的费率或更低工时。若平台成本使试验必亏，停止该入口，不转线下规避佣金。
+The two public floors for the technical fees of continental platforms are inconsistent. Based on the established baseline cost, the total channel fee for approximately 10.8% is close to zero, and achieving the contribution of £4 would require much lower rates or lower working hours. If the cost of the platform is such that the test will be lost, the entrance will be stopped and the commission will not be circumvented under the line.
 
-## 共同的停止规则
+## Common rules of cessation
 
-任何授权缺失、请求真实身份资料、需要绕平台、不可控的隐私风险、隐性费用、超预算或质量红线先于营收目标。付款失败、待结算、退款、尚未观察到第二次使用分别记录。只允许在原授权范围内跟进，不设自动提醒或定时任务。
+Any authorization is missing, genuine identity information is requested, the platform needs to be bypassed, uncontrolled privacy risks, hidden costs, over-budget or quality red lines are ahead of target collection. Failure to pay, pending settlement, refund, second use of separate records not yet observed. Only follow-up within the original mandate is permitted, without automatic reminders or scheduled assignments.
 
-[指标、分母和停止线](validation_metrics.md) · [现场访谈与验收](field_guide.md) · [首项完整建议](../strategy/final_recommendation.md)
+[Indicators, denominators and stop lines](validation_metrics.md) · [On-site interviews and acceptance](field_guide.md) · [First complete recommendation](../strategy/final_recommendation.md)

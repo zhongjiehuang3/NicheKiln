@@ -1,35 +1,35 @@
 ﻿attempt,result_key,domain,outcome,treatment,date
-1,cut1.2,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-2,cut1.3,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-3,cut1.4,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-4,cut1.5,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-5,cut1.6,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-6,cut1.7,www.ukworkshop.co.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-7,route2.6,play.google.com,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-8,zhprint.2,apps.apple.com,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-9,zhstore.6,apps.apple.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-10,gpx1.0,forum.prusa3d.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-11,hp1.4,news.ycombinator.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-12,xx5.2,chromewebstore.google.com,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-13,xx7.0,www.youtube.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-14,xx8.0,www.indiehackers.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-15,xx8.4,www.indiehackers.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-16,sely.4,lab.ideafactorys.com,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-17,gt6.0,support.apple.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-18,fx1.0,www.trade-tariff.service.gov.uk,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-19,fx1.0,www.trade-tariff.service.gov.uk,本次未获得可匹配原文的返回，原因未定,本次结果不单独作证,2026-12-12
-20,chuk3.0,www.craftscouncil.org.uk,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-21,hire1.0,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-22,hire1.1,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-23,hire1.2,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-24,hire1.6,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-25,hire1.8,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-26,hire1.11,www.upwork.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-27,zsale2.2,www.shangtuwang.com,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-28,zsale2.3,www.zhihuiji.cn,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-29,geu11.0,ec.europa.eu,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-30,sgleg14.0,sso.agc.gov.sg,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-31,sgleg14.1,sso.agc.gov.sg,阅读工具报错或无法打开,本次结果不单独作证,2026-12-12
-32,revisit.E147.1,apps.shopify.com,阅读工具报错或无法打开,短链接不可读，已用无个人标识的公开分类原页重新核对,2026-12-12
-33,revisit.E147.2,apps.shopify.com,阅读工具报错或无法打开,短链接不可读，已用无个人标识的公开分类原页重新核对,2026-12-12
-34,revisit.E148.1,apps.shopify.com,阅读工具报错或无法打开,短链接不可读，已用无个人标识的公开分类原页重新核对,2026-12-12
+1,cut1.2,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+2,cut1.3,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+3,cut1.4,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+4,cut1.5,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+5,cut1.6,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+6,cut1.7,www.ukworkshop.co.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+7,route2.6,play.google.com,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+8,zhprint.2,apps.apple.com,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+9,zhstore.6,apps.apple.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+10,gpx1.0,forum.prusa3d.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+11,hp1.4,news.ycombinator.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+12,xx5.2,chromewebstore.google.com,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+13,xx7.0,www.youtube.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+14,xx8.0,www.indiehackers.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+15,xx8.4,www.indiehackers.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+16,sely.4,lab.ideafactorys.com,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+17,gt6.0,support.apple.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+18,fx1.0,www.trade-tariff.service.gov.uk,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+19,fx1.0,www.trade-tariff.service.gov.uk,"No return matching originals obtained this time, for unknown reasons",The result is not to testify alone,2026-12-12
+20,chuk3.0,www.craftscouncil.org.uk,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+21,hire1.0,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+22,hire1.1,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+23,hire1.2,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+24,hire1.6,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+25,hire1.8,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+26,hire1.11,www.upwork.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+27,zsale2.2,www.shangtuwang.com,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+28,zsale2.3,www.zhihuiji.cn,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+29,geu11.0,ec.europa.eu,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+30,sgleg14.0,sso.agc.gov.sg,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+31,sgleg14.1,sso.agc.gov.sg,Reading tool is wrong or cannot be opened,The result is not to testify alone,2026-12-12
+32,revisit.E147.1,apps.shopify.com,Reading tool is wrong or cannot be opened,"Short links are not readable, rechecked with unidentified public classification pages",2026-12-12
+33,revisit.E147.2,apps.shopify.com,Reading tool is wrong or cannot be opened,"Short links are not readable, rechecked with unidentified public classification pages",2026-12-12
+34,revisit.E148.1,apps.shopify.com,Reading tool is wrong or cannot be opened,"Short links are not readable, rechecked with unidentified public classification pages",2026-12-12

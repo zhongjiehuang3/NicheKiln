@@ -1,0 +1,4 @@
+﻿opportunity_id,quotes,minimum_paid_for_gate,cash_outlay_gbp,hourly_gbp,gross_profit_expected_gbp,cac_limit_gbp,minimum_first_order_contribution_gbp,effective_max_cac_gbp,planned_acquisition_minutes,ceiling_acquisition_minutes,ceiling_minutes_per_qualified_quote,contribution_at_15min_per_quote_gbp,minimum_payers_at_15min
+SKU,20,3,6,20,39.6650,25,10,25.0000,180,207.00,10.35,4.3317,5
+CERT,15,2,6,20,79.0983,40,20,40.0000,210,222.00,14.80,38.5983,3
+STORE,20,3,5,20,24.3864,20,4,20.0000,165,165.00,8.25,-10.6136,6

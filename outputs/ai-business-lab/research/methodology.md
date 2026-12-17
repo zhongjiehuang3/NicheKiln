@@ -1,55 +1,57 @@
-# 研究口径、去重和可复核性
+# Study calibration, weighting and reviewability
 
-资料截至2026年12月12日。研究问题是哪些重复工作能让一位经营者先用有边界的人工服务换取第一笔外部付款。样本来自公开页，未注册、未联系当事人、未下载客户资料、未绕过登录或限制、未投放。可验证的对象以页面明确显示的事实为限。没有本项目的实际订单。
+[English](methodology.md) · [简体中文](../zh/research/methodology.md)
 
-## 数据从哪里来
+Information as of 2026 year 12 month 12.The question was what duplication of work would allow an operator to first trade for a first external payment with manual services with a boundary. The samples are from the public page, unregistered, uncontacted, undownloaded, not bypassed or restricted, and undelivered. The verifiable object is limited to the facts that are clearly displayed on the page. No actual orders for this project.
 
-1. 先找动作和出错点。用中英文组合“求推荐、怎么批量、重新导入、每月、价格、工作簿”等词，与场景词组合。有产品营销意图的帖子不作强需求。后来按具体工作流补找带预算的任务、替代工具、当前平台说明和反例。
-2. 用公开检索找原页，再打开正文。可定位到主帖、评论、问题记录或委托内容的才入需求表。平台自动摘要、搜索片段、销售页、新闻转载和推广目录不能单独支撑需求。供方定价只在背景表。V2EX、GitHub 和论坛记录可能只是当时版本的求助。
-3. [检索日志](search_log.csv)保存339次关键词检索记录，21次在该接口没有返回条目。返回条目数是工具单次返回量，和搜索量、趋势、需求量无关。直接打开、页内查找和机构数据接口不计入关键词次数。没有付费关键词工具或可复核的 Google Trends 对比序列。
-4. 原始材料按每页一小段可搜索短摘、原始题名或截短题名、公开链接、场景定位保存。标题过长用省略号。只保留复核所需信息，不归档整页、评论用户名、邮件或联系人。链接可能包含公开仓库路径、帖子和商品标识。移除跟踪参数，分页、区域和筛选参数能影响正文的予以保留。动态列表位置会移动。
-5. 阅读副本中380条页面记录均逐项做了短摘和来源匹配。读取行号只是当次文本转换的辅助定位，回查请用片段和日期。Shopify 帖跳过页首自动摘要再核正文。E145 是另一次世界银行公开接口读取并留存[响应](wdi_response.json)，不走网页短摘流程。合计381条来源记录、376个不同链接。五条背景记录与需求共用应用页，功能和价格不重复计作用户需求。
+## Where did the data come from?
 
-## 独立性与统计单位
+1. Let's find action and make mistakes first. Use the words “recommended, batched, re-imported, monthly, priced, workbooks” in Chinese and English, to be combined with scenery. There is no strong demand for posts with marketing intent. Budgeted tasks, alternative tools, current platform descriptions and counter-examples were subsequently replaced by specific work streams.
+2. Open access to the original page and then open the text. It can be located on the main post, comment, question record or commissioning content. The Platform ' s automatic summary, search clips, sales pages, news reproduction and dissemination catalogues cannot support demand alone. Supply-side pricing is provided only in the background table. V2 EX, GitHub and Forum records may be only the help for the current version.
+3. [Search Log](search_log.csv) Saves the 339 keyword search record, and 21 does not return entries at this interface. The number of returns is the number of single returns of the tool, independently of the amount of search, the trend and the demand. The number of keywords is excluded from the direct opening, search and institutional data interface. There is no payment keyword tool or a reversible Google Trends comparison sequence.
+4. Source material is stored in a small section of each page, searchable for short extracts, original or short titles, open links and scene location. The title is too long with an ellipsis. Only the information required for review is retained and no entire page, user name, mail or contact person is archived. Links may include open warehouse paths, posts and commodity identification. Removes the tracking parameters, and the page break, area and filter parameters can influence the retention of the body.dynamic list location.
+5. The 380 page records in the reading copy are itemized and source matches. Reads the line numbers only as a support location for the conversion of subtext, and access is provided by the session and date. Shopify post skips the auto-summarization summary of the header of the page. E145 is another World Bank public interface to read and retain [Response](wdi_response.json), do not follow the web short pick process. Total 381 source records, 376 different links. Five background records shared application pages with demand, and functionality and price were not counted as user needs.
 
-- [226条需求](raw_demand_signals.csv)的统计单位是一个不同公开页面上的一项可定位陈述。每个主题帖最多一条，有的以回复为主，定位栏明确指出。评价列表上每个使用的页面只取一则，并按商店区、日期和短摘区分。多项评价可能属于同一个应用。不能保证跨站账号一定是不同自然人或独立公司。
-- 先按链接、V2EX 主题号、Shopify 主题号、Reddit 帖号、委托路径及原文片段去重，另看正文、同一搬运和任务背景。跨版同帖保留 D009（en1.3），剔除 en1.6。问题转帖保留 D027（ng6.4），剔除 ng6.6。另去除镜像、重复页和没有用户场景的招揽。疑似同一厂商的多份报道不增加独立需求。两名不同经营者表达同类问题可各留一条，聚成一个方向。
-- 每条只有一个主任务，避免跨簇加总。例如“第二家店开业后 CSV 缺数量导致不能打签”归到货配签，不再计作调价。分簇依据是要交付的结果、使用时点和买方，而非同一软件名。相邻场景用于理解边界，不默认每条都需要整套提案。
-- 完整样本有205条B和21条C。按日可定150条，其中13条日期来自与同一首帖短摘对齐的公开索引，未校时区。其余76条只保留可见相对时间、日期片段或空值。三条补自同一公开页的时间戳。最早到2013年，旧资料只说明历史出现。B级中83条可定在2024年1月1日或以后，不把“几个月前”倒算成年月日。
-- [127条严格样本](strict_sample.csv)只取B级、有具体原页日期或同页时间戳、排除索引日期及 Freelancer 的记录。里面7条 P、4条 W、23条 I、7条 N 和86条未知。它是完整样本的子集，不另加。多数原页有自我选择偏差，不可把任一比例当总体需求或购买率。
-- 同一个人可能既抱怨价格又自述付款。优先保留已付陈述，其次明确意向，外包任务单独归类，再按语意区分价格阻力、间接线索和未知。评论中的“值这个价”没有实际付款动作时归间接。币种未写的不补写。中选、托管和到账是三个状态。
+## Independence and statistical unit
 
-## 来源和结论的不同层次
+- [226 requirements](raw_demand_signals.csv) The statistical unit is a positionable statement on a different public page. Each theme sheet has a maximum of one item, some with a response focus and the locator column clearly indicates. Only one page is taken for each page used in the evaluation list, with a distinction between store areas, dates and short summaries. Many evaluations may belong to the same application. There is no guarantee that the cross-site account number must be a different natural person or independent company.
+- Start by placing heavy weights on links, V2 EX theme numbers, Shopify theme numbers, Reddit posts, commission paths and original clips, as well as looking at the text, the same mover and task background. Keep D009 (en 1.3) for cross-platforms and remove en 1.6.Question transposition keeps D027 (ng 6.4) and removes ng 6.6.It also removes mirrors, duplicate pages and outreach without user scenes. Many reports suspected of being from the same manufacturer did not increase the need for independence. The two different operators may express the same problem in one article and one direction.
+- There is only one main task in each, and it does not add together. For example, the “unable to sign because of the lack of CSV after the opening of the second shop” is returned to the stocking and is no longer charged as a price adjustment. The division is based on the result of delivery, the time of use and the buyer, rather than on the same software name. Adjacent scenes are used to understand boundaries, and without default each article requires a full set of proposals.
+- The complete sample is 205 Article B and 21 Article C.150, the date of which 13 is derived from a public index that is briefly matched to the same header, unreadable time zone. The remaining 76 only retains the visible relative time, date segment or empty value. Three times from the same public page. As early as 2013, the old information only shows history.83 in level B can be set at or after 2024, 1 month 1, and " Months Before" is not counted as adult months.
+- [127 strict sample](strict_sample.csv) Only B-level records with a specific original date or page time stamp, excluding index dates and Freelancer are taken. In it are unknown 7 P, 4 W, 23 I, 7 N and 86.It's a subset of the whole sample, not added. Most of the original pages have a self-selection bias, and neither ratio can be considered as total demand or purchase rate.
+- The same person may complain about both the price and the payment. Priority is given to retaining the statements already made, followed by clear intent, with outsourcing tasks classified separately, and then making a symmetrical distinction between price resistance, indirect leads and unknown. The “value this price” in the commentary is indirect when there is no actual payment action. The currency is unwritten. The selection, hosting and entry are in three states.
 
-| 层次 | 如何读 | 不支持什么 |
+## Different levels of sources and conclusions
+
+| Level | How do you read it? | - No support for what? |
 | --- | --- | --- |
-| A 原始机构或供应方原页 | 规则、规格、统计口径、页面标价、报表数字可直接核对 | 产品效果、持续可用、实际成交、适用于某一具体经营者 |
-| B 具体陈述 | 当事人公开叙述、雇主要求、厂商宣称或二手报道，类型另列 | 用户损失真值、当地普遍性、身份和净收入 |
-| C 谨慎使用 | 激励评价、自建推广、年代太久、转述、任务相邻或动机不清 | 不能单独支撑开发或价格决定 |
-| 第三方估算 | 例如机构抽样推算、二手市场报告。保留原口径和期间 | 不能把覆盖人群当付费市场，不能套任意渗透率 |
-| 合理推断 | 多个工作流共同指向一个可试交付，评分和取舍由研究者给出 | 不能说用户已要求全部功能或同意报价 |
-| 商业假设 | 试价、CAC、复购、工时、AI 比例、目标样本、渠道配额与停止线 | 不是实际收入或概率。均在真实试验后替换 |
+| A Original institution or supplier page | Rules, specifications, statistical calibres, page price and report figures can be directly reconciled | Product effects, continued availability, actual transaction, applicable to a particular operator |
+| B. Specific statements | Public accounts, employer requests, vendor claims or second-hand reports, with separate types | Loss of real value, local prevalence, identity and net income of users |
+| C. Use with caution | Incentive evaluation, self-building promotion, too long years of age, retranslation, neighbouring missions or unclear motivations | Can't support development or price decisions alone |
+| Third-party estimates | For example, agency sampling calculations, secondary market reports. Retain original calibre and duration | We can't use coverage as a pay market, we can't use random penetration rates |
+| Reasonable inference | Multiple streams of work point to a trial deliverable, with scores and trade-offs given by researchers | It cannot be said that the user has requested all functionality or agreed to the offer |
+| Commercial assumptions | Test price, CAC, repurchase, hours of work, AI ratio, target sample, channel quota and stop line | It is not real income or probability. Replace with real tests |
 
-## 文件字段
+## File Fields
 
-- [来源台账](sources.jsonl)一行一条，D 对应需求，E 对应价格、政策、统计或渠道。source_id 为稳定外键，source_key 用于回到采集批次，topics 为相关任务或地区。published 允许 null，date_note 必须一起读，retrieved 是检索日。source_type 与 reliability 分别标示对象和强度。excerpt 是原文短摘，经过空白和引号归一。locator 为页内线索，limitations 为不能据此断定的事项。
-- [需求表](raw_demand_signals.csv)含群体、场景、痛点、使用时点或披露频率、当前办法和剩余局限。frequency_context 中“每单”“按月”等是工作触发条件，非已测平均次数。未披露时不补数。limitation 是根据陈述提炼的局限或反证，product_hypothesis 是研究者的设想。market 和 market_basis 是业务语境或商店分区，无地理依据的 EN 和 ZH 分开。不要把使用中文自动归入大陆。
-- [主任务分组](demand_clusters.json)列出全部主需求和直接相关辅助资料。secondary_sources 另有共用的地域和费用资料可从来源台账补查。每个产品的完整六维依据见[机会表](../opportunities/opportunity_database.csv)。CSV 为带 BOM 的 UTF-8，JSON、JSONL 和 Markdown 为 UTF-8，空单元格为未知。按文本读入 ID 和代码，金额小数点为英文句点。
+- [Source desk accounts](sources.jsonl) One line, D Counter-needs, E Counter-price, policy, statistics or channels.source_id is for stabilizing external keys, and source_key is for returning to the collection batch, topics is a relevant task or area. Publicly allowed, date_note must read together, retrieved is Retrieved Day.source_type marks objects and strength separately from relibrity. Excerpt is a short summary of the original text, which is combined with blanks and quotation marks. The locator is a page trail, the opinions are matters that cannot be determined on that basis.
+- [Table of requirements](raw_demand_signals.csv) Include groups, scenes, pain spots, time points for use or frequency of disclosure, current approaches and remaining limitations. The " monthly" for each item in frequency_context is the working trigger, which is not the average of the measured times. No additions are made when not disclosed. The terminisation is based on the limitations or inverses of the description of refining, and product_hypothesis is the concept of the researcher. Malket and market_basis are business settings or store partitions, separated from EN and ZH without geographical justification. Do not automatically include Chinese in the mainland.
+- [Main Task Group](demand_clusters.json) Lists all main needs and directly relevant supporting information.secondary_sources Additional common geographic and cost information can be found in the source desk accounts. The complete six-dimensional basis for each product is available [Table of opportunity](../opportunities/opportunity_database.csv).The CSV is UTF-8 with BOM, JSON, JSONL and Markdown are UTF-8, and the empty cells are unknown. Reads the ID and code by text, and the value decimal is the end of English.
 
-### 付费信号分布
+### Distribution of paid signals
 
-| 代码 | 含义 | 条数 | 边界 |
+| Code | Meaning | Number of bars | Boundary |
 | --- | --- | --- | --- |
-| P | 自述付过相关费用 | 12 | 可能买的是相关系统或上门服务，未见本项目收据 |
-| W | 明确愿付或预算 | 8 | 愿付或小额预算，尚无成交 |
-| T | 公开采购预算或委托 | 22 | Freelancer 面向外包任务，含中选和关闭状态 |
-| I | 间接线索 | 50 | 询价、试用、认可价格或实际采取找替代的动作 |
-| N | 拒付或价格阻力 | 23 | 不接受现价、偏好免费或自建，不等于终身不付 |
-| ? | 未知 | 111 | 不推断为愿付，也不视作拒付 |
+| P | Self-included related costs | 12 | Could have been purchased for systems or door-to-door services, no receipt for this project |
+| W | Express willingness to pay or budget | 8 | The offer or the small budget has not yet been made |
+| T | Public procurement budget or commissioning | 22 | Freelancer For Outsourcing Tasks, including Selection and Closure Status |
+| I | Indirect Thread | 50 | Ask for, test, approve or actually take alternative action |
+| N | Refusal of payment or price resistance | 23 | Non-acceptance of current prices, preference for free or self-building does not amount to a lifetime non-payment |
+| ? | Unknown | 111 | It's not supposed to be a willing payment. It's not considered a refusal |
 
-### 需求原页平台构成
+### Demand for original platform composition
 
-| 公开平台 | 记录数 | 其中B级 |
+| Open platform | Number of records | of which B |
 | --- | --- | --- |
 | Reddit | 58 | 51 |
 | Shopify Community | 33 | 33 |
@@ -73,10 +75,10 @@
 | Google Play | 1 | 1 |
 | Prusa Forum | 1 | 1 |
 | G2 | 1 | 1 |
-| 猪八戒 | 1 | 0 |
+| Pigs! | 1 | 0 |
 
-## 偏差与纠偏
+## Offset and Overlapping
 
-主动检索“困难、替代、贵”会过度采到负面体验。公开英语论坛与可检索的美国软件商店比大陆封闭社群更易访问，后段有意加深了前三项，不宜按样本多少比较中英市场。英语用户没有证据时不划给美国。监管与支付来源按国家分开。平台使用者、采购批准人、应用买单者可能不是同一人。
+The active search of “hard, alternative, expensive” can overtake negative experiences. The Open English Forum and the searchable American software stores are more accessible than the continental closed communities, and the latter paragraph deliberately deepens the first three and does not allow for comparison of the Chinese and British markets by sample. English-speaking users do not pass to the United States when they have no evidence. Regulation is separated from the source of payment by country. The platform user, the procurement approver and the application buyer may not be the same person.
 
-需警惕同业营销伪装成使用咨询、挂价未成交、已修复的旧产品问题、任务范围混杂和动态价格。减轻办法是保留已解决案例、另查免费工具和原生功能，比较去除委托和弱时效的排序。只有有预算职责的陌生人独立使用、按明确范围付费并在第二个有效工作日或批次复用，才升级证据。
+There is a need to guard against the use of peer marketing disguised as consulting, non-negotiable prices, problems with rehabilitated old products, mixed mandates and dynamic prices. The mitigation option would be to retain the resolution of cases, check for free tools and original functions, and to remove the ranking of entrustment and the weak statute of limitations. Evidence is only upgraded if it is used independently by a stranger with budgetary responsibilities, paid in clear range and reused for the second valid working day or batch.

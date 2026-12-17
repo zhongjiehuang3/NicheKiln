@@ -1,43 +1,45 @@
-# 新一轮研究如何保持可比
+# How to keep the new cycle comparable
 
-这套流程供手动复查与再次研究时使用。未安排周期任务。原始快照单独保存，用户试验的匿名数据与公开来源分开。
+[English](next_round.md) · [简体中文](../zh/research/next_round.md)
 
-## 优先解决三个会改变先后顺序的问题
+The process is used for manual review and re-examination. No periodic tasks are scheduled. Original snapshots are kept separately and anonymous data tested by users are separated from open sources.
 
-| 待推翻的假设 | 要找的内容 | 发现后如何处理 |
+## First of all, three issues that change order
+
+| Presumption to be overridden | What to find | What happens when you find out? |
 | --- | --- | --- |
-| 商家愿单独购买调价复核 | 最近一次委托明确只交差异表、例外说明，不需要登录店铺。英文检索词可用 supplier price list reconciliation、change tracking only、without store access | 核对目标是采购成本还是零售价，有无独立使用和成交。若最终都要代写入，降低付费、差异化或获客分 |
-| 小团队愿为原有培训表付费 | 10 至 49 人团队现有工作簿和机构自定义例外。可查 training matrix keep existing format、expiry exemption、add staff without breaking formulas | 免费表是否已满足，买家是否只要提醒服务。若需托管人员信息或判断法定资格，不承接当前范围 |
-| 大陆批发商反复交不同格式的单据 | 按客户指定格式出对账单、按月送货明细套模板、下游拒收 ERP 标准版式 | 当前最贴近的是技术方转述。优先补明确买方、近一次重做成本、同版复用和平台实际费用。软件年费与模板费分开 |
+| Businessmen are willing to buy a single price adjustment review | The most recent assignment was to explicitly submit only the discrepancy forms, exception statements and not the need to log in. English search terms available | The objective of the reconciliation is whether the procurement cost or the retail price is used and traded independently. If you're going to write it down, you'll pay less, you'll divide or you'll get a discount |
+| The small team is willing to pay for the old training forms | Existing working books and agency custom exceptions for 10 to 49 teams. It's not like you're going to have to go to the hospital, but you're going to be able to find out what happened | Whether the free form has been met and whether the buyer simply reminds the service. Not to take over the current range if trust person information or legal qualifications are required |
+| The continental wholesalers have repeatedly submitted documents in different formats | Billing in client-specified format, monthly liner template, standard version of ERP rejected downstream | At present, the closest is the recitation of technology. Priority is given to identifying buyers, the cost of a recent re-engineering exercise, and the actual cost of the same version and platform. Separate software annual fee from template fee |
 
-若某个候选新出现免费等价方案，先看厂商原页、当时版本、限制、价格和用户有没有实际用成。重复新闻、同一应用不同语言上架、开发者征集、求职者提案不增加独立买方计数。
+If a candidate for a new free equivalent scheme emerges, then the manufacturer's original page, current version, restrictions, prices and users are actually used. Repeated news, use of different languages, collection of developers, proposal for job seekers without increasing the number of independent buyers.
 
-## 新建工作副本
+## _Other Organiser
 
-从完整解压目录运行。示例目录名可以自行更改，工具只向不存在的新目录写入，不用网络。
+Runs from a full depressor directory. The example directory name can be changed by itself, and the tool is written only to new directories that do not exist, without a network.
 
 ~~~sh
 python3 tools/rescore.py --out ../next-inputs
 ~~~
 
-先核实再编辑新目录中的三个输入。其他表是派生结果。新批次另保留关键词日志、未成功的访问、阅读时可见的原文和日期，切勿用测试内容填补证据空缺。
+Verify and edit the three entries in the new directory. The other tables are derived results. The new batch also maintains keyword logs, unsuccessful visits, original language and dates visible at reading, and should not use testing to fill evidentiary gaps.
 
-1. **research/sources.jsonl** 每条一行。沿用所有旧 ID 和旧的 source_key。新需求从 D227、背景从 E156 起。用唯一内部键记录新采集批次。严格保留原 URL、名称、公开短摘、工作定位、日期或缺口、检索日、可支持的判断和没验证的内容。原页变化要保留新旧快照。禁止沿用上轮的“比对通过”字样来代表新一次核查。
-2. **research/raw_demand_signals.csv** 每个 D 编号一条且恰好属于一个主任务。复制列名，文本按 UTF-8 保存。来源和需求中的币种、日期、主题、付款码、原文必须相符。B 级具体陈述与 C 级偏弱材料分开。新同类问题只增加分组记录，不能自动增加分数。
-3. **opportunities/opportunity_database.csv** 每个方向一行。按[评分模型](../opportunities/scoring_model.md)修改六个分数、理由和可信度。每个理由带一个或多个实际来源编号，如“〔D225 E146〕”。每组至少一个理由引用本组需求。新组用独立大写英文代号。原有的 rank、total、demand_ids、report 保留作比较，新组这些列可空。原有报告路径会移到复核表，避免新分数指向旧结论。
+1. **research/sources.jsonl** Every line. Follow all old IDs and old source_keys. New demand starts with D227, background with E156.Enter the new batch with the only internal key. Strictly retain original URLs, names, open shorts, job positioning, dates or gaps, search days, supporting judgement and unverifiable content. The original changes are to be kept in the old and new snapshots. It is prohibited to use the words “by contrast” in the last round to represent a new verification.
+2. **research/raw_demand_signals.csv** Each D-numbered article happens to be a primary task. Copy a list, the text is saved by UTF-8.The currency, date, subject matter, payment code, original language of the source and demand must be consistent. B-specific statements are separated from C-deficit material. The new type of issue increases only group records and does not automatically increase scores.
+3. **opportunities/opportunity_database.csv** Each direction in a row. Press [Rating Model](../opportunities/scoring_model.md) Revision of six scores, rationale and credibility. Each reason is numbered by one or more actual sources, such as "〔D225 E146〕”.Each group has at least one reason to cite the needs of this group. The new group uses an independent capital English code. Original rank, total, demand_ids, report to compare and these new columns can be empty. The original reporting path would be moved to the review form to avoid new scores pointing to the old conclusions.
 
-如果一条记录被撤回，先在外部历史快照里保留撤回原因，在本轮分析集合中同步处理对应来源、需求和所有引用。宁可重写理由也不要用一条不相关的新链接补位。
+If a record is withdrawn, the reasons for the withdrawal are retained in an external historical snapshot and the corresponding sources, needs and all references are processed simultaneously in this round of analysis. It is better to rewrite the reason than to fill it with a new and unrelated link.
 
-## 重算与复盘
+## Recount & Duplicate
 
 ~~~sh
 python3 tools/rescore.py --project ../next-inputs
 python3 tools/rescore.py --project ../next-inputs --out ../next-review
 ~~~
 
-省略 --out 时只显示排序。默认近期下限固定为 2024-01-01，便于与首轮比较。要改变下限，用 --recent-since 和实际 ISO 日期单独重跑，不能只更新某个方向的窗口。
+Only sorting is shown when --out is omitted. Default to fix the lower limit for the near term to 2024-01-01, which is easy to compare with the first round. To change the lower limit, rerun with --recent-since and the actual ISO date alone, you cannot simply update a window in one direction.
 
-- 输出保持研究和机会两个子目录。除三个基础表，另写严格样本、分组 JSON、敏感性表和 opportunities/review_queue.csv。复核清单记录上轮排名、分数、增减的 D 编号、新排名和需要人工确认的状态。只改了旧原文、价格、E 资料或评分理由时，仍要做逐字段版本比较。
-- 新表的总分门槛与综合可信度分开。总分达 80 且可信度低于中上会单列暂缓。分数始终不授予真实验证、收款或开发权限。研究者必须核浏览上下文、重复账号、营销利益、免费反例、实际渠道与技术责任。工具不会自动判断语义。
-- 若新的前十有变化，再补独立报告、渠道条件和财务三组参数。已有模型可通过原来的[复算工具](../tools/recalculate.py)指定 --input 和 --output 新路径。新分组与旧工作簿不能自动同步。三个试验的阈值只适用于原报价，不能直接套用新产品。
-- 发布新的**内部快照**前，核对每项引用和日期、记录所有改判、更换摘要和校验清单。首轮 [validate.py](../tools/validate.py) 只用于原始快照。研究没有授权任何公开发布。
+- The output maintains two subdirectories of research and opportunity. In addition to the three base tables, a strict sample, JSON, sensitivity table and opportunites/review_queue.csv are written separately. The review list records the previous round of rankings, scores, D numbers added or subtracted, new rankings and states requiring manual confirmation. Only the old text, price, E information or scoring reasons are changed to allow for a field-by-field comparison.
+- The overall threshold for the new table is separated from comprehensive credibility. The total score is 80 and the credibility is less than a single CMB suspension. Scores never give genuine authentication, collection or development permission. Researchers must check the context, repeat accounts, marketing benefits, free counter-measures, physical channels and technical responsibilities. Tools do not automatically judge semantics.
+- In the event of a change in the first ten, the three sets of parameters for independent reporting, channel conditions and finance would be added. There are models that can be used in the original [Recovery Tool](../tools/recalculate.py) Specifies a new path for --input and --output. New groups are not automatically synchronized with old workbooks. The thresholds for the three tests were only applicable to the original offer and could not be applied directly to new products.
+- Release new**Internal Snapshot**Each reference and date is checked, all revision is recorded, summaries are replaced and the checklist is verified. First Round [validate.py](../tools/validate.py) Only for raw snapshots. The study did not authorize any public publication.

@@ -1,41 +1,43 @@
-# 如何解读100分
+# How to interpret 100 minutes
 
-以当前最小交付物为对象，对个人经营者的优先顺序作判断。加总六个整数。相同总分先看原始付费分、再看需求分，仍相同按代号字母排序。两项只差一两分时不宜据此下注。评分没有统计置信区间，也不是成交概率。未做用户访谈或收款，没有方向能称为已验证盈利。
+[English](scoring_model.md) · [简体中文](../zh/opportunities/scoring_model.md)
 
-| 维度 | 评分锚点与上限 |
+The individual operator ' s priority is judged against the minimum present delivery. Add a total of six integers. The same total points are followed by the original fee points and the demand points, which remain in alphabetical order. It is not appropriate to place a bet on the basis of two points short of one or two. Ratings do not measure confidence gaps or the probability of a deal being made. No user interviews or collections and no direction can be described as proven profit.
+
+| Dimensions | Rating anchor points and ceilings |
 | --- | --- |
-| 需求 25 | 0–9 仅设想，10–14 少数具体例子，15–19 多件可重现的工作，20–23 多来源且能说出触发、损失或复发，24–25 需目标买家样本实际记录频率和损失。相邻任务不直接增加核心需求。 |
-| 付费 25 | 0–5 无购买线索，6–9 只见选型、拒付或邻近付费，10–14 有询价、明确意向或相邻预算，15–19 有相关自付或多项带预算任务，且考虑时间、范围和低价反例。20–22 需非常接近的多笔可核成交，23–25 需要本项目无补贴付款和复购。 |
-| 获客 20 | 0–7 没有低成本入口，8–11 只见社区或宽泛关键词，12–15 有明确任务词及可接近的许可渠道，16–18 需实测转化和成本，19–20 需可复制转介。版规、拥挤、获客工时均计入。 |
-| 差异 15 | 0–5 免费方案基本覆盖，6–8 仅有细分便利，9–11 仍有具体交接、异常或部署约束可试，12–15 需实测胜过替代、专有渠道或较难模仿的优势。 |
-| 开发 10 | 0–4 重集成或高风险，5–7 有格式、算法或设备长尾，8–9 受限文件或模板即可试，10 已有可靠的可验收实现。本轮不设10分。 |
-| 运维 5 | 分越高负担越低。1 高责任或持续政策维护，2 设备、隐私或重售后，3 需定期复核和有限配置，4 可限定文件交付且无托管，5 有实测低支持记录。 |
+| Requirements 25 | 0–9 I can only imagine10–14 A few specific examples15–19 I'm not sure if I can do this20–23 It's not like it's the same thing as the other people24–25 The actual frequency and loss will be recorded in a sample of the target buyer. Neighboring missions do not directly increase core needs. |
+| Payment 25 | 0–5 has no purchase trail, 6–9 is only optional, non-payment or close payment, 10–14 has a request for quotations, a clear intention or a neighbouring budget, and 15–19 has associated out-of-pocket or multiple budgetary tasks, taking into account time, scope and low price inverse cases.20–22 requires a very close multi-offer, and 23–25 requires no subsidised payments and repurchase of the project. |
+| Received 20 | 0–7 does not have a low-cost portal, 8–11 only sees community or broad keywords, 12–15 has clear mission terms and accessible licensing channels, 16–18 needs realistic conversion and cost, and 19–20 needs copyable referrals. The rules, crowded hours and hours spent on work are included. |
+| Difference 15 | The 0–5 free program is basically covered, 6–8 has only subdivision facilities, 9–11 still has specific interfaces, anomalies or deployment constraints to try, and 12–15 needs to be measured more effectively than alternative, proprietary channels or the advantage of being harder to imitate. |
+| Develop 10 | 0–4 is re-integrated or at high risk, 5–7 has format, algorithms or equipment long tails, 8–9 restricted files or templates are available and 10 is reliable acceptable. This round does not contain 10 fractions. |
+| Transport 5 | The higher the score, the lower the burden.1 High responsibility or ongoing policy maintenance, 2 equipment, privacy or resold, 3 requires regular review and limited configuration, 4 can limit file delivery without hosting, and 5 has measured low support records. |
 
-每个区间内按证据与拟售范围的直接程度、发生频率与损失、反例和可操作性判断，不按帖子数线性加分。六维理由各有可回查出处，技术、成本、差异化和渠道可行性是分析判断。风险已体现在各项分数，不再机械二次扣分。
+Each segment is not allocated points based on the linearity of the entry, as measured by the directness of the evidence and the extent of the intended sale, the frequency and loss, the contrario and the operability. Each of the six-dimensional justifications has a point of return, and technology, cost, differentiation and channel feasibility are analytical judgements. Risks have been reflected in the scores and are no longer subject to mechanical deductions.
 
-## 从分数到决定
+## From fraction to decision
 
-- 80–100 优先进入商业验证。若综合可信度低于中上，先补证。任何分数都不触发开发、注册、投放或真实交易。
-- 65–79 需要补充证据。可以设计低成本对照，先证明存在不能自行解决的重复任务，再考虑收费试验。
-- 低于65 暂时淘汰。只有出现新预算、明确分发优势或实测差距才重开。
-- 有隐私或资质阻碍、必须处理敏感原件、依赖违规获客、无法安全回滚或要求无限支持，即使分高也拒绝该单。免费工具能完成的案例直接退出。
+- 80–100 gives priority to commercial validation. If the consolidated credibility is lower than the upper-middle level, it will be supplemented. No fraction triggers development, registration, placement or real transactions.
+- 65–79 requires additional evidence. A low-cost comparison could be designed to prove the existence of duplicate tasks that cannot be solved by themselves, before a fee test is considered.
+- Less than 65 for temporary phase-out. Only when new budgets emerge, clear distribution advantages or measured gaps are to be reopened.
+- The order is rejected even if it is of high value, because of privacy or qualifications that impedes the handling of sensitive originals, dependence on irregular customers, inability to return safely or demands unlimited support. Cases in which free tools can be completed are withdrawn directly.
 
-## 证据另评
+## Evidence to be evaluated
 
-单条来源按可核对象划 A、B、C，定义见[研究说明](../research/methodology.md)。综合可信度看任务、时间、来源分散度与是否接近购买，不随总分自动升降。
+Individual sources classified by nuclable object A, B, C, as defined [Research notes](../research/methodology.md).The combined credibility depends on the mandate, time, dispersion of sources and proximity to purchase, without automatic rise or fall with the total score.
 
-- **高**要求目标人群、同种交付、不同买家的可核付款与再次使用，本轮均未达。
-- **中上**有多个第一手工作流、近邻委托和公开替代，能定位要检验的特定环节。仍缺同范围的独立成交。
-- **中**有多份具体陈述与商业参照，但付费对象、来源地区、时效或交付范围有明显错位。
-- **中偏低**有可查工作流，独立预算或当前版本证据薄弱，或集中单一平台。
-- **低**案例少、主要为相邻功能、单一社区或作者利益相关，不能支撑购买推断。
+- **High**Neither the current round nor the same type of deliveries, nor the non-payment or re-use by different buyers is required.
+- **Moderately high**There are multiple first-hand work streams, close neighbours and public substitutes that can locate particular points to be tested. There is still a lack of an independent engagement of the same scope.
+- **Moderate**Many specific statements are commercially cross-referenced, but there is a clear mismatch between the object of payment, the area of origin, the period of limitation or the scope of delivery.
+- **Medium Low**There is a searchable stream of work, an independent budget or current version of evidence is weak or a single platform is centralized.
+- **Low**The small number of cases, mainly related to neighbouring functions, a single community or author interests, does not support the presumption of purchase.
 
-## 给排序施压
+## Pressure on sorting
 
-[敏感性结果](sensitivity.csv)采用三个独立的反事实试算，数值是人为压力幅度，未将抽样偏差量化为统计误差。并列保留基准付费分及需求分顺序。
+[Sensitivity outcomes](sensitivity.csv) Three independent counterfacts trials were used, with values being artificial pressure ranges, and sample deviations were not quantified as statistical errors. A parallel list of the base fee lines and the needs rankings is maintained.
 
-1. 去除 Freelancer 预算价值。存在 T 且没有其他 P 或 W 时，付费分上限降到12。有 T 且仍有 P 或 W，付费分超过12的部分最多扣3。没有 T 保持不变。只改变付费维度，渠道价值仍保留。
-2. 近期证据不足。B 级且日期可定在2024年1月1日以后（含当日）的记录少于3扣5，3至4条扣3，其余不动。相对时间不折算。此项对未显示日期的平台较苛刻。
-3. 加重免费替代。原差异化9分以上（含9）扣3，其余扣1，用于检验对人工定制优势过于乐观的情况。
+1. Remove the value of Freelancer budget. When there is T and no other P or W, the maximum fee share is reduced to 12.There is T and there are still P or W, and the fee points exceed 12 by a maximum of 3.There's no T left. Only changes in the dimensions of payment are made, and the value of the channel remains.
+2. Not enough evidence in the near future. Level B and date can be set2024Year1Month1Fewer records after (including) the day3Pull!5,3To4Bind3The rest of you stay still. Relative timing is not subject to commutation. This is more demanding for platforms that do not show dates.
+3. Increased cost-free substitution. Original variance 9 points above 9 button 3 and the rest 1 buttons to test over-optimistic advantages of manual customization.
 
-另提供不依赖相对时间、索引日期、Freelancer 或 C 级线索的[严格子样本](../research/strict_sample.csv)，可用来单独访谈抽样。它仍是便利样本，不能计算付费率。
+Also provide a line that does not depend on relative time, index date, Freelancer or C[Strict subsample](../research/strict_sample.csv), which can be used for individual interviews. It remains a convenient sample and does not allow for the calculation of the rate of payment.

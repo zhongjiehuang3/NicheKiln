@@ -1,162 +1,164 @@
-# 04　到货配签（暂名）
+# 04  Goods receipt labels
 
-研究日 2026-12-12 · LABEL · 北美英语区先测，另查意大利和大陆需求 · [总排名](../rankings.md) · [台账](../../research/evidence_index.md)
+[English](04_LABEL.md) · [简体中文](../../zh/opportunities/detailed_reports/04_LABEL.md)
 
-## 执行摘要
+Research day 2026-12-12 · LABEL · English-speaking North America first detected, and Italian and continental needs checked · [Ranking](../rankings.md) · [Evidence](../../research/evidence_index.md)
 
-**70/100，需要补充证据。综合证据中上。** 第四名。若有固定打印机和纸型的零售伙伴，可做单点付费配置。没有真实试印条件就不做硬件兼容承诺。
+## Executive summary
 
-情景试价 **£49**，基准首单扣除获客后贡献 **£9.83**。这是假设测算，尚无本项目付款。付费与硬件定制重合，难控制远程排障成本。
+**70/100, additional evidence required. In the composite evidence.** Fourth place. Single-point-paying configurations can be made if there are fixed printers and paper-based retail partners. No hardware compatibility commitments are made without a genuine test-print condition.
 
-## A　谁在何时需要它
+Scenario test price **£49**, the baseline is the first one less the client 's contribution **£9.83**.This is a hypothetical calculation, for which no payment has been made. Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers.
 
-面向固定纸型且已具有效条码的小店收货员。按实收量展开标签，先试一页再批打。
+## A Customer and trigger
 
-一张采购单到货只到一部分，营业员需要按实际收到的数量打签，且小价签上仍能读出货号。先生成一页刻度和试印样张，再按确认数量铺满同一种纸。模板的价值在于避免逐个搜索和重复贴错，前提是买家能提供正确的收货数据。
+A pick-up clerk for small shops with fixed paper and valid bar codes. Expand the label on a collection basis, with a single page before a roundup.
 
-## B　需求、频次与买家证据
+A purchase order arrives only in part, the operator is required to sign as much as he or she actually received and the number of the goods is still readable at a small price. The gentleman is given a page and a sample of the specimen, which is then covered by the same paper by the confirmed quantity. The value of the template is to avoid search-by-searching and duplication of errors, provided that the buyer can provide correct data on receipt.
 
-本组有 19 个不同需求原页，19条B级，0条C级。9条B级有2024年起的明确日期，16条进入严格子样本，两者有重叠。相关自述付过费0条、明确愿付或预算1条、公开外包任务3条。不同交付范围不能合并算转化。
+## B Demand, frequency and buyer evidence
 
-有商家从收货后批量打印变成逐行搜索，自述从几分钟拖至数小时。二手店增加库位后，靠数量列决定要印几枚的流程遇阻。美国商户对 Avery 5167 缺货号、另一商户对 DYMO 550 偏印有投诉。它们是不同问题，不应承诺一套模板解决所有设备。[D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663)、[D221](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892)、[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1)、[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4)
+This group consists of 19 original pages, 19 level B, 0 level C.9 level B has a definite date from 2024, and 16 enters a strict sub-sampling, which overlaps. Related self-disbursement 0, express offer or budget 1, open outsourcing 3.Different delivery ranges cannot be combined to calculate conversion.
 
-意大利品牌愿考虑付费但抱怨淡旺季配额，有加拿大商家认可人工调版。一个热敏 ZPL 项目显示中选 A$250，不过包含7×5厘米、203 dpi和工业机型，不代表普通 PDF 能卖同样价钱。[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3)、[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5)、[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation)
+There are businesses that move from bulk printing after receipt to line-by-line searches, claiming to be a few minutes to several hours. With the addition of storage space at the second hand shop, it was decided by quantitative order that several processes would be printed in a blocked condition. U.S. merchants have complaints about the Avery 5167 missing and another buyer's bias against DYMO 550.They are different issues and should not commit to a template for all equipment.[D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663),[D221](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892),[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1),[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4)
 
-### 可核的市场边界
+The Italian brand is willing to consider paying but complains about the light season quota, with Canadian businesses endorsing manual adaptations. A hot-sensitized ZPL project shows the successful A$250, but contains 7 x 5 centimetres, 203 dpi and industrial types, which do not represent a normal PDF for the same price.[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3),[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5),[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation)
 
-Shopify 披露的商户地理结构可以提示美、加等入口，不给出实体店、采购收货流程、纸张规格交集。加拿大统计的1至99人雇主企业涵盖所有行业。[E047](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm)、[E124](https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025) 先在一个耗材渠道计有重复收货且同纸型的店数。区分标签枚数、批次和独立付费门店。
+### Market evidence and limits
 
-## C　对手已经做到了什么
+Shopify discloses a commercial geographic structure that can indicate the United States, plus the equivalent of an entry, without giving the physical store, the procurement process and the cross-section of paper specifications. The 1 to 99 employers ' enterprises, which are measured in Canada, cover all industries.[E047](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm),[E124](https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025) The number of stores with duplicates and the same paper type is counted first in a fuel source. Distinguishing label numbers, batches and independent fee shops.
 
-| 竞品或替代 | 功能与收费 | 评价、限制和切入口 |
+## C Existing alternatives
+
+| Competition or substitution | Functions and fees | Evaluation, restrictions and access |
 | --- | --- | --- |
-| Shopify 与 Avery | 原生应用有多个模板，特定尺寸字段受限。Avery 有免费在线设计 | 特定纸张原生抱怨是真实反例，需核当前版本。固定模板先试原生 [E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels)、[E011](https://bkp-cms.avery.com/software/label-maker/)、[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1) |
-| PrintMyLabels 与 Yanet | 前者每月免费250张，可从采购单等打印。后者免费200张，Pro 含3000张，页面显示约RM33.34/月 | 通用批量功能已经成熟。使用季节性比固定量更关键，具体区域价复核 [E005](https://apps.shopify.com/printmylabels)、[E006](https://apps.shopify.com/yanet-barcode-labels)、[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) |
-| BarcodeMan、ShipEdit 与 LabelSheet | 前者 Pro 页面约A$9.19/月，后两者有免费模板或偏移校准 | 已有人工协助好评，单卖坐标微调理由不足。免费工具先测试，勿假设能支持所有机型 [E007](https://apps.shopify.com/barcode-man)、[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5)、[E009](https://ship-edit.directsales.software/shopify-barcode-labels)、[E010](https://aamirtechs.github.io/labelsheet-barcode/) |
+| Shopify and Avery | There are multiple templates for primary applications, with limitations on specific size fields. Avery has a free online design | Specific paper-based complaints are true counter-feeds and require verification of the current version. Fixed Template First Test Original [E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels),[E011](https://bkp-cms.avery.com/software/label-maker/),[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1) |
+| PrintMyLabels and Yanet | The former are free of charge 250 per month and can be printed from purchase orders etc. The latter is free 200, Pro contains 3000, and the page shows about RM 33.34/ month | Universal batch functions are mature. Use of seasonal versus fixed amounts, region-specific price reviews [E005](https://apps.shopify.com/printmylabels),[E006](https://apps.shopify.com/yanet-barcode-labels),[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) |
+| BarcodeMan, ShipEdit and LabelSheet | The former Pro page is about A$9.19/month, and the latter two have a free template or offset calibration | Manual assistance has been provided for the evaluation and there are insufficient reasons to fine-tune the coordinates. Free tools tested first, without assuming that they support all models [E007](https://apps.shopify.com/barcode-man),[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5),[E009](https://ship-edit.directsales.software/shopify-barcode-labels),[E010](https://aamirtechs.github.io/labelsheet-barcode/) |
 
-只有上述明确引用的原帖属于用户评价。其余功能与价格取自标价页、服务陈述或报道，未购买、未实测。单独的美元符号沿用来源标注，不自动认定币种。区域价会变化。
+Only the above-mentioned explicitly quoted entry is for user evaluation. The remaining functions and prices were derived from price sheets, service statements or reports, and were not purchased and not measured. A separate dollar symbol is marked from the source and is not automatically recognized as a currency. Regional prices change.
 
-## D　如何收费
+## D Pricing
 
-£49 含一种纸、一种打印路径、一个数据样式和一次偏移调整。高于免费设计的溢价只来自实测校准和收货数量控制。复杂 ZPL 和图形设计另属工程，超范围退回。[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation)、[E010](https://aamirtechs.github.io/labelsheet-barcode/)
+£49 contains a paper, a print path, a data style and a one-off adjustment. The premium above the free design is derived only from measured calibration and volume control. Complex ZPL and graphic design is a separate project, which goes back in range.[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation),[E010](https://aamirtechs.github.io/labelsheet-barcode/)
 
-| 方式 | 适用判断 |
+| Modalities | Application of judgement |
 | --- | --- |
-| 一次性 | 固定规格一次校准。 |
-| 月度订阅 | 不按月锁住少量商户。 |
-| 年度订阅 | 只有分店持续新增设备才评估年包。 |
-| 免费增值 | 免费给一页刻度测试方法。 |
-| 按用量 | 新纸型另收一次，避免按枚计费。 |
-| 企业授权 | 耗材店可按纸型授权，但要明确驱动售后归属。 |
+| One-time | Fixed specifications for one calibration. |
+| Monthly Subscriptions | A small number of businesses are not locked on a monthly basis. |
+| Annual Subscriptions | The annual package is only assessed if the branch has continued to add additional equipment. |
+| Free value added | A one-page scale test is given free of charge. |
+| By Usage | New paper is collected separately to avoid billing. |
+| Business authorization | The waste shop may be authorized by paper, but it must be clearly driven to the end of the sale. |
 
-## E　单位经济与压力测试
+## E Unit economics and stress tests
 
-**同一试价 £49，每笔以英镑计。以下全部是待测假设。** 以可获批的英国直收主体为假设，基准用英国标准卡费用。保守档5%为压力参数，不能当作公开费率。[E050](https://stripe.com/gb/pricing)直收假设平台抽成为0、运行时 API 为0。接单平台另算，不能据此承诺到账。
+This is a price test at GBP 49. The estimates below use GBP throughout. No order has been placed.
 
-| 情景 | 付费 / 有效报价 | 获客总分钟＋现金 | 交付＋支持分钟/人 | 预留退款 | 支付率＋每笔固定 | 每单基础设施 | 年内额外订单/人 |
+| Scenario | Buyers / quotes | Acquisition minutes + cash | Delivery + support minutes | Refund reserve | Payment rate + fixed fee | API + variable infrastructure | Extra orders per buyer |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | 1/20 | 270＋£15.00 | 70＋60 | 10% | 5%＋£0.20 | £0.80 | 0 |
-| 基准 | 3/20 | 150＋£6.00 | 25＋25 | 5% | 1.5%＋£0.20 | £0.45 | 0.15 |
-| 乐观 | 5/20 | 110＋£0.00 | 15＋10 | 2% | 1.5%＋£0.20 | £0.20 | 0.35 |
+| Downside | 1/20 | 270 + £15.00 | 70 + 60 | 10% | 5% + £0.20 | £0.80 | 0 |
+| Base | 3/20 | 150 + £6.00 | 25 + 25 | 5% | 1.5% + £0.20 | £0.45 | 0.15 |
+| Upside | 5/20 | 110 + £0.00 | 15 + 10 | 2% | 1.5% + £0.20 | £0.20 | 0.35 |
 
-| 情景 | 每单支付费 | 客服人工 | 完整 CAC | 毛利 / 毛利率 | 12月毛利 LTV | 首单贡献 |
+| Scenario | Payment fee | Support labour | Full CAC | Gross profit / margin | 12-month gross profit LTV | First-order contribution |
 | --- | --- | --- | --- | --- | --- | --- |
-| 保守 | £2.65 | £20.00 | £105.00 | −£2.68 / -6.1% | −£2.68 | −£107.68 |
-| 基准 | £0.94 | £8.33 | £18.67 | £28.50 / 61.2% | £32.77 | £9.83 |
-| 乐观 | £0.94 | £3.33 | £7.33 | £38.55 / 80.3% | £52.04 | £31.22 |
+| Downside | £2.65 | £20.00 | £105.00 | −£2.68 / -6.1% | −£2.68 | −£107.68 |
+| Base | £0.94 | £8.33 | £18.67 | £28.50 / 61.2% | £32.77 | £9.83 |
+| Upside | £0.94 | £3.33 | £7.33 | £38.55 / 80.3% | £52.04 | £31.22 |
 
-每月服务器或文件托管预算 £6.00，固定维护 4 小时折 £80.00。开发按 32 小时及新增现金 £40.00 计，共 £680.00，按6个月回收。经营固定成本加开发分摊后每月 £199.33。
+Base monthly hosting is £6.00. Maintenance labour costs £80.00 per month. The model amortises £680.00 of development costs over six months. Total monthly fixed costs including this allocation are £199.33.
 
-| 情景 | 现金 / 经营 / 含开发回收（月付费人数） | 月产能上限 | 全成本打平 | 多30分支持后首单 | CAC翻倍后首单 |
+| Scenario | Break-even buyers per month (cash / operating / full) | Monthly capacity | Full break-even | Extra 30 min of support | Double CAC |
 | --- | --- | --- | --- | --- | --- |
-| 保守 | 1 / 无解 / 无解 | 14 | 不可达 | −£117.68 | −£212.68 |
-| 基准 | 1 / 9 / 21 | 57 | 可达 | −£0.17 | −£8.84 |
-| 乐观 | 1 / 3 / 7 | 122 | 可达 | £21.22 | £23.89 |
+| Downside | 1 / No solution / No solution | 14 | Infeasible | −£117.68 | −£212.68 |
+| Base | 1 / 9 / 21 | 57 | Feasible | −£0.17 | −£8.84 |
+| Upside | 1 / 3 / 7 | 122 | Feasible | £21.22 | £23.89 |
 
-以£20/小时计自身工时，首单贡献扣获客，毛利 LTV 不扣获客。无复购时 LTV 就是首单毛利。基准价格下调20%后首单 £0.67，工时改按£30后为 −£6.84。产能是每月100小时下的理想上限。无解表示每增加一名新客也不能补固定费。详见[输入](../../strategy/scenario_inputs.csv)、[30个结果](../../strategy/financial_scenarios.csv)及[公式](../../strategy/business_model.md)。
+The model values labour at £20 per hour. First-order contribution includes acquisition. Gross profit LTV excludes acquisition and equals first-order gross profit when no one buys again. A 20% price cut gives a first-order contribution of £0.67. Changing labour to £30 per hour gives −£6.84. See [scenario inputs](../../strategy/scenario_inputs.csv) and [calculations](../../strategy/financial_scenarios.csv).
 
-## F　最小交付与技术可行性
+## F Minimum deliverable and technical feasibility
 
-验证正整数份数、编码字段和标签合计。以 A4 或 Letter 中的一种为准，保留剩余空位，先打印一页，客户用尺量偏移并扫码，再锁定模板。没有条码授权的商品不代编官方编号。
+Verifys the sum of positive integer numbers, coded fields and labels. Keeps the remaining empty slots, selects the A4 or Letter, first printing a page, and then swipes the client by weight and then locks the template. Goods without bar code authorization are not officially numbered.
 
-中等。后续可用 Python 和 PDF 库生成定尺寸文本与既有条码，用毫米表达位置。以合成数据回归行列偏移，人工核对缩放。首轮不写打印驱动、不索取店铺授权，不上架。若需跨国标签法规保证则拒绝。[E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels)、[D100](https://community.shopify.com/t/retail-barcode-labels/420983)
+Medium. The Python and PDF libraries can then be used to generate a fixed-size text and an existing bar code, with the position expressed in mm. Reconverts the zooming by re-entry of composite data. The first round does not write a print drive, does not require a shop licence and does not fit. If a cross-border label is required to guarantee it, it is denied.[E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels),[D100](https://community.shopify.com/t/retail-barcode-labels/420983)
 
-若补证通过，首个可重复交付版本按 **32小时** 估，按每天6个有效小时向上取整约6个工作日。现金和时间见上表。只含受限版本和必要测试，不含资质审批、客户等待或商店发行。首笔人工试验不需要先投入这笔开发。
+The first delivery version is duplicated by **32 hours** Estimated to be an entire 6 working day at 6 hours per day. Cash and time are shown in the table above. Only restricted versions and necessary tests are included, excluding qualification approval, customer waiting or shop distribution. The first manual test does not require this development.
 
-**AI 分工**　45–60% 的开发与文档工时可尝试交给 AI 起草，再由人复核。属于任务拆分假设，未测节省率，不从成本里扣除。可用于生成校准样式、合成多变体、检查覆盖与错位。只使用虚构材料。
+**AI Division of labour**　45–60% development and document time can be tried for AI drafting and then reviewed. Under the mission split assumption, no savings are measured and not deducted from the cost. This can be used to generate calibration styles, synthesize multivariate, check overlay and error. Only fictional materials are used.
 
-**人的职责**　用户在真纸上打印扫码，经营者确认人工可读性和累计偏移。
+**Human responsibilities**　The user prints the scan on the paper, and the operator confirms manual readability and cumulative deviation.
 
-## G　从一位买家到一百位使用者
+## G From one buyer to 100 users
 
-以下均为待授权的配额假设，未联系任何机构或用户。不把名录、粉丝和曝光计作客户。激活指不同目标业务或个人独立用一份有代表性的样本完成关键任务，另记付款。100人的配额为新的规模检验设计，不与前10人相加。
+The following are the quota assumptions to be authorized, and no agency or user has been contacted. The directories, fans and exposures are not counted as clients. Activation means that different target operations or individuals perform critical tasks independently of a representative sample and record payments separately. The 100 quota is designed for the new scale test and does not add to the former 10.
 
-### 获得第一个付费客户
+### Acquiring the first paying customer
 
-让一个有稳定纸材的收货员先用免费模板复现问题。确实要反复修份数且能提供实测偏移，再报一次配置费。无可用打印机则不收款。
+The problem of having a reliable paper receiver recreate the problem with a free template. It is true that the number of copies will be repeated and will provide a realistic deviation, with a further presentation of the configuration fee. Printers are not available and are not paid for.
 
-### 首批10个使用者
+### First 10 users
 
-试由2家同意演示的耗材零售商各取得3个自愿门店，再用获准的具体印刷任务找4个。先只接一种纸型，记录试印合格率、耗纸与支持分钟。[D207](https://www.freelancer.com/projects/excel/product-label-creation-printing)、[E074](https://community.shopify.com/guidelines)
+The 2 retailers who have agreed to the demonstration have each obtained 3 voluntary stores, and have access to 4 for specific printing assignments that are approved. Only one type of paper will be added to the list, which will record the test printing pass rate, paper consumption and support minutes.[D207](https://www.freelancer.com/projects/excel/product-label-creation-printing),[E074](https://community.shopify.com/guidelines)
 
-### 100人的渠道试算
+### Channel model for 100 users
 
-实测同一版式可复用后，让10家耗材商各转介7家新店，另用3个机型与标签规格说明各验证10家。必须看第二次到货时能否自行打印。转介费用需纳入获客成本。
+When the same layout is measured to be reusable, 10 wasters are referred to each 7 shop and 3 machine models and label specifications are used to verify each 10 home. It is important to see whether the second arrival can be printed on its own. Referral costs need to be factored into the cost of receiving clients.
 
-### 搜索、短视频和分享
+### Search, short video and referrals
 
-按 Avery 5167 SKU missing、received quantity labels 等词做帮助页。短片能演示刻度对齐与标签枚数。耗材商可共享空白试印页，不能传播买家库存。低成本增长依赖能重复配置，无须先投广告。
+Use the Avery 5167 SKU missing, received Quantity labels as help pages. The short film shows the number of scale alignments and labels. The material consumer can share blank trial pages and cannot disseminate buyers ' stocks. Low-cost growth depends on reconfiguration, without advertising.
 
-## H　最有力的否决理由
+## H The strongest reason to veto
 
-- 平台增加采购单打印即可削弱差距，现成免费工具也可能已足够。若受访者多数只需一次调缩放，停止。[E005](https://apps.shopify.com/printmylabels)、[E010](https://aamirtechs.github.io/labelsheet-barcode/)
-- 不一致的设备会触发无限排错。打印机不在已验证名单、目标是工业指令或要求法定标签合规时拒单。
-- 贴错或码不可读可能产生退货。试印必须由门店扫码验收，验收前不批量生成。含地址的物流面单不属于本项。[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247)
+- The Platform ' s increased printing of purchase orders could reduce the gap, and available free tools might be sufficient. If the majority of respondents need only be scaled up once, stop.[E005](https://apps.shopify.com/printmylabels),[E010](https://aamirtechs.github.io/labelsheet-barcode/)
+- Inconsistent equipment triggers infinity errors. Printers do not refuse to sign a certified list when the target is an industry directive or a statutory label compliance requirement.
+- The mislabelling or unreading of codes may result in the return of goods. Test prints must be coded and accepted without bulk generation before acceptance. A logistics sheet with an address does not belong to this subparagraph.[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247)
 
-**继续或停止**　先在一种纸型找5家反复收货门店。至少2家愿付£49，均通过下一批无帮助复印，远程支持中位不超25分钟，且未出现一张错码才复议。
+**Continue or stop**　We'll start with the 5 house in a paper shop. At least the 2 family is willing to pay £49, which will support the medium of 25 by the next unhelpful photocopy, remotely and without a miscode.
 
-## 评分复核
+## Rating review
 
-| 维度 | 分数 | 判断及依据 |
+| Dimensions | Fractions | Decision and basis |
 | --- | --- | --- |
-| 真实市场需求 | 21/25 | 采购收货后逐行调数量、缺货号、偏纸和季节配额均有实例 [D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663)、[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1)、[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4)、[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) |
-| 用户付费意愿 | 16/25 | 有条件愿付、按尺寸中选及认可客服，指向专门交付，电子通用版价值较低 [D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3)、[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation)、[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5) |
-| 获客与传播 | 14/20 | 按纸型与机型可精准搜索，耗材商有合作可能，社区推广受限 [D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1)、[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247)、[E074](https://community.shopify.com/guidelines) |
-| 竞争差异化 | 9/15 | 免费坐标校准、现成采购单应用已强，只保留一种纸型的实收数量复核与试印 [E005](https://apps.shopify.com/printmylabels)、[E010](https://aamirtechs.github.io/labelsheet-barcode/)、[E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels) |
-| 开发可行性 | 8/10 | 纸张坐标可固定，但需要用户回传物理偏移结果，不能只看屏幕 [D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4) |
-| 运营维护 | 2/5 | 设备、驱动、纸材和惯用设置容易产生反复支持 [D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247)、[D141](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch) |
+| Real market demand | 21/25 | Examples are the number of incoming purchases, the missing numbers, paper bias and seasonal quotas [D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663),[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1),[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4),[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) |
+| User willingness to pay | 16/25 | Service with conditional offer, selected by size and accepted for specialized delivery, with lower value of electronic generics [D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3),[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation),[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5) |
+| Guests and dissemination | 14/20 | Paper- and machine-based precision search, potential collaboration among material-consuming firms and limited community outreach [D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1),[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247),[E074](https://community.shopify.com/guidelines) |
+| Competition differentiation | 9/15 | Free calibration of coordinates, ready-to-use purchase orders have been strengthened, with only one paper-based volume review and trial printing retained [E005](https://apps.shopify.com/printmylabels),[E010](https://aamirtechs.github.io/labelsheet-barcode/),[E008](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels) |
+| Development feasibility | 8/10 | Paper coordinates can be fixed, but users are required to send back the physical deviation results and not just view screens [D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4) |
+| Operational maintenance | 2/5 | Equipment, drive, paper and inertial settings are easily supported repeatedly [D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247),[D141](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch) |
 
-[统一口径与压力测试](../scoring_model.md) · [完整参数](../../strategy/scenario_inputs.csv)
+[Uniform caliber and pressure tests](../scoring_model.md) · [Full Parameters](../../strategy/scenario_inputs.csv)
 
-## 证据附录
+## Appendix to the evidence
 
-网页检索日均为 2026-12-12。D 为需求原页，E 为背景与约束。无日期页面保留缺口，未倒推发布日期。正文编号直链原页。表中日期可能是评论、更新、观察期或相对显示。原文短摘与定位见[完整台账](../../research/sources.jsonl)。
+The page search day is 2026-12-12.D for original page, E for background and constraints. No date page maintains the gap, and the release date is not pushed backwards. The text is numbered straight through the original page. The dates in the table may be comments, updates, observation periods or relative indications. I'll see you in the originals [Full desk account](../../research/sources.jsonl).
 
-| 原始链接 | 级别与日期 | 可支持的判断 | 边界 |
+| Original Link | Level and date | Supportable judgement | Boundary |
 | --- | --- | --- | --- |
-| [D133 Shopify Community](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663) | B · 2023-07-21 | 采购收货后按实收数量打标。数百行逐一搜索调数，自述从分钟变为小时。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D221 Shopify Community](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892) | B · 2025-06-12 | 开第二店后为新收商品打标。导出表缺数量列，变体在库多件时难决定份数。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D103 Shopify App Store](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1) | B · 2026-07-29 | Avery 5167 标签打印 SKU。自述更新后不能带 SKU，增加错贴风险。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D132 Shopify App Store](https://apps.shopify.com/retail-barcode-labels/reviews?page=4) | B · 2026-01-31 | 小尺寸和珠宝标签。自称方形和价签在特定设备偏印。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D123 Shopify App Store](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) | B · 2025-01-31 | 淡旺季印标。有些月高峰有些月零用量，固定月配额不合适。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D122 Shopify App Store](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5) | B · 2022-09-13（评论末次编辑日） | 定制条码格式。原生应用受限，改装 BarcodeMan 后可用。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D209 Freelancer](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation) | B · 页面显示7个月前 | 特定尺寸多机型打标。需二维码、文字、商标不碰撞且可嵌入系统。 | 付费与硬件定制重合，难控制远程排障成本。仅见公开委托，未核预算执行及雇主地域。 |
-| [E047 美国 SEC · Shopify 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) | A · 2026-02-11（10-K签署日） | 截至2025年底有175国以上数百万商户，美国44%、欧中非31%、亚太澳中16%、加拿大5%、拉美5%。 | 公司披露取整后合计101%，未披露具体任务覆盖，不能相加反算客户数 |
-| [E124 ISED Canada · Key Small Business Statistics](https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025) | A · 2025版，统计期2024年12月 | 加拿大雇主企业中，1–99雇员的小企业1,079,188家，占98.2%。 | 未区分是否使用电商或有合格需求。 |
-| [E008 Shopify Help · Retail Barcode Labels](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels) | A · 未见明确发布日期 | 支持 Avery 5167 等，小尺寸定制受限。Zebra ZSB-LC8 固定左价右码。 | 不能据此断言某具体 SKU 字段今天仍完全不可用 |
-| [E011 Avery Design & Print](https://bkp-cms.avery.com/software/label-maker/) | A · 未见明确发布日期 | 厂商提供免费在线模板与设计。 | 无法证明自定义多字段细小标签都适配 |
-| [E005 Shopify App Store · PrintMyLabels](https://apps.shopify.com/printmylabels) | A · 未见明确发布日期 | 免费每月250张、一个自定义设计，可从 CSV、调拨或采购单打印。页面显示 Scale 月费₩6,614为地区估值。 | 地区换算随时间变动，未实打特定耗材 |
-| [E006 Shopify App Store · Yanet](https://apps.shopify.com/yanet-barcode-labels) | A · 未见明确发布日期 | 免费每月200张，Pro 每月3000张，显示月费 RM33.34 为估值，可购增量。 | 非统一美元定价，不推断实际付款 |
-| [E007 Shopify App Store · BarcodeMan](https://apps.shopify.com/barcode-man) | A · 未见明确发布日期 | 免费可打文本，Pro 含条码、二维码、图片。页显约 A$9.19/月。 | 澳元本地化显示，需按购买地再核 |
-| [E009 ShipEdit](https://ship-edit.directsales.software/shopify-barcode-labels) | B · 未见明确发布日期 | 免费无水印，商品或订单生成标签，支持 SKU、位置微调和 5160，另可免安装粘贴。 | 页面未证实适配 5167 或珠宝耗材，未做设备测试 |
-| [E010 LabelSheet Barcode](https://aamirtechs.github.io/labelsheet-barcode/) | B · 未见明确发布日期 | 页面提供免费 CSV、模板、XY 校准与预览。 | 未实测全部纸型、合规或扫描性能 |
-| [D100 Shopify Community](https://community.shopify.com/t/retail-barcode-labels/420983) | B · 2025-06-25 | 输出法文条码标签。网站已双语，打印仍只有英文，政策解释未核。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D207 Freelancer](https://www.freelancer.com/projects/excel/product-label-creation-printing) | B · 页面显示约1年前 | Excel 转矩形价签。需要有人完成设计和实物打印。 | 付费与硬件定制重合，难控制远程排障成本。仅见公开委托，未核预算执行及雇主地域。 |
-| [E074 Shopify Community · Guidelines](https://community.shopify.com/guidelines) | A · 未见明确发布日期 | 推广限定 Ask and Offer 板，披露关系与费用。禁通用、模板或 AI 生成帖子，禁无共识私联，回复不索联络。 | 板规可变，不能将访问量当可获得名单 |
-| [D137 Shopify Community](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247) | B · 2023-03-06 | 每日大量蝶形价签。应用找不到打印机或多吐标签，不能逐条找货。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [D141 Apple App Store](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch) | B · 2024-12-06 | 调整纸张间距。反馈无法设置间隔，总是错位。 | 付费与硬件定制重合，难控制远程排障成本。身份、发生率、金额与当前版本均未独立复现。 |
-| [E050 Stripe UK · Pricing](https://stripe.com/gb/pricing) | A · 未见明确发布日期 | 英国标准卡1.5%加£0.20，欧盟卡2.5%加£0.20，英国高端卡另档。 | 地区、卡类型、结汇、退款、争议、税费及额外产品不同，开户资格未核 |
+| [D133 Shopify Community](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663) | B · 2023-07-21 | The purchase is followed by the receipt of the goods, which is marked by the amount received. Hundreds of lines search one by one, describing themselves as changing from minutes to hours. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D221 Shopify Community](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892) | B · 2025-06-12 | The second shop was opened and marked for new products. Exports a list of missing numbers, and the variable is difficult to determine when multiple libraries are available. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D103 Shopify App Store](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1) | B · 2026-07-29 | Avery 5167 label printing SKU.Unable to carry SKU after self-upgrade, increasing the risk of misposting. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D132 Shopify App Store](https://apps.shopify.com/retail-barcode-labels/reviews?page=4) | B · 2026-01-31 | Small sizes and jewellery labels. Claim square and price tags are printed off specific equipment. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D123 Shopify App Store](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3) | B · 2025-01-31 | Quiet quarterly markings. Some monthly peaks are used in small quantities, and fixed monthly quotas are not appropriate. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D122 Shopify App Store](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5) | B · 2022-09-13 (last editorial day of comments) | Customizes the bar code format. Native applications are restricted and available after the modification of BarcodeMan. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D209 Freelancer](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation) | B · Page display 7 months ago | A specific size multi-machine type is marked. Two-dimensional code, text, trademark non-crash and embeddable systems are required. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. See only public commission, non-verification budget execution and employer geography. |
+| [E047 USA SEC Shopify 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) | A · 2026-02-11 (10-K signature date) | As at2025At the end of the year175Millions of businesses in the United States44%Europe and Central Africa31%Asia-Pacific Australasia16%Canada5%Latin America5%. | Total 101% after full company disclosure, no specific task coverage disclosed, and no countercounting of clients |
+| [E124 ISED Canada · Key Small Business Statistics](https://ised-isde.canada.ca/site/sme-research-statistics/en/key-small-business-statistics/key-small-business-statistics-2025) | A · 2025 Edition, Statistical Period 2024 Year 12 Month | Small businesses with 1–99 employees in Canadian employers ' enterprises are 1,079,188, or 98.2%. | There is no distinction between the use of electricians or qualified demand. |
+| [E008 Shopify Help · Retail Barcode Labels](https://help.shopify.com/en/manual/sell-in-person/hardware/barcode-printer/retail-barcode-labels) | A · No explicit publication date | Avery 5167 etc. is supported, and small size customization is limited. Zebra ZSB-LC 8 fixed left price right. | No specific SKU field can be assumed to be completely unavailable today |
+| [E011 Avery Design & Print](https://bkp-cms.avery.com/software/label-maker/) | A · No explicit publication date | The manufacturer provides free online templates and designs. | Unable to prove custom multi-field small labels fit |
+| [E005 Shopify App Store · PrintMyLabels](https://apps.shopify.com/printmylabels) | A · No explicit publication date | Free monthly 250 sheets, a custom design that can be printed from CSV, transfer or purchase order. The page shows the Scale monthly fee 6,614 as the area valuation. | Area conversions over time, with no actual input for specific consumption |
+| [E006 Shopify App Store · Yanet](https://apps.shopify.com/yanet-barcode-labels) | A · No explicit publication date | Free of charge 200 sheets per month and Pro 3000 sheets per month, showing monthly fees RM 33.34 as valuations and purchaseable increments. | Non-uniform dollar pricing without extrapolation of actual payments |
+| [E007 Shopify App Store · BarcodeMan](https://apps.shopify.com/barcode-man) | A · No explicit publication date | Free text, Pro with bar code, 2D code, pictures. Page highlights A $9.19/month. | Localized Australian dollars (A$) indicates that re-nuclei are required on purchase grounds |
+| [E009 ShipEdit](https://ship-edit.directsales.software/shopify-barcode-labels) | B · No explicit publication date | Free watermarks, goods or orders generate labels to support SKU, fine-tuning of position and 5160, and without paste. | Page does not confirm fit 5167 or jewellery consumables, no device testing |
+| [E010 LabelSheet Barcode](https://aamirtechs.github.io/labelsheet-barcode/) | B · No explicit publication date | The page provides free CSV, templates, XY calibration and previews. | Uninspected full paper, compliance or scanning performance |
+| [D100 Shopify Community](https://community.shopify.com/t/retail-barcode-labels/420983) | B · 2025-06-25 | Output French barcode labels. The website is bilingual and still printed in English only, with no policy explanation. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D207 Freelancer](https://www.freelancer.com/projects/excel/product-label-creation-printing) | B · Page display about 1 years ago | Excel rectangular signature. Design and physical printing are required. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. See only public commission, non-verification budget execution and employer geography. |
+| [E074 Shopify Community · Guidelines](https://community.shopify.com/guidelines) | A · No explicit publication date | Promotion of the Ask and Offer Board to disclose relationships and costs. Disables generalization, templates or AI generation posts, no consensus private association, and no contact response. | The rules can be changed. We can't treat access as a list |
+| [D137 Shopify Community](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247) | B · 2023-03-06 | A large number of butterflies per day. Applications cannot find printers or overload labels and cannot search for goods article by article. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [D141 Apple App Store](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch) | B · 2024-12-06 | Adjusts paper spacing. Feedback cannot set intervals, always wrong. | Paying overlaps with hardware customization, which makes it difficult to control the cost of remote barriers. Identity, incidence, amount and current version are not reproduced independently. |
+| [E050 Stripe UK · Pricing](https://stripe.com/gb/pricing) | A · No explicit publication date | British Standard Card 1.5% plus £0.20, EU card 2.5% plus £0.20 and British High-end Card to the other. | Different regions, types of cards, remittance, refunds, disputes, taxes and charges and additional products; eligibility to open accounts not certified |
 
-### 本簇全部需求原页
+### All demand original page in this cluster
 
-[D099](https://community.shopify.com/t/issue-with-barcode-not-showing-up-when-i-go-to-print-using-retail-barcode-labels/131032)、[D100](https://community.shopify.com/t/retail-barcode-labels/420983)、[D101](https://community.shopify.com/t/can-we-display-compare-at-price-on-printed-barcode-labels/171949)、[D102](https://community.shopify.com/t/i-need-to-be-able-to-print-a-custom-label-custom-document-and-shipping-label-automated/312842)、[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1)、[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5)、[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3)、[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4)、[D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663)、[D134](https://community.shopify.com/t/native-pos-need-to-match-stocky-before-august-2026-sunset-here-are-the-gaps/615718)、[D135](https://community.shopify.com/t/no-price-on-jewellery-barcode-labels/361437)、[D136](https://community.shopify.com/t/setting-up-a-label-template-for-stocky-using-dymo-450/44226)、[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247)、[D141](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch)、[D142](https://apps.apple.com/cn/app/dlabel%E4%BA%91%E6%A0%87%E7%AD%BE/id1397719437)、[D207](https://www.freelancer.com/projects/excel/product-label-creation-printing)、[D208](https://www.my.freelancer.com/projects/excel/create-small-platform-script-generate)、[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation)、[D221](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892)
+[D099](https://community.shopify.com/t/issue-with-barcode-not-showing-up-when-i-go-to-print-using-retail-barcode-labels/131032),[D100](https://community.shopify.com/t/retail-barcode-labels/420983),[D101](https://community.shopify.com/t/can-we-display-compare-at-price-on-printed-barcode-labels/171949),[D102](https://community.shopify.com/t/i-need-to-be-able-to-print-a-custom-label-custom-document-and-shipping-label-automated/312842),[D103](https://apps.shopify.com/retail-barcode-labels/reviews?page=1&ratings%5B%5D=1),[D122](https://apps.shopify.com/barcode-man/reviews?page=5&ratings%5B%5D=5),[D123](https://apps.shopify.com/yanet-barcode-labels/reviews?ratings%5B%5D=3),[D132](https://apps.shopify.com/retail-barcode-labels/reviews?page=4),[D133](https://community.shopify.com/t/how-can-i-efficiently-print-barcode-labels-for-received-po-items-on-shopify-pos/234663),[D134](https://community.shopify.com/t/native-pos-need-to-match-stocky-before-august-2026-sunset-here-are-the-gaps/615718),[D135](https://community.shopify.com/t/no-price-on-jewellery-barcode-labels/361437),[D136](https://community.shopify.com/t/setting-up-a-label-template-for-stocky-using-dymo-450/44226),[D137](https://community.shopify.com/t/how-to-print-jewelry-labels-effectively-with-shopify-pos/197247),[D141](https://apps.apple.com/cn/app/%E5%B0%8F%E6%A0%87%E6%89%93%E5%8D%B0/id1467113436?platform=watch),[D142](https://apps.apple.com/cn/app/dlabel%E4%BA%91%E6%A0%87%E7%AD%BE/id1397719437),[D207](https://www.freelancer.com/projects/excel/product-label-creation-printing),[D208](https://www.my.freelancer.com/projects/excel/create-small-platform-script-generate),[D209](https://www.my.freelancer.com/projects/label-design/ZPL-Thermal-Label-Template-Creation),[D221](https://community.shopify.com/t/variant-quantity-no-longer-appears-in-csv-exports/418892)
