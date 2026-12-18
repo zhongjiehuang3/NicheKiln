@@ -1,6 +1,7 @@
 from score import *
-from decimal import Decimal as Dec,ROUND_HALF_UP
-a="""001 O 库存事故发生在导入阶段，未说要比对供应表
+from decimal import Decimal as Dec, ROUND_HALF_UP
+
+a = """001 O 库存事故发生在导入阶段，未说要比对供应表
 002 O 年度改价触发图片问题，未披露旧新比对
 003 O 询问只更改单价时如何保留其余属性
 004 O 确有供应表，但转换格式和逾万货号超过小批范围
@@ -52,47 +53,136 @@ a="""001 O 库存事故发生在导入阶段，未说要比对供应表
 165 S 现能直接拉未结明细，不清楚导出入口
 216 K 提到按每位客户的格式分别生成对账表。来自技术方转述，买方身份和单店频率未知
 217 O 复杂工序和权限的一部分，自动打单不足以支撑此报价"""
-tags={'K':'含核心动作','O':'邻近任务','S':'已有解法或价格反例'}
-M={};rows=[];stats=[]
-focus=order[:3]
+tags = {'K': '含核心动作', 'O': '邻近任务', 'S': '已有解法或价格反例'}
+M = {}
+rows = []
+stats = []
+focus = order[:3]
 for l in a.splitlines():
- i,tag,reason=l.split(' ',2);sid='D'+i
- assert sid not in M
- r=by_id[sid]
- g=r['topics'][0]; assert g in focus
- rec=dict(opportunity_id=g,demand_id=sid,fit_code=tag,reading=tags[tag],justification=reason,payment_code=r['payment_signal'],same_scope_settlement='未核实',source_name=r['source_name'],url=r['url'],published=r['published'],date_note=r['date_note'],retrieved=r['retrieved'],reliability=r['reliability'])
- M[sid]=rec;rows.append(rec)
-assert set(M)==set(x['source_id']for g in focus for x in mix[g])
-putcsv(R/'pilot_evidence_fit.csv',rows)
+    i, tag, reason = l.split(' ', 2)
+    sid = 'D' + i
+    assert sid not in M
+    r = by_id[sid]
+    g = r['topics'][0]
+    assert g in focus
+    rec = dict(
+        opportunity_id=g,
+        demand_id=sid,
+        fit_code=tag,
+        reading=tags[tag],
+        justification=reason,
+        payment_code=r['payment_signal'],
+        same_scope_settlement='未核实',
+        source_name=r['source_name'],
+        url=r['url'],
+        published=r['published'],
+        date_note=r['date_note'],
+        retrieved=r['retrieved'],
+        reliability=r['reliability'],
+    )
+    M[sid] = rec
+    rows.append(rec)
+assert set(M) == set(x['source_id'] for g in focus for x in mix[g])
+putcsv(R / 'pilot_evidence_fit.csv', rows)
+
+
 def lnk(s):
- return '、'.join(link(by_id[x]['source_key']) for x in s.split())
+    return '、'.join(link(by_id[x]['source_key']) for x in s.split())
+
+
 for g in focus:
- t=[x for x in rows if x['opportunity_id']==g]
- co=[x for x in t if x['fit_code']=='K']
- stats.append((label(g),len(t),len(co),sum(z['fit_code']=='O' for z in t),sum(z['fit_code']=='S'for z in t),sum(z['payment_code']=='T' for z in co),sum(z['payment_code'] in ['P','W'] for z in co),lnk(' '.join(z['demand_id'] for z in co))))
+    t = [x for x in rows if x['opportunity_id'] == g]
+    co = [x for x in t if x['fit_code'] == 'K']
+    stats.append(
+        (
+            label(g),
+            len(t),
+            len(co),
+            sum(z['fit_code'] == 'O' for z in t),
+            sum(z['fit_code'] == 'S' for z in t),
+            sum(z['payment_code'] == 'T' for z in co),
+            sum(z['payment_code'] in ['P', 'W'] for z in co),
+            lnk(' '.join(z['demand_id'] for z in co)),
+        )
+    )
+
+
 def citation(t):
- return re.sub(r'\{([DE]\d{3}(?: [DE]\d{3})*)\}',lambda m:lnk(m[1]),t)
+    return re.sub(r'\{([DE]\d{3}(?: [DE]\d{3})*)\}', lambda m: lnk(m[1]), t)
+
+
 def euro(v):
- return ('−' if v<0 else '')+'£'+format(abs(v).quantize(Dec('0.01'),rounding=ROUND_HALF_UP),'.2f')
-def rnd(v,fmt='0.01'):return format(v.quantize(Dec(fmt),rounding=ROUND_HALF_UP),'f')
-inputs=[x for x in getcsv(S/'scenario_inputs.csv') if x['opportunity_id'] in focus and x['scenario']=='基准']
-ceiling=[];tab=[]
+    return ('−' if v < 0 else '') + '£' + format(abs(v).quantize(Dec('0.01'), rounding=ROUND_HALF_UP), '.2f')
+
+
+def rnd(v, fmt='0.01'):
+    return format(v.quantize(Dec(fmt), rounding=ROUND_HALF_UP), 'f')
+
+
+inputs = [
+    x for x in getcsv(S / 'scenario_inputs.csv') if x['opportunity_id'] in focus and x['scenario'] == '基准'
+]
+ceiling = []
+tab = []
 for r in inputs:
- g=r['opportunity_id'];h=Dec(r['owner_gbp_per_hour']);buyers=Dec(r['new_payers']);n=Dec(r['prospects']);cash=Dec(r['acquisition_cash_gbp']);mins=Dec(r['acquisition_minutes'])
- cap,required=map(Dec,{'SKU':(25,10),'CERT':(40,20),'STORE':(20,4)}[g])
- p=Dec(r['local_price'])/Dec(r['local_per_gbp'])
- variable=p*Dec(r['payment_rate'])+Dec(r['payment_fixed_gbp'])+Dec(r['api_gbp'])+Dec(r['variable_infra_gbp'])+p*Dec(r['platform_rate'])
- gp=p*(1-Dec(r['refund_rate']))-variable-h*(Dec(r['delivery_minutes'])+Dec(r['support_minutes']))/60
- maxcac=min(cap,gp-required)
- maxminutes=(buyers*maxcac-cash)*60/h
- capPer=maxminutes/n
- lost=gp-(cash+(n*15)*h/60)/buyers
- a=Dec(15)*n*h/60+cash
- extra=math.ceil(a/maxcac)
- tab.append((label(g),f'{int(buyers)}/{int(n)}',euro(cap),rnd(mins/n),rnd(maxminutes,'1'),rnd(capPer),euro(lost),extra))
- ceiling.append(dict(opportunity_id=g,quotes=n,minimum_paid_for_gate=buyers,cash_outlay_gbp=cash,hourly_gbp=h,gross_profit_expected_gbp=rnd(gp,'0.0001'),cac_limit_gbp=cap,minimum_first_order_contribution_gbp=required,effective_max_cac_gbp=rnd(maxcac,'0.0001'),planned_acquisition_minutes=mins,ceiling_acquisition_minutes=rnd(maxminutes,'0.01'),ceiling_minutes_per_qualified_quote=rnd(capPer),contribution_at_15min_per_quote_gbp=rnd(lost,'0.0001'),minimum_payers_at_15min=extra))
-putcsv(V/'channel_limits.csv',ceiling)
-body="""# 三个试验究竟有多少贴近的证据
+    g = r['opportunity_id']
+    h = Dec(r['owner_gbp_per_hour'])
+    buyers = Dec(r['new_payers'])
+    n = Dec(r['prospects'])
+    cash = Dec(r['acquisition_cash_gbp'])
+    mins = Dec(r['acquisition_minutes'])
+    cap, required = map(Dec, {'SKU': (25, 10), 'CERT': (40, 20), 'STORE': (20, 4)}[g])
+    p = Dec(r['local_price']) / Dec(r['local_per_gbp'])
+    variable = (
+        p * Dec(r['payment_rate'])
+        + Dec(r['payment_fixed_gbp'])
+        + Dec(r['api_gbp'])
+        + Dec(r['variable_infra_gbp'])
+        + p * Dec(r['platform_rate'])
+    )
+    gp = (
+        p * (1 - Dec(r['refund_rate']))
+        - variable
+        - h * (Dec(r['delivery_minutes']) + Dec(r['support_minutes'])) / 60
+    )
+    maxcac = min(cap, gp - required)
+    maxminutes = (buyers * maxcac - cash) * 60 / h
+    capPer = maxminutes / n
+    lost = gp - (cash + (n * 15) * h / 60) / buyers
+    a = Dec(15) * n * h / 60 + cash
+    extra = math.ceil(a / maxcac)
+    tab.append(
+        (
+            label(g),
+            f'{int(buyers)}/{int(n)}',
+            euro(cap),
+            rnd(mins / n),
+            rnd(maxminutes, '1'),
+            rnd(capPer),
+            euro(lost),
+            extra,
+        )
+    )
+    ceiling.append(
+        dict(
+            opportunity_id=g,
+            quotes=n,
+            minimum_paid_for_gate=buyers,
+            cash_outlay_gbp=cash,
+            hourly_gbp=h,
+            gross_profit_expected_gbp=rnd(gp, '0.0001'),
+            cac_limit_gbp=cap,
+            minimum_first_order_contribution_gbp=required,
+            effective_max_cac_gbp=rnd(maxcac, '0.0001'),
+            planned_acquisition_minutes=mins,
+            ceiling_acquisition_minutes=rnd(maxminutes, '0.01'),
+            ceiling_minutes_per_qualified_quote=rnd(capPer),
+            contribution_at_15min_per_quote_gbp=rnd(lost, '0.0001'),
+            minimum_payers_at_15min=extra,
+        )
+    )
+putcsv(V / 'channel_limits.csv', ceiling)
+body = """# 三个试验究竟有多少贴近的证据
 
 2026年12月12日 · 反向审查 · 仅审前3名，结论适用于当前交付范围
 
@@ -134,9 +224,28 @@ CHANNEL
 
 [完整评分](rankings.md) · [实验边界](../validation/top_3_experiments.md) · [决策说明](../strategy/final_recommendation.md)
 """
-body=body.replace('FIT',table(['方向','组内','含核心动作','邻近','反例','核心中 T','核心中 P 或 W','含核心动作的原页'],stats)).replace('CHANNEL',table(['方向','假设净付 / 报价','净付 CAC 上限','计划分钟 / 份','全批最多分钟','平均最多分钟 / 份','每份15分钟时单客贡献','此时至少净付'],tab))
-write(O/'red_team.md',citation(body))
+body = body.replace(
+    'FIT',
+    table(
+        ['方向', '组内', '含核心动作', '邻近', '反例', '核心中 T', '核心中 P 或 W', '含核心动作的原页'], stats
+    ),
+).replace(
+    'CHANNEL',
+    table(
+        [
+            '方向',
+            '假设净付 / 报价',
+            '净付 CAC 上限',
+            '计划分钟 / 份',
+            '全批最多分钟',
+            '平均最多分钟 / 份',
+            '每份15分钟时单客贡献',
+            '此时至少净付',
+        ],
+        tab,
+    ),
+)
+write(O / 'red_team.md', citation(body))
 for g in focus:
- print(g,Counter(x['fit_code'] for x in rows if x['opportunity_id']==g))
+    print(g, Counter(x['fit_code'] for x in rows if x['opportunity_id'] == g))
 print(tab)
-

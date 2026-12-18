@@ -1,7 +1,9 @@
 from score import *
 from financial import *
+
+
 def recommend():
- d="""# 第一项决定　先卖一次供货调价复核，暂不开发完整产品
+    d = """# 第一项决定　先卖一次供货调价复核，暂不开发完整产品
 
 2026年12月12日 · 待授权的商业验证 · 没有启动交易
 
@@ -104,11 +106,45 @@ MILESTONE
 按基准情景，新客每人合计占用1.75小时，另有每月2小时固定维护，假设每月可投入100小时，最多56名。对应票面£3,304，扣掉获客、变动和固定成本及开发摊销的模型余额约£889.91。**£1,000票面月收入与£1,000月贡献是两个不同目标。** 按这个服务价格，每月£10,000不在当前产能内。下一步应验证让机构买多店服务、缩短每单工时或提高净贡献，不能靠外推固定成交率。这里没有收入保证。
 
 [试验记录口径](../validation/validation_metrics.md) · [现场手册](../validation/field_guide.md) · [首项专题](../opportunities/detailed_reports/01_SKU.md)"""
- second={'CERT':'先确认对方接受规则责任边界，不索取员工资料。','STORE':'只在有低费率渠道和既定版式时补证。','LABEL':'需要真实设备和纸张，偏一次支持就会吃掉利润。','CRAFT':'免费联动已成熟，旧表迁移还会面对免费导入。','PICK':'定制字段不完整会造成漏制或重复。','RENT':'专业上门的价值难替代，基准为负。','MIG':'私人图库支持成本和数据损失风险过高。','JOB':'廉价买断强，团队协作缺口超出个人工具。','PAY':'89人的全成本打平数超过模型48人的月容量。'}
- tab=table(['顺序与专题','分数','不先做的原因','基准首单贡献'],[(f"[{cand[g]['rank']} {label(g)}](../opportunities/detailed_reports/{filename(g)})",cand[g]['total'],second[g],money(fm(g)[1][1]['first_order_contribution_gbp'])) for g in order[1:10]])
- mi=[]
- for amount in [100,1000,10000]:
-  mi.append((f'£{amount:,}',math.ceil(amount/59),math.ceil(amount/56.05),math.ceil((amount+46+320/6)/17.665)))
- mi=table(['每月目标','按票面收入需新客','扣预计退款后收入需新客','若目标为全成本后余额需新客'],mi)
- write(S/'final_recommendation.md',cite(d.replace('RANKTABLE',tab).replace('MILESTONE',mi).replace('；','。')))
-if __name__=='__main__':recommend()
+    second = {
+        'CERT': '先确认对方接受规则责任边界，不索取员工资料。',
+        'STORE': '只在有低费率渠道和既定版式时补证。',
+        'LABEL': '需要真实设备和纸张，偏一次支持就会吃掉利润。',
+        'CRAFT': '免费联动已成熟，旧表迁移还会面对免费导入。',
+        'PICK': '定制字段不完整会造成漏制或重复。',
+        'RENT': '专业上门的价值难替代，基准为负。',
+        'MIG': '私人图库支持成本和数据损失风险过高。',
+        'JOB': '廉价买断强，团队协作缺口超出个人工具。',
+        'PAY': '89人的全成本打平数超过模型48人的月容量。',
+    }
+    tab = table(
+        ['顺序与专题', '分数', '不先做的原因', '基准首单贡献'],
+        [
+            (
+                f"[{cand[g]['rank']} {label(g)}](../opportunities/detailed_reports/{filename(g)})",
+                cand[g]['total'],
+                second[g],
+                money(fm(g)[1][1]['first_order_contribution_gbp']),
+            )
+            for g in order[1:10]
+        ],
+    )
+    mi = []
+    for amount in [100, 1000, 10000]:
+        mi.append(
+            (
+                f'£{amount:,}',
+                math.ceil(amount / 59),
+                math.ceil(amount / 56.05),
+                math.ceil((amount + 46 + 320 / 6) / 17.665),
+            )
+        )
+    mi = table(['每月目标', '按票面收入需新客', '扣预计退款后收入需新客', '若目标为全成本后余额需新客'], mi)
+    write(
+        S / 'final_recommendation.md',
+        cite(d.replace('RANKTABLE', tab).replace('MILESTONE', mi).replace('；', '。')),
+    )
+
+
+if __name__ == '__main__':
+    recommend()

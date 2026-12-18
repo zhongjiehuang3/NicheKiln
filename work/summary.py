@@ -1,6 +1,7 @@
 from fit import citation
 from core import *
-body="""# 一人公司的第一笔钱，先验证谁愿意为调价复核付费
+
+body = """# 一人公司的第一笔钱，先验证谁愿意为调价复核付费
 
 **2026 年 12 月 12 日　｜　研究完成，未开始销售**
 
@@ -49,5 +50,4 @@ body="""# 一人公司的第一笔钱，先验证谁愿意为调价复核付费
 [14天和30天决定](../strategy/final_recommendation.md)　·　[三份实验](../validation/top_3_experiments.md)　·　[中英文访谈与验收](../validation/field_guide.md)　·　[回到工作目录](../README.md)
 
 本轮仅做公开研究和本地分析。未联系用户、注册、支付、发布、公开部署、接触真实客户文件或开发候选产品。实际试验支出和项目收入均为 £0。"""
-write(Q/'executive_summary.md',citation(body))
-
+write(Q / 'executive_summary.md', citation(body))

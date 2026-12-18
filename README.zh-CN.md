@@ -8,11 +8,22 @@
 
 默认资料包为英文，中文目录保留原报告、工具和图表。原文摘录、检索词和来源标识保持原样，方便核验。解压后请保留完整目录结构。
 
+## 在本地核验和查询
+
+在仓库根目录使用 Python 3.9 或更高版本。所有工具都使用标准库，无需启动服务器。以下命令依次检查双语资料包的完整性、查询符合条件的 `SKU` 记录、复算财务情景和机会评分，并查看试验状态。
+
 ```sh
 cd outputs/ai-business-lab
 python3 -B tools/validate.py --integrity
+python3 -B zh/tools/validate.py --integrity
 python3 -B zh/tools/lookup.py --topic SKU --fit K
 python3 -B zh/tools/recalculate.py
+python3 -B zh/tools/rescore.py
+python3 -B zh/tools/pilot.py
 ```
 
-`work/` 存放历史编写素材和试验记录。请使用上述发布工具检查研究快照。资料包在本机运行，无需服务器。
+## 目录与数据
+
+- [英文资料包](outputs/ai-business-lab/README.md)和[中文资料包](outputs/ai-business-lab/zh/README.md)各自包含报告、证据、计算工具和试验记录。
+- `work/` 存放历史编写素材和试验脚本。核验发布快照时，请使用资料包中的工具。
+- 如需调整假设，请复制输入表并在副本中操作。修改原件会影响完整性校验。

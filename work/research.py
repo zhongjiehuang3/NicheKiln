@@ -1,13 +1,41 @@
 from score import *
+
+
 def methodology():
- queries=load('queries/search.jsonl')
- putcsv(R/'search_log.csv',[dict(query_id=x['key'],query=x['q'],returned_items=x['hits'],retrieved=date,scope='工具返回条数，可能含重复、目录和推广')for x in queries])
- notes=[]
- for t in lines('queries/fails.txt'):
-  k,u,*_=t.split();d=up.urlsplit(u).netloc
-  notes.append(dict(attempt=len(notes)+1,result_key=k,domain=d,outcome='阅读工具报错或无法打开' if 'error' in t.lower() else '本次未获得可匹配原文的返回，原因未定',treatment='短链接不可读，已用无个人标识的公开分类原页重新核对' if k.startswith('revisit.') else '本次结果不单独作证',date=date))
- putcsv(R/'open_failures.csv',notes)
- s="""# 研究口径、去重和可复核性
+    queries = load('queries/search.jsonl')
+    putcsv(
+        R / 'search_log.csv',
+        [
+            dict(
+                query_id=x['key'],
+                query=x['q'],
+                returned_items=x['hits'],
+                retrieved=date,
+                scope='工具返回条数，可能含重复、目录和推广',
+            )
+            for x in queries
+        ],
+    )
+    notes = []
+    for t in lines('queries/fails.txt'):
+        k, u, *_ = t.split()
+        d = up.urlsplit(u).netloc
+        notes.append(
+            dict(
+                attempt=len(notes) + 1,
+                result_key=k,
+                domain=d,
+                outcome='阅读工具报错或无法打开'
+                if 'error' in t.lower()
+                else '本次未获得可匹配原文的返回，原因未定',
+                treatment='短链接不可读，已用无个人标识的公开分类原页重新核对'
+                if k.startswith('revisit.')
+                else '本次结果不单独作证',
+                date=date,
+            )
+        )
+    putcsv(R / 'open_failures.csv', notes)
+    s = """# 研究口径、去重和可复核性
 
 资料截至2026年12月12日。研究问题是哪些重复工作能让一位经营者先用有边界的人工服务换取第一笔外部付款。样本来自公开页，未注册、未联系当事人、未下载客户资料、未绕过登录或限制、未投放。可验证的对象以页面明确显示的事实为限。没有本项目的实际订单。
 
@@ -58,21 +86,81 @@ PLATTABLE
 主动检索“困难、替代、贵”会过度采到负面体验。公开英语论坛与可检索的美国软件商店比大陆封闭社群更易访问，后段有意加深了前三项，不宜按样本多少比较中英市场。英语用户没有证据时不划给美国。监管与支付来源按国家分开。平台使用者、采购批准人、应用买单者可能不是同一人。
 
 需警惕同业营销伪装成使用咨询、挂价未成交、已修复的旧产品问题、任务范围混杂和动态价格。减轻办法是保留已解决案例、另查免费工具和原生功能，比较去除委托和弱时效的排序。只有有预算职责的陌生人独立使用、按明确范围付费并在第二个有效工作日或批次复用，才升级证据。"""
- counts=Counter(r['payment_code'] for r in rawsig)
- dmap={'P':'可能买的是相关系统或上门服务，未见本项目收据','W':'愿付或小额预算，尚无成交','T':'Freelancer 面向外包任务，含中选和关闭状态','I':'询价、试用、认可价格或实际采取找替代的动作','N':'不接受现价、偏好免费或自建，不等于终身不付','?':'不推断为愿付，也不视作拒付'}
- s=s.replace('PAYTABLE',table(['代码','含义','条数','边界'],[(k,paidlabels[k],counts[k],dmap[k])for k in dmap])).replace('PLATTABLE',table(['公开平台','记录数','其中B级'],[(p,n,sum(x['source_name']==p and x['reliability']=='B' for x in rawsig)) for p,n in Counter(r['source_name'] for r in rawsig).most_common()])).replace('；未','。未')
- s=s.replace('321次关键词',str(len(queries))+'次关键词').replace('18次在该接口',str(sum(q['hits']==0 for q in queries))+'次在该接口').replace('370条页面记录',str(len(srcs)-1)+'条页面记录').replace('371条来源记录、366个不同链接',str(len(srcs))+'条来源记录、'+str(len({v['url'] for v in srcs}))+'个不同链接')
- write(R/'methodology.md',s)
+    counts = Counter(r['payment_code'] for r in rawsig)
+    dmap = {
+        'P': '可能买的是相关系统或上门服务，未见本项目收据',
+        'W': '愿付或小额预算，尚无成交',
+        'T': 'Freelancer 面向外包任务，含中选和关闭状态',
+        'I': '询价、试用、认可价格或实际采取找替代的动作',
+        'N': '不接受现价、偏好免费或自建，不等于终身不付',
+        '?': '不推断为愿付，也不视作拒付',
+    }
+    s = (
+        s.replace(
+            'PAYTABLE',
+            table(['代码', '含义', '条数', '边界'], [(k, paidlabels[k], counts[k], dmap[k]) for k in dmap]),
+        )
+        .replace(
+            'PLATTABLE',
+            table(
+                ['公开平台', '记录数', '其中B级'],
+                [
+                    (p, n, sum(x['source_name'] == p and x['reliability'] == 'B' for x in rawsig))
+                    for p, n in Counter(r['source_name'] for r in rawsig).most_common()
+                ],
+            ),
+        )
+        .replace('；未', '。未')
+    )
+    s = (
+        s.replace('321次关键词', str(len(queries)) + '次关键词')
+        .replace('18次在该接口', str(sum(q['hits'] == 0 for q in queries)) + '次在该接口')
+        .replace('370条页面记录', str(len(srcs) - 1) + '条页面记录')
+        .replace(
+            '371条来源记录、366个不同链接',
+            str(len(srcs)) + '条来源记录、' + str(len({v['url'] for v in srcs})) + '个不同链接',
+        )
+    )
+    write(R / 'methodology.md', s)
+
+
 def sourceindex():
- buf=['# 原始证据索引',f'检索日期统一为 {date}。D 为需求，E 为价格、规则、宏观数字等资料。级别仅针对所述事实。题名过长已缩写。精确日期旁若有更新、签署或索引说明，以说明为准。点击编号打开原文，页面改变时用短摘查找。完整限制见[台账](sources.jsonl)和[研究口径](methodology.md)。']
- def day(x):return x['date_note'] if not x['published'] else x['published']+('' if x['date_note']=='原页' else ' · '+x['date_note'])
- def primary(x):
-  return (link(x['source_key'],1),x['reliability']+' · '+day(x),x['evidence_summary'],x['excerpt']+' · '+x['locator'],x['payment_signal']+' '+x['payment_note'])
- for g in order:
-  buf+=['## '+g+'　'+label(g),table(['链接','级别与日期','陈述摘要','原文定位','付费'],[primary(x)for x in mix[g]])]
- z=srcs[len(rawsig):]
- for start in range(0,len(z),25):
-  chunk=z[start:start+25]
-  buf+=['## '+chunk[0]['source_id']+' 至 '+chunk[-1]['source_id'],evidence(' '.join(x['source_key']for x in chunk))]
- write(R/'evidence_index.md','\n\n'.join(buf))
-if __name__=='__main__':methodology();sourceindex()
+    buf = [
+        '# 原始证据索引',
+        f'检索日期统一为 {date}。D 为需求，E 为价格、规则、宏观数字等资料。级别仅针对所述事实。题名过长已缩写。精确日期旁若有更新、签署或索引说明，以说明为准。点击编号打开原文，页面改变时用短摘查找。完整限制见[台账](sources.jsonl)和[研究口径](methodology.md)。',
+    ]
+
+    def day(x):
+        return (
+            x['date_note']
+            if not x['published']
+            else x['published'] + ('' if x['date_note'] == '原页' else ' · ' + x['date_note'])
+        )
+
+    def primary(x):
+        return (
+            link(x['source_key'], 1),
+            x['reliability'] + ' · ' + day(x),
+            x['evidence_summary'],
+            x['excerpt'] + ' · ' + x['locator'],
+            x['payment_signal'] + ' ' + x['payment_note'],
+        )
+
+    for g in order:
+        buf += [
+            '## ' + g + '　' + label(g),
+            table(['链接', '级别与日期', '陈述摘要', '原文定位', '付费'], [primary(x) for x in mix[g]]),
+        ]
+    z = srcs[len(rawsig) :]
+    for start in range(0, len(z), 25):
+        chunk = z[start : start + 25]
+        buf += [
+            '## ' + chunk[0]['source_id'] + ' 至 ' + chunk[-1]['source_id'],
+            evidence(' '.join(x['source_key'] for x in chunk)),
+        ]
+    write(R / 'evidence_index.md', '\n\n'.join(buf))
+
+
+if __name__ == '__main__':
+    methodology()
+    sourceindex()

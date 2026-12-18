@@ -1,27 +1,131 @@
 from core import *
-from decimal import Decimal as M,ROUND_HALF_UP
-inputdata=getcsv(S/'scenario_inputs.csv')
-fin=getcsv(S/'financial_scenarios.csv')
-def money(num,places=2):
- n=M(str(num)); return ('−' if n<0 else '')+'£'+format(abs(n).quantize(M(1).scaleb(-places),rounding=ROUND_HALF_UP),',.'+str(places)+'f')
+from decimal import Decimal as M, ROUND_HALF_UP
+
+inputdata = getcsv(S / 'scenario_inputs.csv')
+fin = getcsv(S / 'financial_scenarios.csv')
+
+
+def money(num, places=2):
+    n = M(str(num))
+    return (
+        ('−' if n < 0 else '')
+        + '£'
+        + format(abs(n).quantize(M(1).scaleb(-places), rounding=ROUND_HALF_UP), ',.' + str(places) + 'f')
+    )
+
+
 def pr(g):
- a=next(v for v in inputdata if v['opportunity_id']==g)
- return ('¥' if g=='STORE' else '£')+str(a['local_price'])
-def fm(g):return [(a,b) for a,b in zip(inputdata,fin) if b['opportunity_id']==g]
+    a = next(v for v in inputdata if v['opportunity_id'] == g)
+    return ('¥' if g == 'STORE' else '£') + str(a['local_price'])
+
+
+def fm(g):
+    return [(a, b) for a, b in zip(inputdata, fin) if b['opportunity_id'] == g]
+
+
 def reportfinance(g):
- cases=fm(g)
- a,b=cases[1]
- price=pr(g)
- case1=table(['情景','付费 / 有效报价','获客总分钟＋现金','交付＋支持分钟/人','预留退款','支付率＋每笔固定','每单基础设施','年内额外订单/人'],[(x['scenario'],x['new_payers']+'/'+x['prospects'],x['acquisition_minutes']+'＋'+money(x['acquisition_cash_gbp']),x['delivery_minutes']+'＋'+x['support_minutes'],str(round(float(x['refund_rate'])*100))+'%',f"{float(x['payment_rate'])*100:g}%＋"+money(x['payment_fixed_gbp']),money(x['variable_infra_gbp']),x['expected_repeat_orders_12m']) for x,r in cases])
- case2=table(['情景','每单支付费','客服人工','完整 CAC','毛利 / 毛利率','12月毛利 LTV','首单贡献'],[(r['scenario'],money(r['payment_fee_gbp']),money(r['support_gbp']),money(r['cac_gbp']),money(r['gross_profit_gbp'])+' / '+format(float(r['gross_margin_pct']),'.1f')+'%',money(r['ltv_12m_gbp']),money(r['first_order_contribution_gbp'])) for x,r in cases])
- case3=table(['情景','现金 / 经营 / 含开发回收（月付费人数）','月产能上限','全成本打平','多30分支持后首单','CAC翻倍后首单'],[(r['scenario'],' / '.join(r[k] for k in ['be_cash_payers','be_operating_payers','be_full_payers']),r['capacity_payers_month'],r['full_be_feasible'],money(r['first_order_if_extra_30min_gbp']),money(r['first_order_double_cac_gbp'])) for x,r in cases])
- fee='若有合规大陆收款主体，使用人民币直收、按每英镑9.10元折算，0.6%至1%是参考范围，基准0.8%是假设。{ps3.1 fx1.2}' if g=='STORE' else '以可获批的英国直收主体为假设，基准用英国标准卡费用。保守档5%为压力参数，不能当作公开费率。{ps1.0}'
- return '\n\n'.join([cite(f'**同一试价 {price}，每笔以英镑计。以下全部是待测假设。** {fee}直收假设平台抽成为0、运行时 API 为0。接单平台另算，不能据此承诺到账。'),case1,case2,
- f"每月服务器或文件托管预算 {money(a['monthly_hosting_gbp'])}，固定维护 {a['monthly_upkeep_hours']} 小时折 {money(b['monthly_maintenance_gbp'])}。开发按 {a['build_hours']} 小时及新增现金 {money(a['build_cash_gbp'])} 计，共 {money(b['build_total_gbp'])}，按6个月回收。经营固定成本加开发分摊后每月 {money(b['monthly_full_fixed_gbp'])}。",case3,
- f"以£20/小时计自身工时，首单贡献扣获客，毛利 LTV 不扣获客。无复购时 LTV 就是首单毛利。基准价格下调20%后首单 {money(b['first_order_if_price_minus_20pct_gbp'])}，工时改按£30后为 {money(b['first_order_if_hourly_30gbp'])}。产能是每月100小时下的理想上限。无解表示每增加一名新客也不能补固定费。详见[输入](../../strategy/scenario_inputs.csv)、[30个结果](../../strategy/financial_scenarios.csv)及[公式](../../strategy/business_model.md)。"])
+    cases = fm(g)
+    a, b = cases[1]
+    price = pr(g)
+    case1 = table(
+        [
+            '情景',
+            '付费 / 有效报价',
+            '获客总分钟＋现金',
+            '交付＋支持分钟/人',
+            '预留退款',
+            '支付率＋每笔固定',
+            '每单基础设施',
+            '年内额外订单/人',
+        ],
+        [
+            (
+                x['scenario'],
+                x['new_payers'] + '/' + x['prospects'],
+                x['acquisition_minutes'] + '＋' + money(x['acquisition_cash_gbp']),
+                x['delivery_minutes'] + '＋' + x['support_minutes'],
+                str(round(float(x['refund_rate']) * 100)) + '%',
+                f"{float(x['payment_rate']) * 100:g}%＋" + money(x['payment_fixed_gbp']),
+                money(x['variable_infra_gbp']),
+                x['expected_repeat_orders_12m'],
+            )
+            for x, r in cases
+        ],
+    )
+    case2 = table(
+        ['情景', '每单支付费', '客服人工', '完整 CAC', '毛利 / 毛利率', '12月毛利 LTV', '首单贡献'],
+        [
+            (
+                r['scenario'],
+                money(r['payment_fee_gbp']),
+                money(r['support_gbp']),
+                money(r['cac_gbp']),
+                money(r['gross_profit_gbp']) + ' / ' + format(float(r['gross_margin_pct']), '.1f') + '%',
+                money(r['ltv_12m_gbp']),
+                money(r['first_order_contribution_gbp']),
+            )
+            for x, r in cases
+        ],
+    )
+    case3 = table(
+        [
+            '情景',
+            '现金 / 经营 / 含开发回收（月付费人数）',
+            '月产能上限',
+            '全成本打平',
+            '多30分支持后首单',
+            'CAC翻倍后首单',
+        ],
+        [
+            (
+                r['scenario'],
+                ' / '.join(r[k] for k in ['be_cash_payers', 'be_operating_payers', 'be_full_payers']),
+                r['capacity_payers_month'],
+                r['full_be_feasible'],
+                money(r['first_order_if_extra_30min_gbp']),
+                money(r['first_order_double_cac_gbp']),
+            )
+            for x, r in cases
+        ],
+    )
+    fee = (
+        '若有合规大陆收款主体，使用人民币直收、按每英镑9.10元折算，0.6%至1%是参考范围，基准0.8%是假设。{ps3.1 fx1.2}'
+        if g == 'STORE'
+        else '以可获批的英国直收主体为假设，基准用英国标准卡费用。保守档5%为压力参数，不能当作公开费率。{ps1.0}'
+    )
+    return '\n\n'.join(
+        [
+            cite(
+                f'**同一试价 {price}，每笔以英镑计。以下全部是待测假设。** {fee}直收假设平台抽成为0、运行时 API 为0。接单平台另算，不能据此承诺到账。'
+            ),
+            case1,
+            case2,
+            f"每月服务器或文件托管预算 {money(a['monthly_hosting_gbp'])}，固定维护 {a['monthly_upkeep_hours']} 小时折 {money(b['monthly_maintenance_gbp'])}。开发按 {a['build_hours']} 小时及新增现金 {money(a['build_cash_gbp'])} 计，共 {money(b['build_total_gbp'])}，按6个月回收。经营固定成本加开发分摊后每月 {money(b['monthly_full_fixed_gbp'])}。",
+            case3,
+            f"以£20/小时计自身工时，首单贡献扣获客，毛利 LTV 不扣获客。无复购时 LTV 就是首单毛利。基准价格下调20%后首单 {money(b['first_order_if_price_minus_20pct_gbp'])}，工时改按£30后为 {money(b['first_order_if_hourly_30gbp'])}。产能是每月100小时下的理想上限。无解表示每增加一名新客也不能补固定费。详见[输入](../../strategy/scenario_inputs.csv)、[30个结果](../../strategy/financial_scenarios.csv)及[公式](../../strategy/business_model.md)。",
+        ]
+    )
+
+
 def runfinancial():
- summary=table(['项目','试价','CAC','毛利 LTV','首单贡献','计入开发后每月打平 / 产能','工时£30后首单'],[(f"[{r['product']}](../opportunities/detailed_reports/{filename(g)})",pr(g),money(r['cac_gbp']),money(r['ltv_12m_gbp']),money(r['first_order_contribution_gbp']),r['be_full_payers']+' / '+r['capacity_payers_month'],money(r['first_order_if_hourly_30gbp'])) for g in order[:10] for a,r in [fm(g)[1]]])
- d=cite("""# 一人经营能否算过来
+    summary = table(
+        ['项目', '试价', 'CAC', '毛利 LTV', '首单贡献', '计入开发后每月打平 / 产能', '工时£30后首单'],
+        [
+            (
+                f"[{r['product']}](../opportunities/detailed_reports/{filename(g)})",
+                pr(g),
+                money(r['cac_gbp']),
+                money(r['ltv_12m_gbp']),
+                money(r['first_order_contribution_gbp']),
+                r['be_full_payers'] + ' / ' + r['capacity_payers_month'],
+                money(r['first_order_if_hourly_30gbp']),
+            )
+            for g in order[:10]
+            for a, r in [fm(g)[1]]
+        ],
+    )
+    d = (
+        cite("""# 一人经营能否算过来
 
 2026年12月12日 · 英镑 · 静态决策模型
 
@@ -92,6 +196,12 @@ python3 tools/recalculate.py
 python3 tools/recalculate.py --input strategy/scenario_inputs.csv --output strategy/alternative_results.csv
 ~~~
 
-对应证据和报价逻辑可从[排名](../opportunities/rankings.md)进入每份单项报告，实际实验日志的口径见[验证指标](../validation/validation_metrics.md)。""").replace('TABLE',summary).replace('；若','。若')
- write(S/'business_model.md',d)
-if __name__=='__main__':runfinancial()
+对应证据和报价逻辑可从[排名](../opportunities/rankings.md)进入每份单项报告，实际实验日志的口径见[验证指标](../validation/validation_metrics.md)。""")
+        .replace('TABLE', summary)
+        .replace('；若', '。若')
+    )
+    write(S / 'business_model.md', d)
+
+
+if __name__ == '__main__':
+    runfinancial()

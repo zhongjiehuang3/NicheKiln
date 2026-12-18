@@ -1,22 +1,40 @@
 from score import *
-ppp={v['iso3']:float(v['gni_per_capita_ppp_current_international_dollars']) for v in getcsv(R/'regional_indicators.csv')}
-regions=[
-('中国大陆','CHN',['CN'],'进销存、票据、跨平台账单。先找必须保留客户模板的商户。'),
-('英国','GBR',['UK'],'自管房东、手作和数字记账信号较多。调价和培训定制的当地价格意愿另测。'),
-('美国','USA',['US'],'商品批改、贴签、会计与拣货。核验店铺实际卖货及工作流。'),
-('欧洲大陆样本','EUU',['NL','IT'],'仅意大利及荷兰各一条关联记录，不能代表全欧。'),
-('加拿大','CAN',['CA'],'魁北克标签、定制打标、现场协作和派送。'),
-('澳大利亚','AUS',['AU'],'商品批改、周拣货和结算费。'),
-('新加坡','SGP',[],'没有可单列的当地需求，保留双语企业观察位。'),
-('中文地域不明',None,['ZH'],'不挪到大陆样本。'),
-('英语地域不明',None,['EN'],'不挪到美国或英国样本，包含多币种委托。')]
+
+ppp = {
+    v['iso3']: float(v['gni_per_capita_ppp_current_international_dollars'])
+    for v in getcsv(R / 'regional_indicators.csv')
+}
+regions = [
+    ('中国大陆', 'CHN', ['CN'], '进销存、票据、跨平台账单。先找必须保留客户模板的商户。'),
+    ('英国', 'GBR', ['UK'], '自管房东、手作和数字记账信号较多。调价和培训定制的当地价格意愿另测。'),
+    ('美国', 'USA', ['US'], '商品批改、贴签、会计与拣货。核验店铺实际卖货及工作流。'),
+    ('欧洲大陆样本', 'EUU', ['NL', 'IT'], '仅意大利及荷兰各一条关联记录，不能代表全欧。'),
+    ('加拿大', 'CAN', ['CA'], '魁北克标签、定制打标、现场协作和派送。'),
+    ('澳大利亚', 'AUS', ['AU'], '商品批改、周拣货和结算费。'),
+    ('新加坡', 'SGP', [], '没有可单列的当地需求，保留双语企业观察位。'),
+    ('中文地域不明', None, ['ZH'], '不挪到大陆样本。'),
+    ('英语地域不明', None, ['EN'], '不挪到美国或英国样本，包含多币种委托。'),
+]
+
+
 def build():
- t=[]
- for name,iso,keys,hint in regions:
-  m=[r for r in rawsig if r['market'] in keys];f=Counter(x['payment_code']for x in m)
-  t.append((name,format(round(ppp[iso]),',') if iso else '—',len(m),sum(x['reliability']=='B' for x in m),f"{f['P']}/{f['W']}/{f['T']}",hint))
- assert sum(x[2]for x in t)==len(rawsig)
- s=cite("""# 中国与英语市场的首轮取舍
+    t = []
+    for name, iso, keys, hint in regions:
+        m = [r for r in rawsig if r['market'] in keys]
+        f = Counter(x['payment_code'] for x in m)
+        t.append(
+            (
+                name,
+                format(round(ppp[iso]), ',') if iso else '—',
+                len(m),
+                sum(x['reliability'] == 'B' for x in m),
+                f"{f['P']}/{f['W']}/{f['T']}",
+                hint,
+            )
+        )
+    assert sum(x[2] for x in t) == len(rawsig)
+    s = cite(
+        """# 中国与英语市场的首轮取舍
 
 研究截至2026年12月12日 · 公开工作流、采购和支付可行性
 
@@ -94,6 +112,18 @@ REGIONTABLE
 
 可服务批次的试算是“合格商户数 × 有该类冲突的实测比例 × 每家可承接批次”，再取与本人产能较低者。所有乘数当前未知。公开网站的用户数、交易额、企业总数与宏观收入只作边界，不据此给出虚构细分市场规模。
 
-[回到执行摘要](../reports/executive_summary.md) · [取样局限](access_limits.md) · [证据索引与日期](evidence_index.md)""".replace('；','。'))
- write(R/'market_research.md',s.replace('REGIONTABLE',table(['市场语境','购买力背景（国际元/人）','原页','B级','P / W / T','可用方向与盲点'],t)))
-if __name__=='__main__':build()
+[回到执行摘要](../reports/executive_summary.md) · [取样局限](access_limits.md) · [证据索引与日期](evidence_index.md)""".replace(
+            '；', '。'
+        )
+    )
+    write(
+        R / 'market_research.md',
+        s.replace(
+            'REGIONTABLE',
+            table(['市场语境', '购买力背景（国际元/人）', '原页', 'B级', 'P / W / T', '可用方向与盲点'], t),
+        ),
+    )
+
+
+if __name__ == '__main__':
+    build()

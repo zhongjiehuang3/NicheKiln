@@ -1,37 +1,129 @@
 from core import *
-dims=['真实市场需求','用户付费意愿','获客与传播','竞争差异化','开发可行性','运营维护']
-ds=['demand','willingness','acquisition','differentiation','feasibility','maintenance']
-mx=[25,25,20,15,10,5]
-rmap={v.split('|')[0]:v.split('|')[1:] for v in lines('reasons.txt')}
-def related(t):return [key for block in re.findall(r'\{([^}]+)\}',t) for key in block.split()]
-def plain(t):return re.sub(r'\{([^}]+)\}',lambda m:'〔'+ids(m[1])+'〕',t)
-strict=[r for r in rawsig if r['reliability']=='B' and r['published'] and '索引' not in r['date_note'] and r['source_name']!='Freelancer']
-def narrow(g):return sum(x['cluster_id']==g for x in strict)
+
+dims = ['真实市场需求', '用户付费意愿', '获客与传播', '竞争差异化', '开发可行性', '运营维护']
+ds = ['demand', 'willingness', 'acquisition', 'differentiation', 'feasibility', 'maintenance']
+mx = [25, 25, 20, 15, 10, 5]
+rmap = {v.split('|')[0]: v.split('|')[1:] for v in lines('reasons.txt')}
+
+
+def related(t):
+    return [key for block in re.findall(r'\{([^}]+)\}', t) for key in block.split()]
+
+
+def plain(t):
+    return re.sub(r'\{([^}]+)\}', lambda m: '〔' + ids(m[1]) + '〕', t)
+
+
+strict = [
+    r
+    for r in rawsig
+    if r['reliability'] == 'B'
+    and r['published']
+    and '索引' not in r['date_note']
+    and r['source_name'] != 'Freelancer'
+]
+
+
+def narrow(g):
+    return sum(x['cluster_id'] == g for x in strict)
+
+
 def stress(g):
- c=cand[g];n,b,recent=ns(g);f=fc(g);s=c['total'];wd=c['scores'][1]
- nobid=s-(max(0,wd-12) if f['T'] and not (f['P']+f['W']) else (min(3,max(0,wd-12)) if f['T'] else 0))
- old=s-(5 if recent<3 else 3 if recent<5 else 0)
- free=s-(3 if c['scores'][3]>=9 else 1)
- return dict(no_tenders=nobid,recent_only_penalty=old,free_substitute_pressure=free)
+    c = cand[g]
+    n, b, recent = ns(g)
+    f = fc(g)
+    s = c['total']
+    wd = c['scores'][1]
+    nobid = s - (
+        max(0, wd - 12) if f['T'] and not (f['P'] + f['W']) else (min(3, max(0, wd - 12)) if f['T'] else 0)
+    )
+    old = s - (5 if recent < 3 else 3 if recent < 5 else 0)
+    free = s - (3 if c['scores'][3] >= 9 else 1)
+    return dict(no_tenders=nobid, recent_only_penalty=old, free_substitute_pressure=free)
+
+
 def runscore():
- db=[];clusters=[];sn=[]
- for g in order:
-  c=cand[g];ss=c['scores'];rr=rmap[g];f=fc(g)
-  assert len(ss)==len(rr)==6 and all(re.search(r'\{.+\}',v) for v in rr)
-  keys=list(dict.fromkeys(related(' '.join(rr))))
-  nt,nb,nr=ns(g)
-  row=dict(rank=c['rank'],opportunity_id=g,name=c['name'],proposition=c['job'],target_segment=c['target'],market=c['region'],form=c['form'],signals=nt,core_signals=nb,strict_signals=narrow(g),recent_core=nr,self_reported_paid=f['P'],explicit_willingness=f['W'],tender_count=f['T'],total=c['total'],decision=c['status'],evidence_confidence=c['confidence'],evidence_gap=c['limit'])
-  for j,d in enumerate(ds):row[d+'_score']=ss[j];row[d+'_reason']=plain(rr[j])
-  row.update(demand_ids=" ".join(t['source_id'] for t in mix[g]),key_sources=ids(' '.join(keys)),report='detailed_reports/'+filename(g) if c['rank']<=10 else '')
-  db.append(row);sn.append(dict(opportunity_id=g,base=c['total'],**stress(g),n_core=nb,n_strict=narrow(g),n_recent=nr))
-  clusters.append(dict(cluster_id=g,cluster_name=c['name'],shared_job=c['job'],user_segment=c['target'],partial_fit=c['limit'],total_signals=nt,core_signals=nb,strict_signals=narrow(g),primary_signal_ids=[x['source_id'] for x in mix[g]],secondary_sources=[x['source_id'] for x in srcs if g in x['topics'] and x['record_type']=='context'],payment_mix={z:f[z] for z in ['P','W','T','I','N','?']},markets=dict(Counter(x['market'] for x in mix[g])),channels=dict(Counter(x['source_name'] for x in mix[g]))))
- for k in ['base','no_tenders','recent_only_penalty','free_substitute_pressure']:
-  so=sorted(sn,key=lambda r:(-r[k],-cand[r['opportunity_id']]['scores'][1],-cand[r['opportunity_id']]['scores'][0],r['opportunity_id']))
-  for i,x in enumerate(so,1):x['rank_'+k]=i
- putcsv(O/'opportunity_database.csv',db);putcsv(O/'sensitivity.csv',sn)
- jsonwrite(R/'demand_clusters.json',clusters)
- putcsv(R/'strict_sample.csv',strict)
- write(O/'scoring_model.md',"""# 如何解读100分
+    db = []
+    clusters = []
+    sn = []
+    for g in order:
+        c = cand[g]
+        ss = c['scores']
+        rr = rmap[g]
+        f = fc(g)
+        assert len(ss) == len(rr) == 6 and all(re.search(r'\{.+\}', v) for v in rr)
+        keys = list(dict.fromkeys(related(' '.join(rr))))
+        nt, nb, nr = ns(g)
+        row = dict(
+            rank=c['rank'],
+            opportunity_id=g,
+            name=c['name'],
+            proposition=c['job'],
+            target_segment=c['target'],
+            market=c['region'],
+            form=c['form'],
+            signals=nt,
+            core_signals=nb,
+            strict_signals=narrow(g),
+            recent_core=nr,
+            self_reported_paid=f['P'],
+            explicit_willingness=f['W'],
+            tender_count=f['T'],
+            total=c['total'],
+            decision=c['status'],
+            evidence_confidence=c['confidence'],
+            evidence_gap=c['limit'],
+        )
+        for j, d in enumerate(ds):
+            row[d + '_score'] = ss[j]
+            row[d + '_reason'] = plain(rr[j])
+        row.update(
+            demand_ids=" ".join(t['source_id'] for t in mix[g]),
+            key_sources=ids(' '.join(keys)),
+            report='detailed_reports/' + filename(g) if c['rank'] <= 10 else '',
+        )
+        db.append(row)
+        sn.append(
+            dict(opportunity_id=g, base=c['total'], **stress(g), n_core=nb, n_strict=narrow(g), n_recent=nr)
+        )
+        clusters.append(
+            dict(
+                cluster_id=g,
+                cluster_name=c['name'],
+                shared_job=c['job'],
+                user_segment=c['target'],
+                partial_fit=c['limit'],
+                total_signals=nt,
+                core_signals=nb,
+                strict_signals=narrow(g),
+                primary_signal_ids=[x['source_id'] for x in mix[g]],
+                secondary_sources=[
+                    x['source_id'] for x in srcs if g in x['topics'] and x['record_type'] == 'context'
+                ],
+                payment_mix={z: f[z] for z in ['P', 'W', 'T', 'I', 'N', '?']},
+                markets=dict(Counter(x['market'] for x in mix[g])),
+                channels=dict(Counter(x['source_name'] for x in mix[g])),
+            )
+        )
+    for k in ['base', 'no_tenders', 'recent_only_penalty', 'free_substitute_pressure']:
+        so = sorted(
+            sn,
+            key=lambda r: (
+                -r[k],
+                -cand[r['opportunity_id']]['scores'][1],
+                -cand[r['opportunity_id']]['scores'][0],
+                r['opportunity_id'],
+            ),
+        )
+        for i, x in enumerate(so, 1):
+            x['rank_' + k] = i
+    putcsv(O / 'opportunity_database.csv', db)
+    putcsv(O / 'sensitivity.csv', sn)
+    jsonwrite(R / 'demand_clusters.json', clusters)
+    putcsv(R / 'strict_sample.csv', strict)
+    write(
+        O / 'scoring_model.md',
+        """# 如何解读100分
 
 以当前最小交付物为对象，对个人经营者的优先顺序作判断。加总六个整数。相同总分先看原始付费分、再看需求分，仍相同按代号字母排序。两项只差一两分时不宜据此下注。评分没有统计置信区间，也不是成交概率。未做用户访谈或收款，没有方向能称为已验证盈利。
 
@@ -71,14 +163,91 @@ def runscore():
 2. 近期证据不足。B 级且日期可定在2024年1月1日以后（含当日）的记录少于3扣5，3至4条扣3，其余不动。相对时间不折算。此项对未显示日期的平台较苛刻。
 3. 加重免费替代。原差异化9分以上（含9）扣3，其余扣1，用于检验对人工定制优势过于乐观的情况。
 
-另提供不依赖相对时间、索引日期、Freelancer 或 C 级线索的[严格子样本](../research/strict_sample.csv)，可用来单独访谈抽样。它仍是便利样本，不能计算付费率。""")
- rank=['# 24个方向的取舍','共226条需求记录。每条只分配至一个主任务。点击产品名进入独立报告。点击 D 或 E 编号打开原始网页。完整日期、证据和局限见[来源索引](../research/evidence_index.md)。','**没有方向达到80分。** 供货调价复核从初评80降到76，已有免费近似品，且预算多买全套执行。第一步仅测试人工解决未匹配项能否换来付款。培训表和按客对账排队补证，不并行投入。']
- rank.append(table(['序','机会','需求 / 25','付费 / 25','获客 / 20','差异 / 15','开发 / 10','运维 / 5','总分','可信度','B级 / 全部','动作'],[(c['rank'],('['+label(g)+'](detailed_reports/'+filename(g)+')' if c['rank']<=10 else label(g))+' · '+g,*c['scores'],c['total'],c['confidence'],f'{ns(g)[1]}/{ns(g)[0]}',c['status']) for g in order for c in [cand[g]]]))
- rank+=['## 排名是否稳健','撤掉委托预算的证明力，调价复核降至69分，按客对账以71分排第一。只加强免费替代压力，前两名仍然接近。三种试算均无人过80分。具体扣分口径见[评分模型](scoring_model.md)。',table(['方向','原分','不看委托','近期不足降权','加强免费反例','严格样本','近期 B'],[(r['opportunity_id'],r['base'],r['no_tenders'],r['recent_only_penalty'],r['free_substitute_pressure'],r['n_strict'],r['n_recent']) for r in sn[:10]])]
- rank+=['## 分项理由与原始出处','以下用户陈述与报价仅支持现象存在。产品边界和评分是研究判断，未获客户验证。']
- for g in order:
-  c=cand[g]
-  rank+=['### '+str(c['rank'])+' · '+label(g)+'　'+str(c['total'])+'分',c['job']+'。面向'+c['target']+'。'+c['limit']+'。',table(['判断','得分','依据'],[(d,f'{v}/{m}',cite(r))for d,v,m,r in zip(dims,c['scores'],mx,rmap[g])])]
- write(O/'rankings.md','\n\n'.join(rank))
- print('withdrawn',[(r['opportunity_id'],r['no_tenders']) for r in sorted(sn,key=lambda t:t['rank_no_tenders'])[:6]],'strict',len(strict))
-if __name__=='__main__':runscore()
+另提供不依赖相对时间、索引日期、Freelancer 或 C 级线索的[严格子样本](../research/strict_sample.csv)，可用来单独访谈抽样。它仍是便利样本，不能计算付费率。""",
+    )
+    rank = [
+        '# 24个方向的取舍',
+        '共226条需求记录。每条只分配至一个主任务。点击产品名进入独立报告。点击 D 或 E 编号打开原始网页。完整日期、证据和局限见[来源索引](../research/evidence_index.md)。',
+        '**没有方向达到80分。** 供货调价复核从初评80降到76，已有免费近似品，且预算多买全套执行。第一步仅测试人工解决未匹配项能否换来付款。培训表和按客对账排队补证，不并行投入。',
+    ]
+    rank.append(
+        table(
+            [
+                '序',
+                '机会',
+                '需求 / 25',
+                '付费 / 25',
+                '获客 / 20',
+                '差异 / 15',
+                '开发 / 10',
+                '运维 / 5',
+                '总分',
+                '可信度',
+                'B级 / 全部',
+                '动作',
+            ],
+            [
+                (
+                    c['rank'],
+                    (
+                        '[' + label(g) + '](detailed_reports/' + filename(g) + ')'
+                        if c['rank'] <= 10
+                        else label(g)
+                    )
+                    + ' · '
+                    + g,
+                    *c['scores'],
+                    c['total'],
+                    c['confidence'],
+                    f'{ns(g)[1]}/{ns(g)[0]}',
+                    c['status'],
+                )
+                for g in order
+                for c in [cand[g]]
+            ],
+        )
+    )
+    rank += [
+        '## 排名是否稳健',
+        '撤掉委托预算的证明力，调价复核降至69分，按客对账以71分排第一。只加强免费替代压力，前两名仍然接近。三种试算均无人过80分。具体扣分口径见[评分模型](scoring_model.md)。',
+        table(
+            ['方向', '原分', '不看委托', '近期不足降权', '加强免费反例', '严格样本', '近期 B'],
+            [
+                (
+                    r['opportunity_id'],
+                    r['base'],
+                    r['no_tenders'],
+                    r['recent_only_penalty'],
+                    r['free_substitute_pressure'],
+                    r['n_strict'],
+                    r['n_recent'],
+                )
+                for r in sn[:10]
+            ],
+        ),
+    ]
+    rank += [
+        '## 分项理由与原始出处',
+        '以下用户陈述与报价仅支持现象存在。产品边界和评分是研究判断，未获客户验证。',
+    ]
+    for g in order:
+        c = cand[g]
+        rank += [
+            '### ' + str(c['rank']) + ' · ' + label(g) + '　' + str(c['total']) + '分',
+            c['job'] + '。面向' + c['target'] + '。' + c['limit'] + '。',
+            table(
+                ['判断', '得分', '依据'],
+                [(d, f'{v}/{m}', cite(r)) for d, v, m, r in zip(dims, c['scores'], mx, rmap[g])],
+            ),
+        ]
+    write(O / 'rankings.md', '\n\n'.join(rank))
+    print(
+        'withdrawn',
+        [(r['opportunity_id'], r['no_tenders']) for r in sorted(sn, key=lambda t: t['rank_no_tenders'])[:6]],
+        'strict',
+        len(strict),
+    )
+
+
+if __name__ == '__main__':
+    runscore()

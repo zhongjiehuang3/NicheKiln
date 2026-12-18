@@ -8,11 +8,22 @@ This offline research package compares 24 business opportunities against 226 dem
 
 The default package is in English. Its [Chinese edition](outputs/ai-business-lab/zh/README.md) preserves the original reports, tools and figures. Quotations, queries and source identifiers remain in their original language for verification. Keep the extracted folder together for relative links.
 
+## Verify and query the package
+
+Start at the repository root with Python 3.9 or later. The tools use the standard library and run offline. These commands verify the bilingual package, look up matching `SKU` records, recalculate the financial scenarios and opportunity scores, and report pilot status.
+
 ```sh
 cd outputs/ai-business-lab
 python3 -B tools/validate.py --integrity
+python3 -B zh/tools/validate.py --integrity
 python3 -B tools/lookup.py --topic SKU --fit K
 python3 -B tools/recalculate.py
+python3 -B tools/rescore.py
+python3 -B tools/pilot.py
 ```
 
-The `work/` directory contains historical authoring inputs and experiments. Use the published tools above to inspect the snapshot. The package runs locally without a server.
+## Files and data
+
+- The [English](outputs/ai-business-lab/README.md) and [Chinese](outputs/ai-business-lab/zh/README.md) editions each include reports, evidence, calculation tools and pilot records.
+- `work/` holds historical authoring inputs and experiments. Use the packaged tools to check the published snapshot.
+- To explore other assumptions, edit a copy of the input tables. Changes to the originals affect integrity checks.
